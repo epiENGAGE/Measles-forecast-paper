@@ -1,0 +1,11 @@
+{
+  "rule": "B_local4",
+  "completed_weeks": 36,
+  "fit_origin_index": 36,
+  "training_rows": 76466,
+  "episode_events": 183,
+  "first_events_ever": 158,
+  "penalized_nll": 1053.7922614292584,
+  "training_end_week": "2025-09-05",
+  "national_observed_counties_used_only_for_neighborhood_clock": false
+}
