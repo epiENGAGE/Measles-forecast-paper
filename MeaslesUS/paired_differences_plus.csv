@@ -1,0 +1,19 @@
+comparison,a,b,metric,diff_pts,lo,hi,P_a_better
+"pooled holdout wk45+, all states",V4 + mobility gravity,V3b existing model,top10,0.526,-1.316,2.618,0.598
+"pooled holdout wk45+, all states",V4 + mobility gravity,V3b existing model,top25,0.526,0.0,1.695,0.632
+"pooled holdout wk45+, all states",V4 + mobility gravity,V3b existing model,AUC,0.002,0.0,0.004,0.973
+"pooled holdout wk45+, all states",V5 + four SVI themes,V4 + mobility gravity,top10,3.684,0.61,7.374,0.986
+"pooled holdout wk45+, all states",V5 + four SVI themes,V4 + mobility gravity,top25,-0.526,-3.261,2.198,0.282
+"pooled holdout wk45+, all states",V5 + four SVI themes,V4 + mobility gravity,AUC,0.005,-0.004,0.014,0.843
+"pooled validation wk8-44, all states",V4 + mobility gravity,V3b existing model,top10,-0.637,-4.167,2.439,0.297
+"pooled validation wk8-44, all states",V4 + mobility gravity,V3b existing model,top25,0.0,-2.722,2.339,0.418
+"pooled validation wk8-44, all states",V4 + mobility gravity,V3b existing model,AUC,0.003,-0.004,0.011,0.743
+"pooled validation wk8-44, all states",V5 + four SVI themes,V4 + mobility gravity,top10,-0.637,-4.412,3.101,0.306
+"pooled validation wk8-44, all states",V5 + four SVI themes,V4 + mobility gravity,top25,1.274,-1.25,3.977,0.778
+"pooled validation wk8-44, all states",V5 + four SVI themes,V4 + mobility gravity,AUC,-0.001,-0.007,0.004,0.333
+"spatial holdout, TX/NM/KS",V4 + mobility gravity,V3b existing model,top10,1.299,0.0,4.762,0.632
+"spatial holdout, TX/NM/KS",V4 + mobility gravity,V3b existing model,top25,-1.299,-4.545,0.0,0.0
+"spatial holdout, TX/NM/KS",V4 + mobility gravity,V3b existing model,AUC,0.001,-0.001,0.006,0.82
+"spatial holdout, TX/NM/KS",V5 + four SVI themes,V4 + mobility gravity,top10,0.0,-4.054,4.413,0.349
+"spatial holdout, TX/NM/KS",V5 + four SVI themes,V4 + mobility gravity,top25,2.597,-3.077,9.619,0.706
+"spatial holdout, TX/NM/KS",V5 + four SVI themes,V4 + mobility gravity,AUC,0.002,-0.006,0.01,0.75

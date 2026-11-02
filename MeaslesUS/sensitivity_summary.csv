@@ -1,0 +1,9 @@
+panel,model,pooled_holdout_AUC,pooled_holdout_top10,pooled_holdout_top25,pooled_val_top10,pooled_val_top25,focal_val_top10,focal_val_top25,focal_val_AUC,spatial_AUC,spatial_top10,spatial_top25,delta_nc_pooled_per10pp,delta_nc_focal_per10pp
+jhu_raw,+ care-seeking flow,0.831,51.579,77.368,51.974,78.947,50.0,69.643,0.882,0.896,50.0,70.833,,
+jhu_raw,+ non-citizen share,0.831,51.053,77.895,50.658,78.947,50.0,69.643,0.881,0.897,50.0,70.833,0.311,0.659
+ks_latest,+ care-seeking flow,0.832,51.579,77.895,53.503,78.981,47.541,70.492,0.884,0.897,48.052,68.831,,
+ks_latest,+ non-citizen share,0.832,51.053,77.368,53.503,78.981,47.541,68.852,0.886,0.898,48.052,68.831,0.342,0.96
+ks_mid,+ care-seeking flow,0.829,52.632,74.737,51.592,80.255,49.18,67.213,0.87,0.896,48.052,68.831,,
+ks_mid,+ non-citizen share,0.829,51.053,75.263,52.229,79.618,49.18,67.213,0.871,0.897,48.052,68.831,0.366,1.0
+ks_earliest,+ care-seeking flow,0.829,52.632,74.737,51.592,80.255,49.18,67.213,0.87,0.896,48.052,68.831,,
+ks_earliest,+ non-citizen share,0.829,51.053,75.263,49.045,80.255,47.541,65.574,0.868,0.897,48.052,68.831,0.365,1.0

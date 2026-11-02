@@ -1,0 +1,34 @@
+comparison,a,b,metric,diff_pts,lo,hi,P_a_better
+"pooled holdout wk45+, all states",V2 care-seeking,B2 nearest recent case,top10,2.632,-5.79,11.111,0.712
+"pooled holdout wk45+, all states",V2 care-seeking,B2 nearest recent case,top25,10.526,3.428,18.751,0.998
+"pooled holdout wk45+, all states",V2 care-seeking,V1 gravity only,top10,1.579,-3.554,5.851,0.712
+"pooled holdout wk45+, all states",V2 care-seeking,V1 gravity only,top25,9.474,5.485,14.286,1.0
+"pooled holdout wk45+, all states",V3 +non-citizen,V2 care-seeking,top10,-0.526,-1.775,0.0,0.0
+"pooled holdout wk45+, all states",V3 +non-citizen,V2 care-seeking,top25,-0.526,-1.778,0.0,0.0
+"pooled holdout wk45+, all states",V2 care-seeking,B1 population rank,top10,20.526,5.262,33.007,0.994
+"pooled holdout wk45+, all states",V2 care-seeking,B1 population rank,top25,24.211,13.888,31.978,1.0
+"pooled holdout wk45+, all states",V2 care-seeking,B2 nearest recent case,AUC,0.043,0.005,0.096,0.987
+"pooled holdout wk45+, all states",V2 care-seeking,V1 gravity only,AUC,0.034,0.019,0.051,1.0
+"pooled holdout wk45+, all states",V3 +non-citizen,V2 care-seeking,AUC,-0.0,-0.001,0.001,0.313
+"pooled validation wk8-44, all states",V2 care-seeking,B2 nearest recent case,top10,19.108,10.274,27.482,1.0
+"pooled validation wk8-44, all states",V2 care-seeking,B2 nearest recent case,top25,28.025,20.196,37.123,1.0
+"pooled validation wk8-44, all states",V2 care-seeking,V1 gravity only,top10,3.185,-4.546,11.18,0.762
+"pooled validation wk8-44, all states",V2 care-seeking,V1 gravity only,top25,7.643,1.543,14.57,0.99
+"pooled validation wk8-44, all states",V3 +non-citizen,V2 care-seeking,top10,0.0,-2.586,2.363,0.392
+"pooled validation wk8-44, all states",V3 +non-citizen,V2 care-seeking,top25,0.0,0.0,0.0,0.0
+"pooled validation wk8-44, all states",V2 care-seeking,B1 population rank,top10,14.013,2.776,25.0,0.994
+"pooled validation wk8-44, all states",V2 care-seeking,B1 population rank,top25,19.108,8.186,30.387,1.0
+"pooled validation wk8-44, all states",V2 care-seeking,B2 nearest recent case,AUC,0.17,0.129,0.216,1.0
+"pooled validation wk8-44, all states",V2 care-seeking,V1 gravity only,AUC,0.048,0.02,0.074,1.0
+"pooled validation wk8-44, all states",V3 +non-citizen,V2 care-seeking,AUC,0.0,-0.003,0.005,0.587
+"spatial holdout, TX/NM/KS",V2 care-seeking,B2 nearest recent case,top10,5.195,-9.64,22.951,0.722
+"spatial holdout, TX/NM/KS",V2 care-seeking,B2 nearest recent case,top25,15.584,4.838,28.364,0.996
+"spatial holdout, TX/NM/KS",V2 care-seeking,V1 gravity only,top10,5.195,-2.566,11.236,0.896
+"spatial holdout, TX/NM/KS",V2 care-seeking,V1 gravity only,top25,1.299,-6.522,10.145,0.578
+"spatial holdout, TX/NM/KS",V3 +non-citizen,V2 care-seeking,top10,0.0,0.0,0.0,0.0
+"spatial holdout, TX/NM/KS",V3 +non-citizen,V2 care-seeking,top25,0.0,0.0,0.0,0.0
+"spatial holdout, TX/NM/KS",V2 care-seeking,B1 population rank,top10,16.883,7.594,23.256,1.0
+"spatial holdout, TX/NM/KS",V2 care-seeking,B1 population rank,top25,19.481,7.809,29.415,1.0
+"spatial holdout, TX/NM/KS",V2 care-seeking,B2 nearest recent case,AUC,0.067,0.014,0.123,0.99
+"spatial holdout, TX/NM/KS",V2 care-seeking,V1 gravity only,AUC,0.048,0.025,0.076,1.0
+"spatial holdout, TX/NM/KS",V3 +non-citizen,V2 care-seeking,AUC,0.001,-0.001,0.004,0.657
