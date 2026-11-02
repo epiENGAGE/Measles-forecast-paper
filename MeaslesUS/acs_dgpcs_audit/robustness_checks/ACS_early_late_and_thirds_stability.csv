@@ -1,0 +1,31 @@
+baseline,period,weeks,model,first_reports,baseline_top10_hits,model_top10_hits,delta_top10_pp,baseline_top25_hits,model_top25_hits,delta_top25_pp
+ACS script baseline,earlier holdout,45-67,ALL ACS variables jointly,73,27,30,4.109589041095891,55,57,2.73972602739726
+ACS script baseline,earlier holdout,45-67,ALL four SVI themes jointly,73,27,29,2.73972602739726,55,56,1.36986301369863
+ACS script baseline,earlier holdout,45-67,ALL ACS + SVI jointly,73,27,34,9.58904109589041,55,59,5.47945205479452
+ACS script baseline,later holdout,68-91,ALL ACS variables jointly,117,70,71,0.8547008547008547,92,90,-1.7094017094017093
+ACS script baseline,later holdout,68-91,ALL four SVI themes jointly,117,70,70,0.0,92,89,-2.5641025641025643
+ACS script baseline,later holdout,68-91,ALL ACS + SVI jointly,117,70,75,4.273504273504273,92,93,0.8547008547008547
+ACS script baseline,first third,45-60,ALL ACS variables jointly,50,17,21,8.0,39,41,4.0
+ACS script baseline,first third,45-60,ALL four SVI themes jointly,50,17,20,6.0,39,39,0.0
+ACS script baseline,first third,45-60,ALL ACS + SVI jointly,50,17,22,10.0,39,42,6.0
+ACS script baseline,middle third,61-75,ALL ACS variables jointly,36,18,17,-2.7777777777777777,26,25,-2.7777777777777777
+ACS script baseline,middle third,61-75,ALL four SVI themes jointly,36,18,17,-2.7777777777777777,26,26,0.0
+ACS script baseline,middle third,61-75,ALL ACS + SVI jointly,36,18,20,5.555555555555555,26,26,0.0
+ACS script baseline,last third,76-91,ALL ACS variables jointly,104,62,63,0.9615384615384616,82,81,-0.9615384615384616
+ACS script baseline,last third,76-91,ALL four SVI themes jointly,104,62,62,0.0,82,80,-1.9230769230769231
+ACS script baseline,last third,76-91,ALL ACS + SVI jointly,104,62,67,4.8076923076923075,82,84,1.9230769230769231
+Original saved model V2,earlier holdout,45-67,ALL ACS variables jointly,73,27,30,4.109589041095891,56,57,1.36986301369863
+Original saved model V2,earlier holdout,45-67,ALL four SVI themes jointly,73,27,29,2.73972602739726,56,56,0.0
+Original saved model V2,earlier holdout,45-67,ALL ACS + SVI jointly,73,27,34,9.58904109589041,56,59,4.109589041095891
+Original saved model V2,later holdout,68-91,ALL ACS variables jointly,117,71,71,0.0,92,90,-1.7094017094017093
+Original saved model V2,later holdout,68-91,ALL four SVI themes jointly,117,71,70,-0.8547008547008547,92,89,-2.5641025641025643
+Original saved model V2,later holdout,68-91,ALL ACS + SVI jointly,117,71,75,3.4188034188034186,92,93,0.8547008547008547
+Original saved model V2,first third,45-60,ALL ACS variables jointly,50,17,21,8.0,40,41,2.0
+Original saved model V2,first third,45-60,ALL four SVI themes jointly,50,17,20,6.0,40,39,-2.0
+Original saved model V2,first third,45-60,ALL ACS + SVI jointly,50,17,22,10.0,40,42,4.0
+Original saved model V2,middle third,61-75,ALL ACS variables jointly,36,18,17,-2.7777777777777777,26,25,-2.7777777777777777
+Original saved model V2,middle third,61-75,ALL four SVI themes jointly,36,18,17,-2.7777777777777777,26,26,0.0
+Original saved model V2,middle third,61-75,ALL ACS + SVI jointly,36,18,20,5.555555555555555,26,26,0.0
+Original saved model V2,last third,76-91,ALL ACS variables jointly,104,63,63,0.0,82,81,-0.9615384615384616
+Original saved model V2,last third,76-91,ALL four SVI themes jointly,104,63,62,-0.9615384615384616,82,80,-1.9230769230769231
+Original saved model V2,last third,76-91,ALL ACS + SVI jointly,104,63,67,3.8461538461538463,82,84,1.9230769230769231
