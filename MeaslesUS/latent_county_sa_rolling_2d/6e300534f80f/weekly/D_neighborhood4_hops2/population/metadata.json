@@ -1,0 +1,28 @@
+{
+  "commit_hash": "6e300534f80fe85cc1a405fdc5922ea0c39ef3be",
+  "snapshot_timestamp": "2026-07-24 12:12:56-04:00",
+  "last_completed_week_end": "2026-07-24",
+  "reentry_rule": "D_neighborhood4_hops2",
+  "scenario": "population",
+  "refit_schedule": "weekly",
+  "draws": 300,
+  "seed": 3297950579,
+  "fit": {
+    "rule": "D_neighborhood4_hops2",
+    "completed_weeks": 82,
+    "fit_origin_index": 82,
+    "training_rows": 172036,
+    "episode_events": 323,
+    "first_events_ever": 263,
+    "penalized_nll": 2023.2573787570586,
+    "training_end_week": "2026-07-24",
+    "national_observed_counties_used_only_for_neighborhood_clock": true
+  },
+  "source_sha256": "1a3879fd5b743da9f6f4e68de9812c56381d1a6619be0648e28a65549463fb7e",
+  "training": "Original 33-state county-attributed V2 panel; recurrent event labels; coefficients fitted separately for each reentry rule",
+  "covariates": "Population, 8-week recent incidence, distance-gravity and population-distance connectivity; original paper hyperparameters",
+  "allocation_training": "Unknown-county cases are NOT imputed into estimation; same coefficient fit shared by allocation rows within each reentry rule",
+  "threshold": "Consecutive full case-free weeks before prediction; first-ever-unaffected counties always at risk",
+  "neighborhood": "Census county adjacency graph, graph radius <=2, includes own county",
+  "probability": "Mean over imputation draws of eligibility \u00d7 next-week episode-event probability"
+}
