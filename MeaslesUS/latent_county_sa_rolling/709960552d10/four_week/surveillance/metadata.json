@@ -1,0 +1,28 @@
+{
+  "commit_hash": "709960552d10a4deed86e91f209ac2ed0d7aa6af",
+  "phase": "actual_jhu_commit",
+  "snapshot_timestamp": "2026-08-21 17:31:12-04:00",
+  "last_completed_week_end": "2026-08-21",
+  "scenario": "surveillance",
+  "refit_schedule": "four_week",
+  "draws": 300,
+  "seed": 779453356,
+  "fit": {
+    "refit_every_weeks": 4,
+    "fit_origin_index": 84,
+    "completed_weeks": 86,
+    "training_counties": 2153,
+    "eligible_training_rows": 168061,
+    "first_case_events": 278,
+    "penalized_nll": 1776.9394971140314,
+    "training_end_week": "2026-08-07"
+  },
+  "source_csv": "C:\\Users\\nj7786\\Downloads\\MeaslesUS\\historical_county_snapshots\\measles_county_all_updates\\2026-08-21_709960552d10.csv",
+  "source_sha256": "455e867e2fdabc1da234020dbe81f68e3fe2f8851d537cd0b12d15d67689bd90",
+  "n_ambiguous_records": 88,
+  "unallocated_cases": 647,
+  "training": "Original 33-state panel, observed county-attributed cases only",
+  "case_rule": "A case removes its county from later first-event risk sets, but remains an incidence source in its reporting week and the following eight-week exposure window",
+  "probability": "Mean across draws of [at-risk indicator \u00d7 DG\u2013PCS first-report probability]",
+  "note": "Three priors share a fitted DG\u2013PCS coefficient vector because imputed excluded-state cases are intentionally omitted from training. Not three independently trained likelihood models."
+}
