@@ -1,0 +1,12 @@
+location_name,state,date,cases,status,candidates
+"Mid-Cumberland Region, Tennessee",TN,2025-03-17,1,SKIP_REGION_NEEDS_MEMBERSHIP,0
+"Mid-Cumberland Region, Tennessee",TN,2025-03-28,1,SKIP_REGION_NEEDS_MEMBERSHIP,0
+"Oklahoma, Oklahoma",OK,2025-03-25,7,SKIP_ANOMALOUS_40109,0
+"Oklahoma, Oklahoma",OK,2025-04-02,1,SKIP_ANOMALOUS_40109,0
+"Oklahoma, Oklahoma",OK,2025-04-15,1,SKIP_ANOMALOUS_40109,0
+"Oklahoma, Oklahoma",OK,2025-04-23,1,SKIP_ANOMALOUS_40109,0
+"Oklahoma, Oklahoma",OK,2025-04-25,2,SKIP_ANOMALOUS_40109,0
+"Upper Cumberland Region, Tennessee",TN,2025-03-30,1,SKIP_REGION_NEEDS_MEMBERSHIP,0
+"Upper Cumberland Region, Tennessee",TN,2025-03-31,1,SKIP_REGION_NEEDS_MEMBERSHIP,0
+"Upper Cumberland Region, Tennessee",TN,2025-04-14,1,SKIP_REGION_NEEDS_MEMBERSHIP,0
+"Upper Cumberland Region, Tennessee",TN,2025-04-16,1,SKIP_REGION_NEEDS_MEMBERSHIP,0
