@@ -1,3 +1,4 @@
 MeaslesUS/code.zip filter=lfs diff=lfs merge=lfs -text
 MeaslesUS/code/data/map_results.building.sqlite filter=lfs diff=lfs merge=lfs -text
 MeaslesUS/code/data/map_results.sqlite filter=lfs diff=lfs merge=lfs -text
+MeaslesUS/code/mapfig.zip filter=lfs diff=lfs merge=lfs -text
