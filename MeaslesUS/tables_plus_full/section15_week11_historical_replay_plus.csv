@@ -1,0 +1,5 @@
+Week,Model,At-risk counties,Top-10% flagged,First-case counties,Hits,Misses,Event capture,Hit counties,Missed counties
+11,Gravity + care-seeking (V2),2126,213,15,11,4,73.3,"Grant, KS; Andrews, TX; Cochran, TX; Erath, TX; Garza, TX; Hale, TX; Hockley, TX; Lamb, TX; Midland, TX; Travis, TX; Snohomish, WA","Tuolumne, CA; Morton, KS; Lamar, TX; Rockwall, TX"
+11,Non-citizen + Anabaptist (V3b),2126,213,15,11,4,73.3,"Grant, KS; Andrews, TX; Cochran, TX; Erath, TX; Garza, TX; Hale, TX; Hockley, TX; Lamb, TX; Midland, TX; Travis, TX; Snohomish, WA","Tuolumne, CA; Morton, KS; Lamar, TX; Rockwall, TX"
+11,Normalized mobility gravity (V4),2126,213,15,11,4,73.3,"Grant, KS; Andrews, TX; Cochran, TX; Erath, TX; Garza, TX; Hale, TX; Hockley, TX; Lamb, TX; Midland, TX; Travis, TX; Snohomish, WA","Tuolumne, CA; Morton, KS; Lamar, TX; Rockwall, TX"
+11,Four SVI themes (V5),2126,213,15,10,5,66.7,"Grant, KS; Andrews, TX; Cochran, TX; Erath, TX; Garza, TX; Hale, TX; Hockley, TX; Lamb, TX; Midland, TX; Travis, TX","Tuolumne, CA; Morton, KS; Lamar, TX; Rockwall, TX; Snohomish, WA"

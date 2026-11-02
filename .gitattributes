@@ -9,3 +9,4 @@ MeaslesUS/ks_latest/results.pkl filter=lfs diff=lfs merge=lfs -text
 MeaslesUS/ks_latest/results_plus.pkl filter=lfs diff=lfs merge=lfs -text
 MeaslesUS/ks_mid/results.pkl filter=lfs diff=lfs merge=lfs -text
 MeaslesUS/latent_county_sa_rolling_2d/timestamp_evaluation/county_predictions.csv.gz filter=lfs diff=lfs merge=lfs -text
+MeaslesUS/vintage/snaps.pkl filter=lfs diff=lfs merge=lfs -text

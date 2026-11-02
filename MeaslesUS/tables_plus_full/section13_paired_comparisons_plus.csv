@@ -1,0 +1,18 @@
+source,comparison,a,b,metric,diff_pts,lo,hi,P_a_better
+original boss comparison,"pooled holdout wk45+, all states",V2 care-seeking,B2 nearest recent case,top10,2.632,-5.79,11.111,0.712
+original boss comparison,"pooled holdout wk45+, all states",V2 care-seeking,B2 nearest recent case,top25,10.526,3.428,18.751,0.998
+original boss comparison,"pooled holdout wk45+, all states",V2 care-seeking,V1 gravity only,top10,1.579,-3.554,5.851,0.712
+original boss comparison,"pooled holdout wk45+, all states",V2 care-seeking,V1 gravity only,top25,9.474,5.485,14.286,1.0
+original boss comparison,"pooled holdout wk45+, all states",V3 +non-citizen,V2 care-seeking,top10,-0.526,-1.775,0.0,0.0
+original boss comparison,"pooled holdout wk45+, all states",V3 +non-citizen,V2 care-seeking,top25,-0.526,-1.778,0.0,0.0
+original boss comparison,"pooled holdout wk45+, all states",V2 care-seeking,B1 population rank,top10,20.526,5.262,33.007,0.994
+original boss comparison,"pooled holdout wk45+, all states",V2 care-seeking,B1 population rank,top25,24.211,13.888,31.978,1.0
+original boss comparison,"pooled holdout wk45+, all states",V2 care-seeking,B2 nearest recent case,AUC,0.043,0.005,0.096,0.987
+original boss comparison,"pooled holdout wk45+, all states",V2 care-seeking,V1 gravity only,AUC,0.034,0.019,0.051,1.0
+original boss comparison,"pooled holdout wk45+, all states",V3 +non-citizen,V2 care-seeking,AUC,-0.0,-0.001,0.001,0.313
+V4/V5 extension,"pooled holdout wk45+, all states",V4 + mobility gravity,V3b existing model,top10,0.526,-1.316,2.618,0.598
+V4/V5 extension,"pooled holdout wk45+, all states",V4 + mobility gravity,V3b existing model,top25,0.526,0.0,1.695,0.632
+V4/V5 extension,"pooled holdout wk45+, all states",V4 + mobility gravity,V3b existing model,AUC,0.002,0.0,0.004,0.973
+V4/V5 extension,"pooled holdout wk45+, all states",V5 + four SVI themes,V4 + mobility gravity,top10,3.684,0.61,7.374,0.986
+V4/V5 extension,"pooled holdout wk45+, all states",V5 + four SVI themes,V4 + mobility gravity,top25,-0.526,-3.261,2.198,0.282
+V4/V5 extension,"pooled holdout wk45+, all states",V5 + four SVI themes,V4 + mobility gravity,AUC,0.005,-0.004,0.014,0.843
