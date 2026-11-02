@@ -1,0 +1,22 @@
+{
+  "commit_hash": "simulated_precommit_20250418",
+  "snapshot_timestamp": "2025-04-18T00:00:00",
+  "last_completed_week_end": "2025-04-18",
+  "forecast_week_end": "2025-04-25",
+  "source_csv": "C:\\Users\\nj7786\\Downloads\\MeaslesUS\\historical_county_snapshots\\measles_county_all_updates\\2025-05-30_49c17066ce2c.csv",
+  "source_sha256": "8723a333582b64f9b5bd6cb2af334c94289e7009e1c226ab1cd4feca5918c072",
+  "model": "V2 DG+PCS, simulated precommit, fixed hyperparameters",
+  "gamma": 1.5,
+  "tau": 3.0,
+  "alpha": 0.5,
+  "rho": 100.0,
+  "N_counties": 2153,
+  "N_training_rows": 34157,
+  "N_at_risk_forecast": 2073,
+  "N_first_report_events_in_snapshot": 80,
+  "train_negative_log_likelihood": 422.81731118665783,
+  "phase": "simulated_precommit",
+  "is_actual_git_commit": false,
+  "folder": "C:\\Users\\nj7786\\Downloads\\MeaslesUS\\jhu_commit_replay_v2\\simulated_precommit_20250418",
+  "simulation_limitations": "Dates and case values taken retrospectively from first committed CSV; historical publication availability is unknowable."
+}
