@@ -1,0 +1,23 @@
+ESTIMATOR COMPARISON: FIXED MG+PCS PREDICTOR SET
+
+Predictors supplied to alternative estimators:
+  - log population
+  - MG exposure
+  - PCS exposure
+
+MG+PCS primary structural lock:
+  {'gamma': None, 'tau': 3.0, 'care_a': 0.5, 'care_rho': 100.0, 'mob_beta': 0.5}
+
+MG+PCS spatial structural lock:
+  {'gamma': None, 'tau': 3.0, 'care_a': 0.5, 'care_rho': 200.0, 'mob_beta': 0.5}
+
+Methods:
+  hazard_MG+PCS  = existing custom hazard model from corrected 2x2 (reference)
+  cloglog_GLM    = Binomial GLM, complementary-log-log link
+  logistic       = ordinary Binomial logit GLM
+  firth_logistic = Firth bias-reduced logistic regression
+  elastic_net    = logistic elastic net, C=1.0, l1_ratio=0.5
+  GAM            = additive cubic-spline logistic model, 5 knots/feature, degree=3, C=1.0
+
+All preprocessing is fitted within each training window. No holdout-driven tuning is performed.
+Social predictors and MCS are OFF.

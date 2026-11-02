@@ -1,0 +1,31 @@
+CORRECT 2x2 MOBILITY EXPERIMENT
+
+DG+PCS = boss distance gravity + boss synthetic population/distance care-seeking
+MG+PCS = normalized general-mobility gravity + boss synthetic care-seeking
+DG+MCS = boss distance gravity + empirical pharmacy OD care-seeking
+MG+MCS = normalized general-mobility gravity + empirical pharmacy OD care-seeking
+
+Non-citizen, Anabaptist and SVI are OFF.
+
+General mobility source: county_od_2024-10-07.csv.gz
+Pharmacy MCS source: county_to_county_pharmacy_counts.csv
+MCS normalization: visitor_count(j->i) / all pharmacy visitor_count leaving j, including j->j.
+MG normalization: trips(i->j) / all cross-county general trips leaving i.
+Both denominators are calculated from the full source files before restricting edges to model counties.
+
+Hyperparameter locking:
+  - DG+PCS tuned exactly as boss V2.
+  - MG+PCS holds tau/care_a/care_rho at boss values and tunes only mob_beta.
+  - DG/MG definitions are then reused unchanged in the MCS cells.
+
+PRIMARY LOCKS:
+  DG+PCS: {'gamma': 1.5, 'tau': 3.0, 'care_a': 0.5, 'care_rho': 100.0, 'mob_beta': None}
+  MG+PCS: {'gamma': None, 'tau': 3.0, 'care_a': 0.5, 'care_rho': 100.0, 'mob_beta': 0.5}
+  DG+MCS: {'gamma': 1.5, 'tau': 3.0, 'care_a': None, 'care_rho': None, 'mob_beta': None}
+  MG+MCS: {'gamma': None, 'tau': 3.0, 'care_a': None, 'care_rho': None, 'mob_beta': 0.5}
+
+SPATIAL-HOLDOUT LOCKS:
+  DG+PCS: {'gamma': 3.0, 'tau': 3.0, 'care_a': 0.5, 'care_rho': 200.0, 'mob_beta': None}
+  MG+PCS: {'gamma': None, 'tau': 3.0, 'care_a': 0.5, 'care_rho': 200.0, 'mob_beta': 0.5}
+  DG+MCS: {'gamma': 3.0, 'tau': 3.0, 'care_a': None, 'care_rho': None, 'mob_beta': None}
+  MG+MCS: {'gamma': None, 'tau': 3.0, 'care_a': None, 'care_rho': None, 'mob_beta': 0.5}

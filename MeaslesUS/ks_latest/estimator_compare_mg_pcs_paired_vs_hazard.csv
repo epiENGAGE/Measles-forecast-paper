@@ -1,0 +1,46 @@
+setting,method,reference,metric,diff,lo,hi,P_method_better
+Nationwide forward holdout wk45+,cloglog_GLM,hazard_MG+PCS,top10,-15.263157894736839,-25.87202874516307,-2.4539877300613524,0.006
+Nationwide forward holdout wk45+,cloglog_GLM,hazard_MG+PCS,top25,-18.947368421052634,-25.0,-10.897020725388598,0.0
+Nationwide forward holdout wk45+,cloglog_GLM,hazard_MG+PCS,AUC,-0.12034742495487272,-0.15182659260931194,-0.07551370261892724,0.0
+Nationwide forward holdout wk45+,logistic,hazard_MG+PCS,top10,-14.736842105263154,-25.426902113044118,-1.9105256792711454,0.0065
+Nationwide forward holdout wk45+,logistic,hazard_MG+PCS,top25,-18.42105263157895,-24.176267281105993,-10.778443113772463,0.0
+Nationwide forward holdout wk45+,logistic,hazard_MG+PCS,AUC,-0.0852860177319148,-0.10783603699012695,-0.05557424155727738,0.0
+Nationwide forward holdout wk45+,firth_logistic,hazard_MG+PCS,top10,-14.736842105263154,-25.426902113044118,-1.9105256792711454,0.0065
+Nationwide forward holdout wk45+,firth_logistic,hazard_MG+PCS,top25,-17.894736842105264,-23.849984922160655,-10.06700856865476,0.0
+Nationwide forward holdout wk45+,firth_logistic,hazard_MG+PCS,AUC,-0.08534237561679925,-0.10798653305772446,-0.0558539959520518,0.0
+Nationwide forward holdout wk45+,elastic_net,hazard_MG+PCS,top10,-14.736842105263154,-25.426902113044118,-1.9105256792711454,0.0065
+Nationwide forward holdout wk45+,elastic_net,hazard_MG+PCS,top25,-18.42105263157895,-24.176267281105993,-10.778443113772463,0.0
+Nationwide forward holdout wk45+,elastic_net,hazard_MG+PCS,AUC,-0.08527675181535732,-0.10782954545609068,-0.055578824388799054,0.0
+Nationwide forward holdout wk45+,GAM,hazard_MG+PCS,top10,-2.631578947368418,-9.346192085901771,4.6669590643274805,0.223
+Nationwide forward holdout wk45+,GAM,hazard_MG+PCS,top25,-5.263157894736836,-11.9320301899593,0.43859649122807154,0.029
+Nationwide forward holdout wk45+,GAM,hazard_MG+PCS,AUC,-0.00987541447383078,-0.027704949325355225,0.0054319030167244925,0.11333333333333333
+Nationwide validation wk8-44,cloglog_GLM,hazard_MG+PCS,top10,-20.382165605095544,-33.118101545253865,-8.839372765680855,0.0005
+Nationwide validation wk8-44,cloglog_GLM,hazard_MG+PCS,top25,-27.388535031847137,-39.723404255319146,-16.75970104182394,0.0
+Nationwide validation wk8-44,cloglog_GLM,hazard_MG+PCS,AUC,-0.2881189290963999,-0.39460205537799536,-0.1937649321414012,0.0
+Nationwide validation wk8-44,logistic,hazard_MG+PCS,top10,-2.547770700636942,-11.27217503494248,5.672028676383449,0.2435
+Nationwide validation wk8-44,logistic,hazard_MG+PCS,top25,-3.821656050955413,-10.078557585825024,2.7975377612248913,0.1075
+Nationwide validation wk8-44,logistic,hazard_MG+PCS,AUC,-0.07502222519227131,-0.1120102936124845,-0.03254081391367553,0.0
+Nationwide validation wk8-44,firth_logistic,hazard_MG+PCS,top10,-2.547770700636942,-11.27217503494248,5.672028676383449,0.2435
+Nationwide validation wk8-44,firth_logistic,hazard_MG+PCS,top25,-3.821656050955413,-10.078557585825024,2.7975377612248913,0.1075
+Nationwide validation wk8-44,firth_logistic,hazard_MG+PCS,AUC,-0.07095355000538928,-0.10712270047566366,-0.03014753041855891,0.0
+Nationwide validation wk8-44,elastic_net,hazard_MG+PCS,top10,-2.547770700636942,-11.27217503494248,5.672028676383449,0.2435
+Nationwide validation wk8-44,elastic_net,hazard_MG+PCS,top25,-3.821656050955413,-10.078557585825024,2.7975377612248913,0.1075
+Nationwide validation wk8-44,elastic_net,hazard_MG+PCS,AUC,-0.07565817565241739,-0.11262832295921398,-0.03358470135929311,0.0
+Nationwide validation wk8-44,GAM,hazard_MG+PCS,top10,-0.6369426751592355,-8.19869983041266,7.948344370860921,0.405
+Nationwide validation wk8-44,GAM,hazard_MG+PCS,top25,-5.095541401273895,-9.869644410613313,0.0,0.0235
+Nationwide validation wk8-44,GAM,hazard_MG+PCS,AUC,-0.04898166937886228,-0.07658026177783345,-0.022319095146507192,0.0
+Spatial holdout TX/NM/KS: trained on other states,cloglog_GLM,hazard_MG+PCS,top10,-11.688311688311687,-19.60830126443101,0.0,0.011
+Spatial holdout TX/NM/KS: trained on other states,cloglog_GLM,hazard_MG+PCS,top25,-18.181818181818187,-27.11924939467313,-8.60138248847927,0.0
+Spatial holdout TX/NM/KS: trained on other states,cloglog_GLM,hazard_MG+PCS,AUC,-0.17440171660950887,-0.23532660510285047,-0.12539382382875192,0.0
+Spatial holdout TX/NM/KS: trained on other states,logistic,hazard_MG+PCS,top10,-11.688311688311687,-19.60830126443101,0.0,0.011
+Spatial holdout TX/NM/KS: trained on other states,logistic,hazard_MG+PCS,top25,-16.883116883116887,-26.669014084507047,-5.967954345917489,0.0015
+Spatial holdout TX/NM/KS: trained on other states,logistic,hazard_MG+PCS,AUC,-0.17148547372868506,-0.2325424178073032,-0.12304416608190308,0.0
+Spatial holdout TX/NM/KS: trained on other states,firth_logistic,hazard_MG+PCS,top10,-11.688311688311687,-19.60830126443101,0.0,0.011
+Spatial holdout TX/NM/KS: trained on other states,firth_logistic,hazard_MG+PCS,top25,-16.883116883116887,-26.669014084507047,-5.967954345917489,0.0015
+Spatial holdout TX/NM/KS: trained on other states,firth_logistic,hazard_MG+PCS,AUC,-0.17103357746805203,-0.2320780198937475,-0.12254141968870519,0.0
+Spatial holdout TX/NM/KS: trained on other states,elastic_net,hazard_MG+PCS,top10,-11.688311688311687,-19.60830126443101,0.0,0.011
+Spatial holdout TX/NM/KS: trained on other states,elastic_net,hazard_MG+PCS,top25,-16.883116883116887,-26.669014084507047,-5.967954345917489,0.0015
+Spatial holdout TX/NM/KS: trained on other states,elastic_net,hazard_MG+PCS,AUC,-0.17130403375975978,-0.23234207599463524,-0.12291049357108366,0.0
+Spatial holdout TX/NM/KS: trained on other states,GAM,hazard_MG+PCS,top10,1.2987012987012991,-8.645224171539965,11.904761904761907,0.538
+Spatial holdout TX/NM/KS: trained on other states,GAM,hazard_MG+PCS,top25,2.5974025974025983,-2.298850574712652,8.108108108108114,0.799
+Spatial holdout TX/NM/KS: trained on other states,GAM,hazard_MG+PCS,AUC,-0.0016146453572662978,-0.025115552675387752,0.024876628741528486,0.46

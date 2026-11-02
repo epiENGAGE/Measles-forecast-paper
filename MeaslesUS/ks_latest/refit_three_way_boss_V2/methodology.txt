@@ -1,0 +1,28 @@
+THREE-WAY COEFFICIENT REFITTING SENSITIVITY: FROZEN / EVERY 4 / WEEKLY
+panel=ks_latest engine=boss model=V2
+locked structural hyperparameters=(1.5, 3.0, 0.5, 100.0)
+parameter source=cached C:\Users\nj7786\Downloads\MeaslesUS\ks_latest\results.pkl
+panel weeks=92, full case events=360
+primary evaluated weeks >=45, events=190, weeks=47
+FROZEN: one fit at start of week 45 using all labels from weeks 0..44 only.
+FOUR: fits at weeks 8,12,...,44,48,... based solely on prior labels.
+WEEKLY: fits every week from week 8 based solely on earlier labels.
+Four-week arm uses week-44 fit at evaluation weeks 45-47, whereas
+frozen arm uses week-45 fit using one extra week of training data.
+All three: recent measles incidence and exposure measures update weekly.
+All three: same panel, risk sets, feature transformations, locked hyperparameters.
+PRIMARY metrics use RAW predictions: coefficients are truly frozen from week 45.
+SECONDARY cal: source four-week hazard scaling is updated from previously
+observed predictions/outcomes; only coefficients are frozen. Frozen arm uses
+four-week predictions prior to week 45 solely as calibration warm-up.
+Calibrated scores may reorder counties across focal vs non-focal groups.
+Metric counts/c-index are calculated within each forecast-week risk set.
+Pooled AUC reported descriptively, not week-risk-set concordance.
+The paired 95% bootstrap resamples full weeks (including zero-event weeks)
+and reports differences: every4 minus frozen, weekly minus frozen,
+and weekly minus every4. Bootstrap repeats=2000
+CIs do not establish equivalence or transportability to another outbreak.
+No retrospective spatial holdout: it was fitted using future calendar weeks.
+Reuse message: Reused previously validated 4-week and 1-week predictions from C:\Users\nj7786\Downloads\MeaslesUS\ks_latest\refit_frequency_boss_V2\predictions.pkl. (If input feature files changed, rerun with --no-reuse-previous.)
+Reference reproduction: Four-week reproducibility against existing pooled raw predictions: 89936 rows; max absolute difference=1.110223e-16; mean absolute difference=2.7762779e-17. If non-negligible, check numeric convergence / source version before interpretation.
+Runtime seconds=2.28

@@ -1,0 +1,19 @@
+setting,method,reference,metric,diff,lo,hi,P_method_better
+Nationwide forward holdout wk45+,ensemble_50_50,hazard_MG+PCS,top10,2.6315789473684292,-1.5155380333951747,7.109851049424505,0.856
+Nationwide forward holdout wk45+,ensemble_50_50,hazard_MG+PCS,top25,-0.5263157894736858,-3.030687586525158,1.8867924528301883,0.2635
+Nationwide forward holdout wk45+,ensemble_50_50,hazard_MG+PCS,AUC,0.003721203818495833,-0.0052477119667117544,0.012606855755983097,0.8166666666666667
+Nationwide forward holdout wk45+,ensemble_validation_AUC_weight,hazard_MG+PCS,top10,0.0,0.0,0.0,0.0
+Nationwide forward holdout wk45+,ensemble_validation_AUC_weight,hazard_MG+PCS,top25,0.0,0.0,0.0,0.0
+Nationwide forward holdout wk45+,ensemble_validation_AUC_weight,hazard_MG+PCS,AUC,0.0,0.0,0.0,0.0
+Nationwide validation wk8-44,ensemble_50_50,hazard_MG+PCS,top10,0.6369426751592355,-4.167290419161674,6.923796791443844,0.5105
+Nationwide validation wk8-44,ensemble_50_50,hazard_MG+PCS,top25,-0.6369426751592355,-3.937266887691674,2.6096158270071226,0.2795
+Nationwide validation wk8-44,ensemble_50_50,hazard_MG+PCS,AUC,-0.010208790024321068,-0.016652984457257818,-0.0018404332205364784,0.01
+Nationwide validation wk8-44,ensemble_validation_AUC_weight,hazard_MG+PCS,top10,0.0,0.0,0.0,0.0
+Nationwide validation wk8-44,ensemble_validation_AUC_weight,hazard_MG+PCS,top25,0.0,0.0,0.0,0.0
+Nationwide validation wk8-44,ensemble_validation_AUC_weight,hazard_MG+PCS,AUC,0.0,0.0,0.0,0.0
+Spatial holdout TX/NM/KS: trained on other states,ensemble_50_50,hazard_MG+PCS,top10,3.8961038961038916,0.0,10.204081632653056,0.953
+Spatial holdout TX/NM/KS: trained on other states,ensemble_50_50,hazard_MG+PCS,top25,2.5974025974025983,0.0,6.451612903225801,0.869
+Spatial holdout TX/NM/KS: trained on other states,ensemble_50_50,hazard_MG+PCS,AUC,0.007389632537212143,-0.0017737452017513615,0.020987984929842843,0.9266666666666666
+Spatial holdout TX/NM/KS: trained on other states,ensemble_validation_AUC_weight,hazard_MG+PCS,top10,0.0,0.0,0.0,0.0
+Spatial holdout TX/NM/KS: trained on other states,ensemble_validation_AUC_weight,hazard_MG+PCS,top25,0.0,0.0,0.0,0.0
+Spatial holdout TX/NM/KS: trained on other states,ensemble_validation_AUC_weight,hazard_MG+PCS,AUC,0.0,0.0,0.0,0.0
