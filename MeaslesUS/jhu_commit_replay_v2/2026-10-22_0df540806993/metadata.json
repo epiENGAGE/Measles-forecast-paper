@@ -1,0 +1,18 @@
+{
+  "commit_hash": "0df5408069938a2981751d99db44ad520f2126fd",
+  "snapshot_timestamp": "2026-10-22 16:40:27+00:00",
+  "last_completed_week_end": "2026-10-16",
+  "forecast_week_end": "2026-10-23",
+  "source_csv": "C:\\Users\\nj7786\\Downloads\\MeaslesUS\\historical_county_snapshots\\measles_county_all_updates\\2026-10-22_0df540806993.csv",
+  "source_sha256": "6cd9c070684724795f9e3270d5ad36f676a63499980f769adc6875f1f5bb0a50",
+  "model": "V2 DG+PCS (fixed prespecified hyperparameters; refit per commit)",
+  "gamma": 1.5,
+  "tau": 3.0,
+  "alpha": 0.5,
+  "rho": 100.0,
+  "N_counties": 2153,
+  "N_training_rows": 186388,
+  "N_at_risk_forecast": 1779,
+  "N_first_report_events_in_snapshot": 374,
+  "train_negative_log_likelihood": 2318.3352161376984
+}
