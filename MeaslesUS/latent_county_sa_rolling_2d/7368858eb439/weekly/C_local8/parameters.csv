@@ -1,0 +1,7 @@
+parameter,estimate
+log_baseline,-6.609360410192324
+log_gravity,-16.0
+log_care_flow,-3.8195963075041672
+population_exponent,0.8353791229506464
+noncitizen_effect,0.0
+plain_effect,0.0
