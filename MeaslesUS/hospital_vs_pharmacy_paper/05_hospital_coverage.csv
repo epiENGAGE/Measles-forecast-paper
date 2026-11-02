@@ -1,0 +1,9 @@
+measure,value
+hospital_records_selected,5216.0
+hospital_counties_selected,2502.0
+hospital_facilities_with_invalid_or_unknown_beds,196.0
+panel_counties,2153.0
+panel_counties_no_listed_facility,454.0
+panel_counties_with_missing_facility_beds,83.0
+total_panel_LISTED_beds,601786.0
+pseudo_bed_floor_per_county,1.0

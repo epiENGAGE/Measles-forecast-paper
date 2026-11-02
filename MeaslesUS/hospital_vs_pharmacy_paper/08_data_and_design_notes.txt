@@ -1,0 +1,17 @@
+PROJECT: C:\Users\nj7786\Downloads\MeaslesUS
+PANEL: ks_latest (2153 counties; 92 weeks)
+PHARMACY FILE: C:\Users\nj7786\Downloads\MeaslesUS\county_to_county_pharmacy_counts.csv
+HOSPITAL FILE: C:\Users\nj7786\Downloads\MeaslesUS\hospital_bed_audit\hifld_hospitals_raw.csv
+HOSPITAL FILE MODIFIED: 2026-11-01 14:07:28.652141
+HIFLD facility type restriction: general acute care and critical access when TYPE field exists.
+Nonnegative known bed counts summed by county, excludes missing/negative values.
+HCS pseudo-bed floor: 1
+HCS development-selected: a=0.5; rho=100 km
+DG parameters: gamma=1.5, tau=3.0; PCS a=0.5, rho=100.0
+Same risk set, case exposure and recalibration for all three models.
+Retrospective final-outcome panel, NOT timestamp-based surveillance replay.
+NO patient travel observed; hospital capacity is destination attractiveness proxy.
+Hospital file as-of-date and provenance MUST be verified before manuscript inclusion.
+Expected-manuscript panel/holdout match (2153 counties/190 events): True
+Optimizer warnings: none
+Runtime seconds: 195.5

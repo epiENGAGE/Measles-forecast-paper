@@ -1,0 +1,5 @@
+contrast,metric,difference_pp,lower_95_pp,upper_95_pp
+Listed hospital beds (count) minus saved DG-PCS,top10,-33.3333,-42.3536,-22.4292
+Listed hospital beds (count) minus saved DG-PCS,top25,-25.3333,-31.4294,-17.3904
+Listed beds per 100k minus saved DG-PCS,top10,-53.3333,-60.8440,-45.4528
+Listed beds per 100k minus saved DG-PCS,top25,-60.6667,-68.6145,-51.4701

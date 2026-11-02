@@ -1,0 +1,2 @@
+file,records_with_valid_fips,counties_with_listed_facilities,facilities_with_known_nonnegative_beds,facilities_with_missing_or_invalid_beds,counties_with_any_unknown_bed_count,analysis_panel_counties,analysis_panel_counties_with_facility_record,panel_source
+C:\Users\nj7786\Downloads\MeaslesUS\hospital_bed_audit\hifld_hospitals_raw.csv,5216,2502,5020,196,151,2153,1699,ks_latest
