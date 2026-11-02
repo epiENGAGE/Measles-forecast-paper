@@ -1,0 +1,11 @@
+{
+  "rule": "C_local8",
+  "completed_weeks": 22,
+  "fit_origin_index": 22,
+  "training_rows": 46566,
+  "episode_events": 115,
+  "first_events_ever": 114,
+  "penalized_nll": 633.3941638590353,
+  "training_end_week": "2025-05-30",
+  "national_observed_counties_used_only_for_neighborhood_clock": false
+}
