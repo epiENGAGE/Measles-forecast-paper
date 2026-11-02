@@ -1,0 +1,29 @@
+{
+  "commit_hash": "775b98a7db7450a1cd427a8e1087929f25f4515d",
+  "phase": "actual_jhu_commit",
+  "snapshot_timestamp": "2025-09-22 17:32:54-04:00",
+  "last_completed_week_end": "2025-09-19",
+  "scenario": "uniform",
+  "refit_schedule": "weekly",
+  "draws": 300,
+  "seed": 1930388045,
+  "fit": {
+    "refit_every_weeks": 1,
+    "fit_origin_index": 38,
+    "early_history_adaptive_fit": false,
+    "completed_weeks": 38,
+    "training_counties": 2153,
+    "eligible_training_rows": 78715,
+    "first_case_events": 161,
+    "penalized_nll": 954.435311505417,
+    "training_end_week": "2025-09-19"
+  },
+  "source_csv": "C:\\Users\\nj7786\\Downloads\\MeaslesUS\\historical_county_snapshots\\measles_county_all_updates\\2025-09-22_775b98a7db74.csv",
+  "source_sha256": "4b072652225b57f678176cc2e6786b52c74c2867370dd9c4df0640de2364026d",
+  "n_ambiguous_records": 10,
+  "unallocated_cases": 65,
+  "training": "Original 33-state panel, observed county-attributed cases only",
+  "case_rule": "A case removes its county from later first-event risk sets, but remains an incidence source in its reporting week and the following eight-week exposure window",
+  "probability": "Mean across draws of [at-risk indicator \u00d7 DG\u2013PCS first-report probability]",
+  "note": "Three allocation priors share fitted DG\u2013PCS V2 coefficients. Early-origin adaptive fitting uses all currently available weeks when W < 8."
+}
