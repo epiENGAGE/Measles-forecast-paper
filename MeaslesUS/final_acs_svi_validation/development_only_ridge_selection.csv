@@ -1,0 +1,4 @@
+ridge,dev_nll_per_countyweek,n_dev_events,n_fit_events,coefficients_at_bounds
+0.5,0.005979284636982832,22,78,0
+5.0,0.005979284636982832,22,78,0
+25.0,0.005979284636982832,22,78,0

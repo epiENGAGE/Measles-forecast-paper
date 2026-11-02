@@ -1,0 +1,42 @@
+FINAL ACS/SVI VALIDATION — diagnostic + held-out-geography rolling tests
+Project: C:\Users\nj7786\Downloads\MeaslesUS
+Panel: 2153 counties, 92 target weeks; 13 fixed pre-outbreak predictors.
+Reference hyperparameters from saved V2: (1.5, 3.0, 0.5, 100.0)
+1) EXACT BASELINE REPRODUCTION
+Original saved V2 hits: {'events': 190, 'top10_hits': 98, 'top25_hits': 148, 'top10_pct': 51.578947368421055, 'top25_pct': 77.89473684210526}
+Reproduced original-method V2 hits: {'events': 190, 'top10_hits': 98, 'top25_hits': 148, 'top10_pct': 51.578947368421055, 'top25_pct': 77.89473684210526}
+Weeks still differing after original optimization reconstruction: []
+Exact original baseline reproduction matched: True
+
+2) SELECT RIDGE ON DEVELOPMENT DATA ONLY (non-TX/NM/KS counties, weeks 0-44)
+Locked ridge after development-only validation: 0.5
+
+3) ROLLING SPATIAL TRANSFER (fit only OTHER 30 STATES using earlier weeks; predict TX/NM/KS)
+
+4) STRICT GEOGRAPHY + TIME TEST: train only other states through week 44; predict TX/NM/KS in weeks 45..91 with fixed coefficients
+Strict geo + time holdout results:
+                   period                       model  events  top10_hits  top25_hits      AUC  logloss    Brier
+strict_geography_and_time            DG--PCS baseline       7           2           3 0.740648 0.004076 0.000476
+strict_geography_and_time DG--PCS + all 9 ACS + 4 SVI       7           1           2 0.652139 0.004256 0.000470
+Rolling geographic-transfer performance:
+                       period                       model  events  top10_hits  top25_hits      AUC  logloss    Brier
+       geo_transfer_all_weeks            DG--PCS baseline      68          25          37 0.667751 0.017779 0.002458
+       geo_transfer_all_weeks DG--PCS + all 9 ACS + 4 SVI      68          22          33 0.635615 0.019651 0.002456
+     geo_transfer_development            DG--PCS baseline      61          24          34 0.669053 0.034165 0.004849
+     geo_transfer_development DG--PCS + all 9 ACS + 4 SVI      61          20          31 0.648659 0.037821 0.004845
+geo_transfer_post_development            DG--PCS baseline       7           1           3 0.620050 0.004135 0.000468
+geo_transfer_post_development DG--PCS + all 9 ACS + 4 SVI       7           2           2 0.513635 0.004520 0.000468
+     geo_transfer_later_weeks            DG--PCS baseline       2           1           2 0.946464 0.002223 0.000263
+     geo_transfer_later_weeks DG--PCS + all 9 ACS + 4 SVI       2           1           1 0.818122 0.002320 0.000262
+Complexity: 13 added coefficients; median absolute coefficient per origin 0.278; fraction at +/-1.5 bounds 0.000.
+
+Previous exploratory 32-comparison-adjusted national holdout intervals (from prior run):
+threshold  delta_capture_pp  ci95_simultaneous_low  ci95_simultaneous_high
+    top10          5.789474               0.558653               11.020294
+    top25          2.105263              -3.125557                7.336084
+
+5) INTERPRETATION / INDEPENDENCE
+These are retrospective geographic-transfer tests with pre-week refitting. Model parameters were never estimated from TX/NM/KS outcomes in this test; time-varying exposures can include their previously reported cases.
+The ACS+SVI model was originally noticed after reviewing the national forward holdout, and TX/NM/KS were also used previously in geographic validation. These tests are therefore meaningful robustness evidence, NOT independent confirmation.
+A genuinely untouched confirmatory evaluation requires new outbreak periods or a previously unexamined geography. No current historical script can manufacture such data.
+Report both improvements and failures, and do not replace manuscript reference results solely from these exploratory tests.
