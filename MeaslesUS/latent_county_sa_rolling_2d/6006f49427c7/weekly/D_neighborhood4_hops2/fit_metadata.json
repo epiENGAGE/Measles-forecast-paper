@@ -1,0 +1,11 @@
+{
+  "rule": "D_neighborhood4_hops2",
+  "completed_weeks": 46,
+  "fit_origin_index": 46,
+  "training_rows": 96982,
+  "episode_events": 187,
+  "first_events_ever": 166,
+  "penalized_nll": 1114.3291739875003,
+  "training_end_week": "2025-11-14",
+  "national_observed_counties_used_only_for_neighborhood_clock": true
+}
