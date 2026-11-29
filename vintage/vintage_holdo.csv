@@ -1,0 +1,8 @@
+model,events,AUC,top10,top10_ci,top25,top25_ci
+REAL-TIME snapshots: Gravity,192,0.815,55,48-62,73,65-79
+REAL-TIME snapshots: Gravity + care-seeking,192,0.834,58,52-64,76,69-82
+REAL-TIME snapshots: + non-citizen,192,0.834,58,52-64,76,69-82
+REAL-TIME snapshots: nearest recent case,192,0.776,51,40-59,67,57-75
+REAL-TIME snapshots: population rank,192,0.713,31,23-42,54,47-63
+FINAL data (earlier backtest): Gravity + care-seeking,190,0.83,52,43-59,77,71-83
+FINAL data (earlier backtest): nearest recent case,190,0.789,49,40-57,67,58-75

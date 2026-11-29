@@ -1,0 +1,2 @@
+counties,weeks,total_first_reports,holdout_first_reports,hospital_a,hospital_rho_km,hospital_total_beds,vax_missing_pct,calibration,hcs_specification,structural_selection,fit_schedule
+2153,92,360,190,1.0,200.0,601786.0,33.7203901532745,historical preceding predictions,"additive to PCS, not replacing PCS",development weeks 0-44,weekly past-only through weeks 8-91
