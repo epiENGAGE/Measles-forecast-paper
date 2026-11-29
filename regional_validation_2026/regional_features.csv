@@ -1,0 +1,6 @@
+region,states,counties,median_county_population,mean_county_population,first_report_count_total,pct_counties_ever_reported,pct_first_reports_in_most_populous_10pct,median_first_report_week,events_weeks_8_91,events_weeks_45_91
+TX/NM/KS,"TX, NM, KS",392,14731.0,87478.89540816327,77,19.642857142857142,28.571428571428573,15.0,68,7
+West,"AZ, CA, CO, ID, MT, NV, WA, WY",316,22584.0,210811.45569620252,73,23.10126582278481,32.87671232876713,33.0,73,33
+South,"AR, DE, FL, GA, KY, MS, NC, SC, WV",707,26585.0,86615.0919377652,60,8.486562942008486,50.0,56.5,58,44
+Midwest,"IN, MI, MO, ND, OH, SD, WI",569,27509.0,74377.45694200351,80,14.059753954305801,22.5,61.0,80,48
+Northeast,"CT, ME, NH, NY, PA, RI",169,90836.0,239264.57396449705,70,41.42011834319527,11.428571428571429,85.0,68,58

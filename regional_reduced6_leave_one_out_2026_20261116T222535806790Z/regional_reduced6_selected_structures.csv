@@ -1,0 +1,13 @@
+region,geography,model,gamma,tau,a,rho_km,ridge,penalized_nll
+ALL,included,baseline,1.5,3.0,0.5,100.0,0.5,1019.7820966010303
+ALL,included,reduced6,3.0,3.0,0.5,200.0,25.0,1011.972411686045
+TX/NM/KS,held_out,baseline,3.0,3.0,1.0,200.0,0.5,656.4287983011671
+TX/NM/KS,held_out,reduced6,1.5,3.0,0.5,200.0,0.5,648.9371909997564
+West,held_out,baseline,1.5,3.0,0.5,100.0,0.5,777.7422454580318
+West,held_out,reduced6,1.5,3.0,0.5,100.0,25.0,768.876582320853
+South,held_out,baseline,1.5,3.0,0.5,100.0,0.5,895.1893725620365
+South,held_out,reduced6,1.5,3.0,0.5,100.0,25.0,889.0066653780527
+Midwest,held_out,baseline,1.5,3.0,0.5,100.0,0.5,793.8923626752078
+Midwest,held_out,reduced6,1.5,3.0,0.5,100.0,25.0,788.2046014683549
+Northeast,held_out,baseline,1.5,3.0,0.5,100.0,0.5,940.4046864320106
+Northeast,held_out,reduced6,1.5,3.0,0.5,100.0,25.0,933.828912733439

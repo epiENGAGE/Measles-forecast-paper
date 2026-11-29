@@ -1,0 +1,7 @@
+metric,comparison,events,dgpcs_hits,benchmark_hits,additional_first_reports,difference_pp,paired_95ci_low_pp,paired_95ci_high_pp,bootstrap_replicates,source_weekly_file
+Top 25%,DG+PCS minus Distance to recent cases,190,148,128,20,10.526315789473685,3.5175879396984926,18.857142857142858,20000,C:\Users\nj7786\Downloads\MeaslesUS\figure2_seven_models_20261117_091550_544317\figure2_weekly_hits.csv
+Top 25%,DG+PCS minus Distance-gravity,190,148,131,17,8.947368421052632,5.2631578947368425,13.592563238887758,20000,C:\Users\nj7786\Downloads\MeaslesUS\figure2_seven_models_20261117_091550_544317\figure2_weekly_hits.csv
+Top 25%,DG+PCS minus Population only,190,148,102,46,24.210526315789473,13.793103448275861,32.6271186440678,20000,C:\Users\nj7786\Downloads\MeaslesUS\figure2_seven_models_20261117_091550_544317\figure2_weekly_hits.csv
+Top 10%,DG+PCS minus Distance to recent cases,190,99,93,6,3.1578947368421053,-5.26379048582996,11.926605504587156,20000,C:\Users\nj7786\Downloads\MeaslesUS\figure2_seven_models_20261117_091550_544317\figure2_weekly_hits.csv
+Top 10%,DG+PCS minus Distance-gravity,190,99,97,2,1.0526315789473684,-4.2105263157894735,5.769230769230769,20000,C:\Users\nj7786\Downloads\MeaslesUS\figure2_seven_models_20261117_091550_544317\figure2_weekly_hits.csv
+Top 10%,DG+PCS minus Population only,190,99,59,40,21.05263157894737,4.761904761904762,33.8096094552929,20000,C:\Users\nj7786\Downloads\MeaslesUS\figure2_seven_models_20261117_091550_544317\figure2_weekly_hits.csv

@@ -1,0 +1,33 @@
+\begin{table}[!htbp]
+\centering
+\caption{National forecasting performance during weeks 45--91 (190 first county reports). Values report first reports captured/190, the corresponding percentage, and the 95\% percentile confidence interval from 20,000 forecast-week bootstrap resamples. AUC is calculated from the saved national model-comparison results.}
+\label{tab:model_comparison}
+\scriptsize
+\renewcommand{\arraystretch}{1.12}
+\begin{tabular}{p{4.5cm}lll}
+\toprule
+Model & Highest-risk 10\% (95\% CI) & Highest-risk 25\% (95\% CI) & AUC \\
+\midrule
+Population only & 59/190 (31.1\%; 21.6--43.1\%) & 102/190 (53.7\%; 46.3--62.9\%) & 0.712 \\
+Proximity to recent cases & 93/190 (48.9\%; 40.0--57.3\%) & 128/190 (67.4\%; 57.7--75.4\%) & 0.788 \\
+Distance-weighted exposure (DWE) & 97/190 (51.1\%; 43.5--58.3\%) & 131/190 (68.9\%; 60.9--75.7\%) & 0.800 \\
+\midrule
+DG+PCS & 99/190 (52.1\%; 43.3--59.8\%) & 148/190 (77.9\%; 70.8--84.0\%) & 0.832 \\
+DG+PCS + HCS & 99/190 (52.1\%; 43.3--59.8\%) & 148/190 (77.9\%; 70.8--84.0\%) & 0.832 \\
+DG+PCS + MMR & 98/190 (51.6\%; 42.9--58.8\%) & 149/190 (78.4\%; 71.4--84.5\%) & 0.837 \\
+DG+PCS + MMR + HCS & 98/190 (51.6\%; 42.9--58.8\%) & 149/190 (78.4\%; 71.4--84.5\%) & 0.837 \\
+DG+PCS + MCS & 101/190 (53.2\%; 44.1--60.5\%) & 150/190 (78.9\%; 71.5--85.3\%) & 0.836 \\
+DG+PCS + MCS + HCS & 101/190 (53.2\%; 44.1--60.5\%) & 150/190 (78.9\%; 71.5--85.3\%) & 0.836 \\
+DG+PCS + MCS + MMR & 98/190 (51.6\%; 43.4--59.0\%) & 149/190 (78.4\%; 71.0--85.0\%) & 0.842 \\
+DG+PCS + MCS + MMR + HCS & 98/190 (51.6\%; 43.4--59.0\%) & 149/190 (78.4\%; 71.0--85.0\%) & 0.842 \\
+DG+PCS + ACS/SVI & 105/190 (55.3\%; 47.0--62.2\%) & 149/190 (78.4\%; 72.5--84.2\%) & 0.840 \\
+DG+PCS + ACS/SVI + HCS & 105/190 (55.3\%; 47.0--62.2\%) & 149/190 (78.4\%; 72.5--84.2\%) & 0.840 \\
+DG+PCS + ACS/SVI + MMR & 101/190 (53.2\%; 45.4--59.8\%) & 153/190 (80.5\%; 74.3--86.5\%) & 0.844 \\
+DG+PCS + ACS/SVI + MMR + HCS & 101/190 (53.2\%; 45.4--59.8\%) & 153/190 (80.5\%; 74.3--86.5\%) & 0.844 \\
+DG+PCS + ACS/SVI + MCS & 105/190 (55.3\%; 47.0--62.2\%) & 149/190 (78.4\%; 71.8--84.6\%) & 0.841 \\
+DG+PCS + ACS/SVI + MCS + HCS & 105/190 (55.3\%; 47.0--62.2\%) & 149/190 (78.4\%; 71.8--84.6\%) & 0.841 \\
+DG+PCS + ACS/SVI + MCS + MMR & 102/190 (53.7\%; 45.9--60.3\%) & 152/190 (80.0\%; 74.0--85.7\%) & 0.845 \\
+DG+PCS + ACS/SVI + MCS + MMR + HCS & 102/190 (53.7\%; 45.9--60.3\%) & 152/190 (80.0\%; 74.0--85.7\%) & 0.845 \\
+\bottomrule
+\end{tabular}
+\end{table}

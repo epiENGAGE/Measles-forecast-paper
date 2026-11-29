@@ -1,0 +1,33 @@
+model,geography,events,hit10,hit25,capture10,capture25,note
+DG+PCS + ACS/SVI + MCS + MMR,held_out,190,67,109,35.26315789473684,57.36842105263158,Regional AUCs in sixteen_geographic_regional_metrics.csv
+DG+PCS + ACS/SVI + MCS + MMR + HCS,held_out,190,67,109,35.26315789473684,57.36842105263158,Regional AUCs in sixteen_geographic_regional_metrics.csv
+DG+PCS,held_out,190,66,108,34.73684210526316,56.8421052631579,Regional AUCs in sixteen_geographic_regional_metrics.csv
+DG+PCS + MCS,held_out,190,67,107,35.26315789473684,56.31578947368421,Regional AUCs in sixteen_geographic_regional_metrics.csv
+DG+PCS + MCS + HCS,held_out,190,67,107,35.26315789473684,56.31578947368421,Regional AUCs in sixteen_geographic_regional_metrics.csv
+DG+PCS + ACS/SVI + MCS + HCS,held_out,190,65,107,34.21052631578947,56.31578947368421,Regional AUCs in sixteen_geographic_regional_metrics.csv
+DG+PCS + HCS,held_out,190,65,107,34.21052631578947,56.31578947368421,Regional AUCs in sixteen_geographic_regional_metrics.csv
+DG+PCS + ACS/SVI + MMR,held_out,190,64,107,33.68421052631579,56.31578947368421,Regional AUCs in sixteen_geographic_regional_metrics.csv
+DG+PCS + ACS/SVI + MMR + HCS,held_out,190,64,107,33.68421052631579,56.31578947368421,Regional AUCs in sixteen_geographic_regional_metrics.csv
+DG+PCS + MCS + MMR,held_out,190,65,106,34.21052631578947,55.78947368421053,Regional AUCs in sixteen_geographic_regional_metrics.csv
+DG+PCS + MCS + MMR + HCS,held_out,190,65,106,34.21052631578947,55.78947368421053,Regional AUCs in sixteen_geographic_regional_metrics.csv
+DG+PCS + ACS/SVI + MCS,held_out,190,64,106,33.68421052631579,55.78947368421053,Regional AUCs in sixteen_geographic_regional_metrics.csv
+DG+PCS + MMR,held_out,190,66,105,34.73684210526316,55.26315789473684,Regional AUCs in sixteen_geographic_regional_metrics.csv
+DG+PCS + MMR + HCS,held_out,190,66,105,34.73684210526316,55.26315789473684,Regional AUCs in sixteen_geographic_regional_metrics.csv
+DG+PCS + ACS/SVI + HCS,held_out,190,65,104,34.21052631578947,54.73684210526316,Regional AUCs in sixteen_geographic_regional_metrics.csv
+DG+PCS + ACS/SVI,held_out,190,64,104,33.68421052631579,54.73684210526316,Regional AUCs in sixteen_geographic_regional_metrics.csv
+DG+PCS + ACS/SVI + MCS + MMR,included,190,68,111,35.78947368421053,58.421052631578945,Regional AUCs in sixteen_geographic_regional_metrics.csv
+DG+PCS + ACS/SVI + MCS + MMR + HCS,included,190,68,111,35.78947368421053,58.421052631578945,Regional AUCs in sixteen_geographic_regional_metrics.csv
+DG+PCS + ACS/SVI + MCS,included,190,66,110,34.73684210526316,57.89473684210526,Regional AUCs in sixteen_geographic_regional_metrics.csv
+DG+PCS + ACS/SVI + MCS + HCS,included,190,66,110,34.73684210526316,57.89473684210526,Regional AUCs in sixteen_geographic_regional_metrics.csv
+DG+PCS + ACS/SVI,included,190,64,109,33.68421052631579,57.36842105263158,Regional AUCs in sixteen_geographic_regional_metrics.csv
+DG+PCS + ACS/SVI + HCS,included,190,64,109,33.68421052631579,57.36842105263158,Regional AUCs in sixteen_geographic_regional_metrics.csv
+DG+PCS + ACS/SVI + MMR,included,190,67,108,35.26315789473684,56.8421052631579,Regional AUCs in sixteen_geographic_regional_metrics.csv
+DG+PCS + ACS/SVI + MMR + HCS,included,190,67,108,35.26315789473684,56.8421052631579,Regional AUCs in sixteen_geographic_regional_metrics.csv
+DG+PCS + MCS,included,190,68,107,35.78947368421053,56.31578947368421,Regional AUCs in sixteen_geographic_regional_metrics.csv
+DG+PCS + MCS + HCS,included,190,68,107,35.78947368421053,56.31578947368421,Regional AUCs in sixteen_geographic_regional_metrics.csv
+DG+PCS,included,190,68,105,35.78947368421053,55.26315789473684,Regional AUCs in sixteen_geographic_regional_metrics.csv
+DG+PCS + HCS,included,190,68,105,35.78947368421053,55.26315789473684,Regional AUCs in sixteen_geographic_regional_metrics.csv
+DG+PCS + MCS + MMR,included,190,68,104,35.78947368421053,54.73684210526316,Regional AUCs in sixteen_geographic_regional_metrics.csv
+DG+PCS + MCS + MMR + HCS,included,190,68,104,35.78947368421053,54.73684210526316,Regional AUCs in sixteen_geographic_regional_metrics.csv
+DG+PCS + MMR,included,190,68,104,35.78947368421053,54.73684210526316,Regional AUCs in sixteen_geographic_regional_metrics.csv
+DG+PCS + MMR + HCS,included,190,68,104,35.78947368421053,54.73684210526316,Regional AUCs in sixteen_geographic_regional_metrics.csv

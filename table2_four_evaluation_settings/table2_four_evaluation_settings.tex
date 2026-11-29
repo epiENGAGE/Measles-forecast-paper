@@ -1,0 +1,19 @@
+\begin{table}[!htbp]
+\centering
+\caption{Performance of the population--distance forecasting model across evaluation settings. The national and geographic evaluations cover weeks 45--91 (190 first reports); the historical surveillance replay uses 31 full-week forecasts issued using archived surveillance records (143 newly appearing county attributions). Geographic validation ranks counties separately within each region, with the region either included in or excluded from model fitting. National and historical-replay rankings are across the study area. Outcomes and ranking procedures differ, limiting direct comparisons. Capture values are counts/total (percentage; 95\% percentile CI), with intervals from 20,000 target-week bootstrap resamples. AUC: area under the receiver operating characteristic curve.}
+\label{tab:forecast_evaluation_settings}
+\small
+\renewcommand{\arraystretch}{1.15}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{lccc}
+\toprule
+Evaluation & Highest-risk 10\% (95\% CI) & Highest-risk 25\% (95\% CI) & AUC \\
+\midrule
+Primary national test & 99/190 (52.1\%; 43.2--59.9\%) & 148/190 (77.9\%; 70.9--84.0\%) & 0.832 \\
+Geographic validation -- regions included in training & 68/190 (35.8\%; 27.3--46.3\%) & 105/190 (55.3\%; 46.9--65.6\%) & 0.832 \\
+Geographic validation -- regions excluded from training & 66/190 (34.7\%; 26.1--45.3\%) & 108/190 (56.8\%; 48.5--67.1\%) & 0.821 \\
+Historical surveillance replay & 79/143 (55.2\%; 47.4--62.6\%) & 112/143 (78.3\%; 71.7--85.0\%) & 0.846 \\
+\bottomrule
+\end{tabular}%
+}
+\end{table}
