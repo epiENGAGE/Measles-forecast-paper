@@ -1,12 +1,1 @@
-MeaslesUS/code.zip filter=lfs diff=lfs merge=lfs -text
-MeaslesUS/code/data/map_results.building.sqlite filter=lfs diff=lfs merge=lfs -text
-MeaslesUS/code/data/map_results.sqlite filter=lfs diff=lfs merge=lfs -text
-MeaslesUS/code/mapfig.zip filter=lfs diff=lfs merge=lfs -text
-MeaslesUS/jhu_raw/results.pkl filter=lfs diff=lfs merge=lfs -text
-MeaslesUS/ks_earliest/results.pkl filter=lfs diff=lfs merge=lfs -text
-MeaslesUS/ks_latest/estimator_compare_mg_pcs_predictions.pkl filter=lfs diff=lfs merge=lfs -text
-MeaslesUS/ks_latest/results.pkl filter=lfs diff=lfs merge=lfs -text
-MeaslesUS/ks_latest/results_plus.pkl filter=lfs diff=lfs merge=lfs -text
-MeaslesUS/ks_mid/results.pkl filter=lfs diff=lfs merge=lfs -text
-MeaslesUS/latent_county_sa_rolling_2d/timestamp_evaluation/county_predictions.csv.gz filter=lfs diff=lfs merge=lfs -text
-MeaslesUS/vintage/snaps.pkl filter=lfs diff=lfs merge=lfs -text
+all_eight_regional_LOO_20261117_120711_161155/eight_model_county_week_predictions.csv filter=lfs diff=lfs merge=lfs -text
