@@ -1,0 +1,5 @@
+metric,additive_minus_baseline,lower95,upper95
+top10 capture (percentage points),0.0,0.0,0.0
+top25 capture (percentage points),0.0,0.0,0.0
+AUC raw,-2.3458016606969778e-07,-6.361129936294229e-07,0.0
+AUC calibrated,-5.864504148966887e-08,-4.232355147626432e-07,2.0967972277907698e-07

@@ -1,0 +1,43 @@
+{
+  "n_input_timestamps": 158,
+  "n_completed_scoring_blocks": 108,
+  "n_cadences": 1,
+  "scenarios": [
+    "uniform",
+    "population",
+    "surveillance"
+  ],
+  "target_horizon": "Next Friday after last_completed_week_end of each input snapshot",
+  "issue_time": "Actual snapshot publication time, often after the target week has begun",
+  "full_week_forecast": "True only if publication timestamp <= end-of-day cutoff Friday",
+  "per_timestamp_auc": "Within-snapshot, across counties at risk and with observable county-attributed labels; undefined for zero first-case events",
+  "data_export": "One wide row per county / prediction timestamp / cadence / outcome / scope, with p, rank, in_top10, in_top25 for each allocation scenario",
+  "outcomes": {
+    "retrospective": "First county-attributed report in FINAL archived dataset, dated to forecast target Friday; later revisions possible; NO Kansas fill reconstruction.",
+    "snapshot": "County is absent from origin snapshot but first appears in a genuinely newer archive published no later than target Friday; cannot score if no newer archive."
+  },
+  "unknown_cases": "Assigned county is unobserved ground truth and is NOT treated as a true first-case label.",
+  "geographic_scopes": [
+    "original_33_state_panel"
+  ],
+  "risk_set": "Same observed county-attributed at-risk set as known at the forecast origin across all three allocation scenarios",
+  "masks": "Predictions already marginalize over imputed earlier-case status; known county cases are excluded from the observed at-risk evaluation set",
+  "repeated_snapshots": "All scorable snapshots preserved in per-point and county files; they are NOT independent forecast weeks.",
+  "simulated_vintage_policy": "Synthetic precommit forecasts may be scored retrospectively with an explicit simulated_precommit flag, but are excluded from main aggregate bootstrap and do not receive purported real-time snapshot outcome labels.",
+  "aggregate_policy": "For each distinct target week retain earliest published scorable NON-SIMULATED timestamp; use week-cluster paired bootstrap.",
+  "bootstrap_capture_replicates": 2000,
+  "bootstrap_auc_replicates": 300,
+  "no_events": "Top-fraction capture and ROC AUC are not defined when no observed first-case county appears.",
+  "cautions": [
+    "Snapshot evaluation is unavailable with no later observed archive by that target Friday.",
+    "Retrospective evaluation relies on final-file county attribution, with hindsight.",
+    "Original script may generate simulated precommit vintages, not true as-of histories.",
+    "A forecast issued after the previous Friday is a partial-week forecast, not a strict full-week-ahead forecast.",
+    "Not the main paper exact Kansas reconstructed outcomes, and raw probabilities are not historically recalibrated.",
+    "Nationwide denominator for PCS is the original script's panel-anchored extrapolation.",
+    "Excluded-state counties may be incompletely reported; absence of a county-attributed event may not mean no case."
+  ],
+  "latest_final_outcome_snapshot": "2026-10-30 20:16:25+00:00",
+  "latest_completed_week": "2026-10-30",
+  "random_seed": 20261014
+}

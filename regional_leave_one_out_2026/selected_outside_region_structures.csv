@@ -1,0 +1,6 @@
+region,gamma,tau,a,rho_km,training_counties,development_events_outside
+TX/NM/KS,3.0,3.0,1.0,200.0,1761,100
+West,1.5,3.0,0.5,100.0,1837,130
+South,1.5,3.0,0.5,100.0,1446,154
+Midwest,1.5,3.0,0.5,100.0,1584,138
+Northeast,1.5,3.0,0.5,100.0,1984,158
