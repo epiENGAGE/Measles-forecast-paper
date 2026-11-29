@@ -1,3 +1,0 @@
-Analysis,Reported result,Original primary comparator,V4/V5 extension
-Hospital beds as care-seeking destination weight,AUC 0.827 pooled; 0.863 TX/NM/KS; 0.871 spatial holdout,0.844 pooled; 0.908 TX/NM/KS; 0.898 spatial holdout,Not the same model comparison; not rerun as a hospital-bed sensitivity analysis
-HistGradientBoostingClassifier,AUC 0.82–0.84; top-10% capture 41–53% across feature sets,No better than the primary model; earlier panel version,Not the same model class; not rerun as part of V4/V5

@@ -1,2 +1,0 @@
-Week,Analysis,At-risk counties,Top-10% flagged,First-case counties,Hits,Misses,Event capture,V4/V5 status
-90,Boss real-time snapshot Panel B,1827,183,19,12,7,63.2,Not run through the vintage snapshot pipeline; no equivalent V4/V5 snapshot result is available from results_plus.pkl
