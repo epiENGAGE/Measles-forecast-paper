@@ -1,0 +1,33 @@
+model,geography,events,hit10,hit25,capture10,capture25,note
+DG+PCS + ACS/SVI + MCS,held_out,287,108,177,37.63066202090592,61.67247386759582,regional AUCs in reentry_geographic_regional_metrics.csv
+DG+PCS + ACS/SVI + MCS + HCS,held_out,287,111,176,38.67595818815331,61.32404181184669,regional AUCs in reentry_geographic_regional_metrics.csv
+DG+PCS + ACS/SVI + MCS + MMR,held_out,287,113,176,39.37282229965157,61.32404181184669,regional AUCs in reentry_geographic_regional_metrics.csv
+DG+PCS + ACS/SVI + MCS + MMR + HCS,held_out,287,113,176,39.37282229965157,61.32404181184669,regional AUCs in reentry_geographic_regional_metrics.csv
+DG+PCS + ACS/SVI,held_out,287,106,175,36.933797909407666,60.97560975609756,regional AUCs in reentry_geographic_regional_metrics.csv
+DG+PCS + ACS/SVI + HCS,held_out,287,107,175,37.282229965156795,60.97560975609756,regional AUCs in reentry_geographic_regional_metrics.csv
+DG+PCS + ACS/SVI + MMR,held_out,287,110,175,38.32752613240418,60.97560975609756,regional AUCs in reentry_geographic_regional_metrics.csv
+DG+PCS + ACS/SVI + MMR + HCS,held_out,287,110,175,38.32752613240418,60.97560975609756,regional AUCs in reentry_geographic_regional_metrics.csv
+DG+PCS + MCS + MMR,held_out,287,117,174,40.76655052264808,60.62717770034843,regional AUCs in reentry_geographic_regional_metrics.csv
+DG+PCS + MCS + MMR + HCS,held_out,287,118,174,41.11498257839721,60.62717770034843,regional AUCs in reentry_geographic_regional_metrics.csv
+DG+PCS + MCS,held_out,287,114,173,39.721254355400696,60.278745644599304,regional AUCs in reentry_geographic_regional_metrics.csv
+DG+PCS + MCS + HCS,held_out,287,114,172,39.721254355400696,59.930313588850176,regional AUCs in reentry_geographic_regional_metrics.csv
+DG+PCS + MMR,held_out,287,113,170,39.37282229965157,59.23344947735192,regional AUCs in reentry_geographic_regional_metrics.csv
+DG+PCS + MMR + HCS,held_out,287,113,170,39.37282229965157,59.23344947735192,regional AUCs in reentry_geographic_regional_metrics.csv
+DG+PCS,held_out,287,108,168,37.63066202090592,58.53658536585366,regional AUCs in reentry_geographic_regional_metrics.csv
+DG+PCS + HCS,held_out,287,109,167,37.97909407665505,58.18815331010453,regional AUCs in reentry_geographic_regional_metrics.csv
+DG+PCS + ACS/SVI + MCS,included,287,113,180,39.37282229965157,62.717770034843205,regional AUCs in reentry_geographic_regional_metrics.csv
+DG+PCS + ACS/SVI + MCS + HCS,included,287,113,180,39.37282229965157,62.717770034843205,regional AUCs in reentry_geographic_regional_metrics.csv
+DG+PCS + ACS/SVI + MCS + MMR,included,287,115,178,40.069686411149824,62.02090592334495,regional AUCs in reentry_geographic_regional_metrics.csv
+DG+PCS + ACS/SVI + MCS + MMR + HCS,included,287,115,178,40.069686411149824,62.02090592334495,regional AUCs in reentry_geographic_regional_metrics.csv
+DG+PCS + ACS/SVI + MMR,included,287,114,175,39.721254355400696,60.97560975609756,regional AUCs in reentry_geographic_regional_metrics.csv
+DG+PCS + MCS + MMR,included,287,118,174,41.11498257839721,60.62717770034843,regional AUCs in reentry_geographic_regional_metrics.csv
+DG+PCS + MCS + MMR + HCS,included,287,118,174,41.11498257839721,60.62717770034843,regional AUCs in reentry_geographic_regional_metrics.csv
+DG+PCS + ACS/SVI,included,287,108,173,37.63066202090592,60.278745644599304,regional AUCs in reentry_geographic_regional_metrics.csv
+DG+PCS + ACS/SVI + HCS,included,287,108,173,37.63066202090592,60.278745644599304,regional AUCs in reentry_geographic_regional_metrics.csv
+DG+PCS + ACS/SVI + MMR + HCS,included,287,112,173,39.02439024390244,60.278745644599304,regional AUCs in reentry_geographic_regional_metrics.csv
+DG+PCS + MCS,included,287,116,173,40.41811846689895,60.278745644599304,regional AUCs in reentry_geographic_regional_metrics.csv
+DG+PCS + MCS + HCS,included,287,116,173,40.41811846689895,60.278745644599304,regional AUCs in reentry_geographic_regional_metrics.csv
+DG+PCS,included,287,110,171,38.32752613240418,59.58188153310105,regional AUCs in reentry_geographic_regional_metrics.csv
+DG+PCS + HCS,included,287,110,171,38.32752613240418,59.58188153310105,regional AUCs in reentry_geographic_regional_metrics.csv
+DG+PCS + MMR,included,287,115,168,40.069686411149824,58.53658536585366,regional AUCs in reentry_geographic_regional_metrics.csv
+DG+PCS + MMR + HCS,included,287,113,168,39.37282229965157,58.53658536585366,regional AUCs in reentry_geographic_regional_metrics.csv

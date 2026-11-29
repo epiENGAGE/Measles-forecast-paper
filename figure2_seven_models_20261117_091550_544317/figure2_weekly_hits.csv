@@ -1,0 +1,1573 @@
+model,scale,window,week,eligible,events,hit10,hit25
+Population only,rank,45-91,45,1983,2,1,1
+Population only,rank,45-91,46,1981,0,0,0
+Population only,rank,45-91,47,1981,1,0,1
+Population only,rank,45-91,48,1980,1,0,0
+Population only,rank,45-91,49,1979,1,1,1
+Population only,rank,45-91,50,1978,5,3,3
+Population only,rank,45-91,51,1973,1,1,1
+Population only,rank,45-91,52,1972,4,2,3
+Population only,rank,45-91,53,1968,5,4,4
+Population only,rank,45-91,54,1963,3,1,1
+Population only,rank,45-91,55,1960,8,6,7
+Population only,rank,45-91,56,1952,5,4,5
+Population only,rank,45-91,57,1947,4,1,3
+Population only,rank,45-91,58,1943,5,4,4
+Population only,rank,45-91,59,1938,2,1,1
+Population only,rank,45-91,60,1936,3,0,0
+Population only,rank,45-91,61,1933,4,1,3
+Population only,rank,45-91,62,1929,7,2,2
+Population only,rank,45-91,63,1922,6,2,4
+Population only,rank,45-91,64,1916,1,0,0
+Population only,rank,45-91,65,1915,2,0,1
+Population only,rank,45-91,66,1913,1,0,1
+Population only,rank,45-91,67,1912,2,1,1
+Population only,rank,45-91,68,1910,2,1,1
+Population only,rank,45-91,69,1908,2,1,1
+Population only,rank,45-91,70,1906,1,0,1
+Population only,rank,45-91,71,1905,0,0,0
+Population only,rank,45-91,72,1905,1,1,1
+Population only,rank,45-91,73,1904,1,1,1
+Population only,rank,45-91,74,1903,4,2,2
+Population only,rank,45-91,75,1899,2,2,2
+Population only,rank,45-91,76,1897,0,0,0
+Population only,rank,45-91,77,1897,2,1,2
+Population only,rank,45-91,78,1895,3,1,1
+Population only,rank,45-91,79,1892,1,0,0
+Population only,rank,45-91,80,1891,1,1,1
+Population only,rank,45-91,81,1890,6,2,4
+Population only,rank,45-91,82,1884,6,1,3
+Population only,rank,45-91,83,1878,8,4,4
+Population only,rank,45-91,84,1870,7,0,2
+Population only,rank,45-91,85,1863,18,1,7
+Population only,rank,45-91,86,1845,5,1,2
+Population only,rank,45-91,87,1840,10,0,5
+Population only,rank,45-91,88,1830,3,1,3
+Population only,rank,45-91,89,1827,6,1,3
+Population only,rank,45-91,90,1821,19,1,6
+Population only,rank,45-91,91,1802,9,1,3
+Population only,rank,8-91,8,2140,6,2,3
+Population only,rank,8-91,9,2134,2,2,2
+Population only,rank,8-91,10,2132,6,4,5
+Population only,rank,8-91,11,2126,15,2,4
+Population only,rank,8-91,12,2111,5,2,2
+Population only,rank,8-91,13,2106,12,7,8
+Population only,rank,8-91,14,2094,12,3,6
+Population only,rank,8-91,15,2082,11,4,6
+Population only,rank,8-91,16,2071,4,2,2
+Population only,rank,8-91,17,2067,7,2,3
+Population only,rank,8-91,18,2060,4,2,2
+Population only,rank,8-91,19,2056,5,2,4
+Population only,rank,8-91,20,2051,8,3,5
+Population only,rank,8-91,21,2043,6,2,3
+Population only,rank,8-91,22,2037,8,2,7
+Population only,rank,8-91,23,2029,3,2,3
+Population only,rank,8-91,24,2026,5,4,5
+Population only,rank,8-91,25,2021,6,2,3
+Population only,rank,8-91,26,2015,5,2,3
+Population only,rank,8-91,27,2010,2,0,0
+Population only,rank,8-91,28,2008,4,1,2
+Population only,rank,8-91,29,2004,4,1,2
+Population only,rank,8-91,30,2000,0,0,0
+Population only,rank,8-91,31,2000,1,0,1
+Population only,rank,8-91,32,1999,6,3,6
+Population only,rank,8-91,33,1993,2,1,1
+Population only,rank,8-91,34,1991,3,2,3
+Population only,rank,8-91,35,1988,1,0,0
+Population only,rank,8-91,36,1987,1,1,1
+Population only,rank,8-91,37,1986,0,0,0
+Population only,rank,8-91,38,1986,0,0,0
+Population only,rank,8-91,39,1986,0,0,0
+Population only,rank,8-91,40,1986,0,0,0
+Population only,rank,8-91,41,1986,1,1,1
+Population only,rank,8-91,42,1985,1,0,0
+Population only,rank,8-91,43,1984,0,0,0
+Population only,rank,8-91,44,1984,1,1,1
+Population only,rank,8-91,45,1983,2,1,1
+Population only,rank,8-91,46,1981,0,0,0
+Population only,rank,8-91,47,1981,1,0,1
+Population only,rank,8-91,48,1980,1,0,0
+Population only,rank,8-91,49,1979,1,1,1
+Population only,rank,8-91,50,1978,5,3,3
+Population only,rank,8-91,51,1973,1,1,1
+Population only,rank,8-91,52,1972,4,2,3
+Population only,rank,8-91,53,1968,5,4,4
+Population only,rank,8-91,54,1963,3,1,1
+Population only,rank,8-91,55,1960,8,6,7
+Population only,rank,8-91,56,1952,5,4,5
+Population only,rank,8-91,57,1947,4,1,3
+Population only,rank,8-91,58,1943,5,4,4
+Population only,rank,8-91,59,1938,2,1,1
+Population only,rank,8-91,60,1936,3,0,0
+Population only,rank,8-91,61,1933,4,1,3
+Population only,rank,8-91,62,1929,7,2,2
+Population only,rank,8-91,63,1922,6,2,4
+Population only,rank,8-91,64,1916,1,0,0
+Population only,rank,8-91,65,1915,2,0,1
+Population only,rank,8-91,66,1913,1,0,1
+Population only,rank,8-91,67,1912,2,1,1
+Population only,rank,8-91,68,1910,2,1,1
+Population only,rank,8-91,69,1908,2,1,1
+Population only,rank,8-91,70,1906,1,0,1
+Population only,rank,8-91,71,1905,0,0,0
+Population only,rank,8-91,72,1905,1,1,1
+Population only,rank,8-91,73,1904,1,1,1
+Population only,rank,8-91,74,1903,4,2,2
+Population only,rank,8-91,75,1899,2,2,2
+Population only,rank,8-91,76,1897,0,0,0
+Population only,rank,8-91,77,1897,2,1,2
+Population only,rank,8-91,78,1895,3,1,1
+Population only,rank,8-91,79,1892,1,0,0
+Population only,rank,8-91,80,1891,1,1,1
+Population only,rank,8-91,81,1890,6,2,4
+Population only,rank,8-91,82,1884,6,1,3
+Population only,rank,8-91,83,1878,8,4,4
+Population only,rank,8-91,84,1870,7,0,2
+Population only,rank,8-91,85,1863,18,1,7
+Population only,rank,8-91,86,1845,5,1,2
+Population only,rank,8-91,87,1840,10,0,5
+Population only,rank,8-91,88,1830,3,1,3
+Population only,rank,8-91,89,1827,6,1,3
+Population only,rank,8-91,90,1821,19,1,6
+Population only,rank,8-91,91,1802,9,1,3
+Distance to recent cases,rank,45-91,45,1983,2,0,0
+Distance to recent cases,rank,45-91,46,1981,0,0,0
+Distance to recent cases,rank,45-91,47,1981,1,1,1
+Distance to recent cases,rank,45-91,48,1980,1,0,0
+Distance to recent cases,rank,45-91,49,1979,1,1,1
+Distance to recent cases,rank,45-91,50,1978,5,1,2
+Distance to recent cases,rank,45-91,51,1973,1,0,0
+Distance to recent cases,rank,45-91,52,1972,4,1,2
+Distance to recent cases,rank,45-91,53,1968,5,1,2
+Distance to recent cases,rank,45-91,54,1963,3,0,1
+Distance to recent cases,rank,45-91,55,1960,8,2,5
+Distance to recent cases,rank,45-91,56,1952,5,3,4
+Distance to recent cases,rank,45-91,57,1947,4,1,1
+Distance to recent cases,rank,45-91,58,1943,5,2,2
+Distance to recent cases,rank,45-91,59,1938,2,2,2
+Distance to recent cases,rank,45-91,60,1936,3,1,1
+Distance to recent cases,rank,45-91,61,1933,4,2,3
+Distance to recent cases,rank,45-91,62,1929,7,2,2
+Distance to recent cases,rank,45-91,63,1922,6,1,4
+Distance to recent cases,rank,45-91,64,1916,1,0,1
+Distance to recent cases,rank,45-91,65,1915,2,1,1
+Distance to recent cases,rank,45-91,66,1913,1,0,1
+Distance to recent cases,rank,45-91,67,1912,2,0,1
+Distance to recent cases,rank,45-91,68,1910,2,1,1
+Distance to recent cases,rank,45-91,69,1908,2,0,0
+Distance to recent cases,rank,45-91,70,1906,1,0,0
+Distance to recent cases,rank,45-91,71,1905,0,0,0
+Distance to recent cases,rank,45-91,72,1905,1,1,1
+Distance to recent cases,rank,45-91,73,1904,1,1,1
+Distance to recent cases,rank,45-91,74,1903,4,2,2
+Distance to recent cases,rank,45-91,75,1899,2,2,2
+Distance to recent cases,rank,45-91,76,1897,0,0,0
+Distance to recent cases,rank,45-91,77,1897,2,2,2
+Distance to recent cases,rank,45-91,78,1895,3,0,0
+Distance to recent cases,rank,45-91,79,1892,1,1,1
+Distance to recent cases,rank,45-91,80,1891,1,1,1
+Distance to recent cases,rank,45-91,81,1890,6,4,5
+Distance to recent cases,rank,45-91,82,1884,6,5,6
+Distance to recent cases,rank,45-91,83,1878,8,4,7
+Distance to recent cases,rank,45-91,84,1870,7,4,4
+Distance to recent cases,rank,45-91,85,1863,18,13,15
+Distance to recent cases,rank,45-91,86,1845,5,5,5
+Distance to recent cases,rank,45-91,87,1840,10,8,10
+Distance to recent cases,rank,45-91,88,1830,3,1,2
+Distance to recent cases,rank,45-91,89,1827,6,2,3
+Distance to recent cases,rank,45-91,90,1821,19,9,14
+Distance to recent cases,rank,45-91,91,1802,9,5,9
+Distance to recent cases,rank,8-91,8,2140,6,2,2
+Distance to recent cases,rank,8-91,9,2134,2,1,1
+Distance to recent cases,rank,8-91,10,2132,6,2,4
+Distance to recent cases,rank,8-91,11,2126,15,10,11
+Distance to recent cases,rank,8-91,12,2111,5,4,5
+Distance to recent cases,rank,8-91,13,2106,12,5,9
+Distance to recent cases,rank,8-91,14,2094,12,4,6
+Distance to recent cases,rank,8-91,15,2082,11,3,9
+Distance to recent cases,rank,8-91,16,2071,4,1,2
+Distance to recent cases,rank,8-91,17,2067,7,2,2
+Distance to recent cases,rank,8-91,18,2060,4,2,2
+Distance to recent cases,rank,8-91,19,2056,5,1,2
+Distance to recent cases,rank,8-91,20,2051,8,3,4
+Distance to recent cases,rank,8-91,21,2043,6,2,3
+Distance to recent cases,rank,8-91,22,2037,8,1,2
+Distance to recent cases,rank,8-91,23,2029,3,1,1
+Distance to recent cases,rank,8-91,24,2026,5,2,2
+Distance to recent cases,rank,8-91,25,2021,6,1,3
+Distance to recent cases,rank,8-91,26,2015,5,0,0
+Distance to recent cases,rank,8-91,27,2010,2,0,0
+Distance to recent cases,rank,8-91,28,2008,4,2,2
+Distance to recent cases,rank,8-91,29,2004,4,1,2
+Distance to recent cases,rank,8-91,30,2000,0,0,0
+Distance to recent cases,rank,8-91,31,2000,1,0,0
+Distance to recent cases,rank,8-91,32,1999,6,0,1
+Distance to recent cases,rank,8-91,33,1993,2,1,1
+Distance to recent cases,rank,8-91,34,1991,3,2,2
+Distance to recent cases,rank,8-91,35,1988,1,0,0
+Distance to recent cases,rank,8-91,36,1987,1,0,0
+Distance to recent cases,rank,8-91,37,1986,0,0,0
+Distance to recent cases,rank,8-91,38,1986,0,0,0
+Distance to recent cases,rank,8-91,39,1986,0,0,0
+Distance to recent cases,rank,8-91,40,1986,0,0,0
+Distance to recent cases,rank,8-91,41,1986,1,0,1
+Distance to recent cases,rank,8-91,42,1985,1,0,0
+Distance to recent cases,rank,8-91,43,1984,0,0,0
+Distance to recent cases,rank,8-91,44,1984,1,1,1
+Distance to recent cases,rank,8-91,45,1983,2,0,0
+Distance to recent cases,rank,8-91,46,1981,0,0,0
+Distance to recent cases,rank,8-91,47,1981,1,1,1
+Distance to recent cases,rank,8-91,48,1980,1,0,0
+Distance to recent cases,rank,8-91,49,1979,1,1,1
+Distance to recent cases,rank,8-91,50,1978,5,1,2
+Distance to recent cases,rank,8-91,51,1973,1,0,0
+Distance to recent cases,rank,8-91,52,1972,4,1,2
+Distance to recent cases,rank,8-91,53,1968,5,1,2
+Distance to recent cases,rank,8-91,54,1963,3,0,1
+Distance to recent cases,rank,8-91,55,1960,8,2,5
+Distance to recent cases,rank,8-91,56,1952,5,3,4
+Distance to recent cases,rank,8-91,57,1947,4,1,1
+Distance to recent cases,rank,8-91,58,1943,5,2,2
+Distance to recent cases,rank,8-91,59,1938,2,2,2
+Distance to recent cases,rank,8-91,60,1936,3,1,1
+Distance to recent cases,rank,8-91,61,1933,4,2,3
+Distance to recent cases,rank,8-91,62,1929,7,2,2
+Distance to recent cases,rank,8-91,63,1922,6,1,4
+Distance to recent cases,rank,8-91,64,1916,1,0,1
+Distance to recent cases,rank,8-91,65,1915,2,1,1
+Distance to recent cases,rank,8-91,66,1913,1,0,1
+Distance to recent cases,rank,8-91,67,1912,2,0,1
+Distance to recent cases,rank,8-91,68,1910,2,1,1
+Distance to recent cases,rank,8-91,69,1908,2,0,0
+Distance to recent cases,rank,8-91,70,1906,1,0,0
+Distance to recent cases,rank,8-91,71,1905,0,0,0
+Distance to recent cases,rank,8-91,72,1905,1,1,1
+Distance to recent cases,rank,8-91,73,1904,1,1,1
+Distance to recent cases,rank,8-91,74,1903,4,2,2
+Distance to recent cases,rank,8-91,75,1899,2,2,2
+Distance to recent cases,rank,8-91,76,1897,0,0,0
+Distance to recent cases,rank,8-91,77,1897,2,2,2
+Distance to recent cases,rank,8-91,78,1895,3,0,0
+Distance to recent cases,rank,8-91,79,1892,1,1,1
+Distance to recent cases,rank,8-91,80,1891,1,1,1
+Distance to recent cases,rank,8-91,81,1890,6,4,5
+Distance to recent cases,rank,8-91,82,1884,6,5,6
+Distance to recent cases,rank,8-91,83,1878,8,4,7
+Distance to recent cases,rank,8-91,84,1870,7,4,4
+Distance to recent cases,rank,8-91,85,1863,18,13,15
+Distance to recent cases,rank,8-91,86,1845,5,5,5
+Distance to recent cases,rank,8-91,87,1840,10,8,10
+Distance to recent cases,rank,8-91,88,1830,3,1,2
+Distance to recent cases,rank,8-91,89,1827,6,2,3
+Distance to recent cases,rank,8-91,90,1821,19,9,14
+Distance to recent cases,rank,8-91,91,1802,9,5,9
+Distance-gravity,raw,45-91,45,1983,2,0,1
+Distance-gravity,raw,45-91,46,1981,0,0,0
+Distance-gravity,raw,45-91,47,1981,1,1,1
+Distance-gravity,raw,45-91,48,1980,1,0,0
+Distance-gravity,raw,45-91,49,1979,1,1,1
+Distance-gravity,raw,45-91,50,1978,5,0,3
+Distance-gravity,raw,45-91,51,1973,1,1,1
+Distance-gravity,raw,45-91,52,1972,4,3,4
+Distance-gravity,raw,45-91,53,1968,5,2,3
+Distance-gravity,raw,45-91,54,1963,3,1,2
+Distance-gravity,raw,45-91,55,1960,8,3,5
+Distance-gravity,raw,45-91,56,1952,5,2,5
+Distance-gravity,raw,45-91,57,1947,4,1,1
+Distance-gravity,raw,45-91,58,1943,5,3,4
+Distance-gravity,raw,45-91,59,1938,2,1,1
+Distance-gravity,raw,45-91,60,1936,3,0,1
+Distance-gravity,raw,45-91,61,1933,4,2,2
+Distance-gravity,raw,45-91,62,1929,7,2,2
+Distance-gravity,raw,45-91,63,1922,6,4,4
+Distance-gravity,raw,45-91,64,1916,1,0,0
+Distance-gravity,raw,45-91,65,1915,2,1,1
+Distance-gravity,raw,45-91,66,1913,1,0,0
+Distance-gravity,raw,45-91,67,1912,2,1,2
+Distance-gravity,raw,45-91,68,1910,2,1,1
+Distance-gravity,raw,45-91,69,1908,2,1,1
+Distance-gravity,raw,45-91,70,1906,1,0,1
+Distance-gravity,raw,45-91,71,1905,0,0,0
+Distance-gravity,raw,45-91,72,1905,1,1,1
+Distance-gravity,raw,45-91,73,1904,1,1,1
+Distance-gravity,raw,45-91,74,1903,4,2,2
+Distance-gravity,raw,45-91,75,1899,2,2,2
+Distance-gravity,raw,45-91,76,1897,0,0,0
+Distance-gravity,raw,45-91,77,1897,2,2,2
+Distance-gravity,raw,45-91,78,1895,3,1,1
+Distance-gravity,raw,45-91,79,1892,1,0,0
+Distance-gravity,raw,45-91,80,1891,1,1,1
+Distance-gravity,raw,45-91,81,1890,6,5,6
+Distance-gravity,raw,45-91,82,1884,6,5,5
+Distance-gravity,raw,45-91,83,1878,8,6,7
+Distance-gravity,raw,45-91,84,1870,7,2,3
+Distance-gravity,raw,45-91,85,1863,18,12,14
+Distance-gravity,raw,45-91,86,1845,5,4,4
+Distance-gravity,raw,45-91,87,1840,10,6,10
+Distance-gravity,raw,45-91,88,1830,3,2,2
+Distance-gravity,raw,45-91,89,1827,6,2,3
+Distance-gravity,raw,45-91,90,1821,19,8,16
+Distance-gravity,raw,45-91,91,1802,9,4,7
+Distance-gravity,raw,8-91,8,2140,6,3,4
+Distance-gravity,raw,8-91,9,2134,2,2,2
+Distance-gravity,raw,8-91,10,2132,6,4,4
+Distance-gravity,raw,8-91,11,2126,15,11,12
+Distance-gravity,raw,8-91,12,2111,5,2,2
+Distance-gravity,raw,8-91,13,2106,12,8,10
+Distance-gravity,raw,8-91,14,2094,12,7,10
+Distance-gravity,raw,8-91,15,2082,11,7,9
+Distance-gravity,raw,8-91,16,2071,4,3,4
+Distance-gravity,raw,8-91,17,2067,7,2,3
+Distance-gravity,raw,8-91,18,2060,4,3,3
+Distance-gravity,raw,8-91,19,2056,5,2,4
+Distance-gravity,raw,8-91,20,2051,8,5,5
+Distance-gravity,raw,8-91,21,2043,6,2,2
+Distance-gravity,raw,8-91,22,2037,8,3,7
+Distance-gravity,raw,8-91,23,2029,3,1,3
+Distance-gravity,raw,8-91,24,2026,5,3,4
+Distance-gravity,raw,8-91,25,2021,6,3,5
+Distance-gravity,raw,8-91,26,2015,5,2,3
+Distance-gravity,raw,8-91,27,2010,2,0,0
+Distance-gravity,raw,8-91,28,2008,4,2,2
+Distance-gravity,raw,8-91,29,2004,4,1,2
+Distance-gravity,raw,8-91,30,2000,0,0,0
+Distance-gravity,raw,8-91,31,2000,1,0,1
+Distance-gravity,raw,8-91,32,1999,6,2,6
+Distance-gravity,raw,8-91,33,1993,2,1,2
+Distance-gravity,raw,8-91,34,1991,3,2,3
+Distance-gravity,raw,8-91,35,1988,1,0,0
+Distance-gravity,raw,8-91,36,1987,1,0,1
+Distance-gravity,raw,8-91,37,1986,0,0,0
+Distance-gravity,raw,8-91,38,1986,0,0,0
+Distance-gravity,raw,8-91,39,1986,0,0,0
+Distance-gravity,raw,8-91,40,1986,0,0,0
+Distance-gravity,raw,8-91,41,1986,1,1,1
+Distance-gravity,raw,8-91,42,1985,1,0,0
+Distance-gravity,raw,8-91,43,1984,0,0,0
+Distance-gravity,raw,8-91,44,1984,1,1,1
+Distance-gravity,raw,8-91,45,1983,2,0,1
+Distance-gravity,raw,8-91,46,1981,0,0,0
+Distance-gravity,raw,8-91,47,1981,1,1,1
+Distance-gravity,raw,8-91,48,1980,1,0,0
+Distance-gravity,raw,8-91,49,1979,1,1,1
+Distance-gravity,raw,8-91,50,1978,5,0,3
+Distance-gravity,raw,8-91,51,1973,1,1,1
+Distance-gravity,raw,8-91,52,1972,4,3,4
+Distance-gravity,raw,8-91,53,1968,5,2,3
+Distance-gravity,raw,8-91,54,1963,3,1,2
+Distance-gravity,raw,8-91,55,1960,8,3,5
+Distance-gravity,raw,8-91,56,1952,5,2,5
+Distance-gravity,raw,8-91,57,1947,4,1,1
+Distance-gravity,raw,8-91,58,1943,5,3,4
+Distance-gravity,raw,8-91,59,1938,2,1,1
+Distance-gravity,raw,8-91,60,1936,3,0,1
+Distance-gravity,raw,8-91,61,1933,4,2,2
+Distance-gravity,raw,8-91,62,1929,7,2,2
+Distance-gravity,raw,8-91,63,1922,6,4,4
+Distance-gravity,raw,8-91,64,1916,1,0,0
+Distance-gravity,raw,8-91,65,1915,2,1,1
+Distance-gravity,raw,8-91,66,1913,1,0,0
+Distance-gravity,raw,8-91,67,1912,2,1,2
+Distance-gravity,raw,8-91,68,1910,2,1,1
+Distance-gravity,raw,8-91,69,1908,2,1,1
+Distance-gravity,raw,8-91,70,1906,1,0,1
+Distance-gravity,raw,8-91,71,1905,0,0,0
+Distance-gravity,raw,8-91,72,1905,1,1,1
+Distance-gravity,raw,8-91,73,1904,1,1,1
+Distance-gravity,raw,8-91,74,1903,4,2,2
+Distance-gravity,raw,8-91,75,1899,2,2,2
+Distance-gravity,raw,8-91,76,1897,0,0,0
+Distance-gravity,raw,8-91,77,1897,2,2,2
+Distance-gravity,raw,8-91,78,1895,3,1,1
+Distance-gravity,raw,8-91,79,1892,1,0,0
+Distance-gravity,raw,8-91,80,1891,1,1,1
+Distance-gravity,raw,8-91,81,1890,6,5,6
+Distance-gravity,raw,8-91,82,1884,6,5,5
+Distance-gravity,raw,8-91,83,1878,8,6,7
+Distance-gravity,raw,8-91,84,1870,7,2,3
+Distance-gravity,raw,8-91,85,1863,18,12,14
+Distance-gravity,raw,8-91,86,1845,5,4,4
+Distance-gravity,raw,8-91,87,1840,10,6,10
+Distance-gravity,raw,8-91,88,1830,3,2,2
+Distance-gravity,raw,8-91,89,1827,6,2,3
+Distance-gravity,raw,8-91,90,1821,19,8,16
+Distance-gravity,raw,8-91,91,1802,9,4,7
+Distance-gravity,cal,45-91,45,1983,2,0,1
+Distance-gravity,cal,45-91,46,1981,0,0,0
+Distance-gravity,cal,45-91,47,1981,1,1,1
+Distance-gravity,cal,45-91,48,1980,1,0,0
+Distance-gravity,cal,45-91,49,1979,1,1,1
+Distance-gravity,cal,45-91,50,1978,5,0,3
+Distance-gravity,cal,45-91,51,1973,1,1,1
+Distance-gravity,cal,45-91,52,1972,4,3,4
+Distance-gravity,cal,45-91,53,1968,5,2,3
+Distance-gravity,cal,45-91,54,1963,3,1,2
+Distance-gravity,cal,45-91,55,1960,8,3,5
+Distance-gravity,cal,45-91,56,1952,5,2,5
+Distance-gravity,cal,45-91,57,1947,4,1,1
+Distance-gravity,cal,45-91,58,1943,5,3,4
+Distance-gravity,cal,45-91,59,1938,2,1,1
+Distance-gravity,cal,45-91,60,1936,3,0,1
+Distance-gravity,cal,45-91,61,1933,4,2,2
+Distance-gravity,cal,45-91,62,1929,7,2,2
+Distance-gravity,cal,45-91,63,1922,6,4,4
+Distance-gravity,cal,45-91,64,1916,1,0,0
+Distance-gravity,cal,45-91,65,1915,2,1,1
+Distance-gravity,cal,45-91,66,1913,1,0,0
+Distance-gravity,cal,45-91,67,1912,2,1,1
+Distance-gravity,cal,45-91,68,1910,2,1,1
+Distance-gravity,cal,45-91,69,1908,2,1,1
+Distance-gravity,cal,45-91,70,1906,1,0,1
+Distance-gravity,cal,45-91,71,1905,0,0,0
+Distance-gravity,cal,45-91,72,1905,1,1,1
+Distance-gravity,cal,45-91,73,1904,1,1,1
+Distance-gravity,cal,45-91,74,1903,4,2,2
+Distance-gravity,cal,45-91,75,1899,2,2,2
+Distance-gravity,cal,45-91,76,1897,0,0,0
+Distance-gravity,cal,45-91,77,1897,2,2,2
+Distance-gravity,cal,45-91,78,1895,3,1,1
+Distance-gravity,cal,45-91,79,1892,1,0,0
+Distance-gravity,cal,45-91,80,1891,1,1,1
+Distance-gravity,cal,45-91,81,1890,6,5,6
+Distance-gravity,cal,45-91,82,1884,6,5,5
+Distance-gravity,cal,45-91,83,1878,8,6,7
+Distance-gravity,cal,45-91,84,1870,7,2,3
+Distance-gravity,cal,45-91,85,1863,18,12,13
+Distance-gravity,cal,45-91,86,1845,5,4,4
+Distance-gravity,cal,45-91,87,1840,10,6,10
+Distance-gravity,cal,45-91,88,1830,3,2,2
+Distance-gravity,cal,45-91,89,1827,6,2,3
+Distance-gravity,cal,45-91,90,1821,19,8,15
+Distance-gravity,cal,45-91,91,1802,9,4,7
+Distance-gravity,cal,8-91,8,2140,6,3,4
+Distance-gravity,cal,8-91,9,2134,2,2,2
+Distance-gravity,cal,8-91,10,2132,6,4,4
+Distance-gravity,cal,8-91,11,2126,15,11,12
+Distance-gravity,cal,8-91,12,2111,5,2,2
+Distance-gravity,cal,8-91,13,2106,12,8,10
+Distance-gravity,cal,8-91,14,2094,12,7,10
+Distance-gravity,cal,8-91,15,2082,11,7,9
+Distance-gravity,cal,8-91,16,2071,4,3,4
+Distance-gravity,cal,8-91,17,2067,7,2,3
+Distance-gravity,cal,8-91,18,2060,4,3,3
+Distance-gravity,cal,8-91,19,2056,5,2,4
+Distance-gravity,cal,8-91,20,2051,8,5,6
+Distance-gravity,cal,8-91,21,2043,6,2,3
+Distance-gravity,cal,8-91,22,2037,8,2,6
+Distance-gravity,cal,8-91,23,2029,3,1,3
+Distance-gravity,cal,8-91,24,2026,5,3,4
+Distance-gravity,cal,8-91,25,2021,6,1,4
+Distance-gravity,cal,8-91,26,2015,5,1,3
+Distance-gravity,cal,8-91,27,2010,2,0,0
+Distance-gravity,cal,8-91,28,2008,4,2,2
+Distance-gravity,cal,8-91,29,2004,4,1,2
+Distance-gravity,cal,8-91,30,2000,0,0,0
+Distance-gravity,cal,8-91,31,2000,1,0,1
+Distance-gravity,cal,8-91,32,1999,6,2,4
+Distance-gravity,cal,8-91,33,1993,2,1,1
+Distance-gravity,cal,8-91,34,1991,3,2,2
+Distance-gravity,cal,8-91,35,1988,1,0,0
+Distance-gravity,cal,8-91,36,1987,1,0,1
+Distance-gravity,cal,8-91,37,1986,0,0,0
+Distance-gravity,cal,8-91,38,1986,0,0,0
+Distance-gravity,cal,8-91,39,1986,0,0,0
+Distance-gravity,cal,8-91,40,1986,0,0,0
+Distance-gravity,cal,8-91,41,1986,1,1,1
+Distance-gravity,cal,8-91,42,1985,1,0,0
+Distance-gravity,cal,8-91,43,1984,0,0,0
+Distance-gravity,cal,8-91,44,1984,1,1,1
+Distance-gravity,cal,8-91,45,1983,2,0,1
+Distance-gravity,cal,8-91,46,1981,0,0,0
+Distance-gravity,cal,8-91,47,1981,1,1,1
+Distance-gravity,cal,8-91,48,1980,1,0,0
+Distance-gravity,cal,8-91,49,1979,1,1,1
+Distance-gravity,cal,8-91,50,1978,5,0,3
+Distance-gravity,cal,8-91,51,1973,1,1,1
+Distance-gravity,cal,8-91,52,1972,4,3,4
+Distance-gravity,cal,8-91,53,1968,5,2,3
+Distance-gravity,cal,8-91,54,1963,3,1,2
+Distance-gravity,cal,8-91,55,1960,8,3,5
+Distance-gravity,cal,8-91,56,1952,5,2,5
+Distance-gravity,cal,8-91,57,1947,4,1,1
+Distance-gravity,cal,8-91,58,1943,5,3,4
+Distance-gravity,cal,8-91,59,1938,2,1,1
+Distance-gravity,cal,8-91,60,1936,3,0,1
+Distance-gravity,cal,8-91,61,1933,4,2,2
+Distance-gravity,cal,8-91,62,1929,7,2,2
+Distance-gravity,cal,8-91,63,1922,6,4,4
+Distance-gravity,cal,8-91,64,1916,1,0,0
+Distance-gravity,cal,8-91,65,1915,2,1,1
+Distance-gravity,cal,8-91,66,1913,1,0,0
+Distance-gravity,cal,8-91,67,1912,2,1,1
+Distance-gravity,cal,8-91,68,1910,2,1,1
+Distance-gravity,cal,8-91,69,1908,2,1,1
+Distance-gravity,cal,8-91,70,1906,1,0,1
+Distance-gravity,cal,8-91,71,1905,0,0,0
+Distance-gravity,cal,8-91,72,1905,1,1,1
+Distance-gravity,cal,8-91,73,1904,1,1,1
+Distance-gravity,cal,8-91,74,1903,4,2,2
+Distance-gravity,cal,8-91,75,1899,2,2,2
+Distance-gravity,cal,8-91,76,1897,0,0,0
+Distance-gravity,cal,8-91,77,1897,2,2,2
+Distance-gravity,cal,8-91,78,1895,3,1,1
+Distance-gravity,cal,8-91,79,1892,1,0,0
+Distance-gravity,cal,8-91,80,1891,1,1,1
+Distance-gravity,cal,8-91,81,1890,6,5,6
+Distance-gravity,cal,8-91,82,1884,6,5,5
+Distance-gravity,cal,8-91,83,1878,8,6,7
+Distance-gravity,cal,8-91,84,1870,7,2,3
+Distance-gravity,cal,8-91,85,1863,18,12,13
+Distance-gravity,cal,8-91,86,1845,5,4,4
+Distance-gravity,cal,8-91,87,1840,10,6,10
+Distance-gravity,cal,8-91,88,1830,3,2,2
+Distance-gravity,cal,8-91,89,1827,6,2,3
+Distance-gravity,cal,8-91,90,1821,19,8,15
+Distance-gravity,cal,8-91,91,1802,9,4,7
+Population-distance (DG+PCS),raw,45-91,45,1983,2,0,2
+Population-distance (DG+PCS),raw,45-91,46,1981,0,0,0
+Population-distance (DG+PCS),raw,45-91,47,1981,1,1,1
+Population-distance (DG+PCS),raw,45-91,48,1980,1,0,0
+Population-distance (DG+PCS),raw,45-91,49,1979,1,1,1
+Population-distance (DG+PCS),raw,45-91,50,1978,5,0,4
+Population-distance (DG+PCS),raw,45-91,51,1973,1,1,1
+Population-distance (DG+PCS),raw,45-91,52,1972,4,3,4
+Population-distance (DG+PCS),raw,45-91,53,1968,5,2,5
+Population-distance (DG+PCS),raw,45-91,54,1963,3,0,2
+Population-distance (DG+PCS),raw,45-91,55,1960,8,4,6
+Population-distance (DG+PCS),raw,45-91,56,1952,5,0,5
+Population-distance (DG+PCS),raw,45-91,57,1947,4,1,1
+Population-distance (DG+PCS),raw,45-91,58,1943,5,3,4
+Population-distance (DG+PCS),raw,45-91,59,1938,2,2,2
+Population-distance (DG+PCS),raw,45-91,60,1936,3,0,2
+Population-distance (DG+PCS),raw,45-91,61,1933,4,3,3
+Population-distance (DG+PCS),raw,45-91,62,1929,7,1,3
+Population-distance (DG+PCS),raw,45-91,63,1922,6,4,6
+Population-distance (DG+PCS),raw,45-91,64,1916,1,0,0
+Population-distance (DG+PCS),raw,45-91,65,1915,2,1,1
+Population-distance (DG+PCS),raw,45-91,66,1913,1,0,1
+Population-distance (DG+PCS),raw,45-91,67,1912,2,1,2
+Population-distance (DG+PCS),raw,45-91,68,1910,2,1,1
+Population-distance (DG+PCS),raw,45-91,69,1908,2,1,1
+Population-distance (DG+PCS),raw,45-91,70,1906,1,0,1
+Population-distance (DG+PCS),raw,45-91,71,1905,0,0,0
+Population-distance (DG+PCS),raw,45-91,72,1905,1,1,1
+Population-distance (DG+PCS),raw,45-91,73,1904,1,1,1
+Population-distance (DG+PCS),raw,45-91,74,1903,4,2,3
+Population-distance (DG+PCS),raw,45-91,75,1899,2,2,2
+Population-distance (DG+PCS),raw,45-91,76,1897,0,0,0
+Population-distance (DG+PCS),raw,45-91,77,1897,2,2,2
+Population-distance (DG+PCS),raw,45-91,78,1895,3,1,1
+Population-distance (DG+PCS),raw,45-91,79,1892,1,0,1
+Population-distance (DG+PCS),raw,45-91,80,1891,1,1,1
+Population-distance (DG+PCS),raw,45-91,81,1890,6,5,6
+Population-distance (DG+PCS),raw,45-91,82,1884,6,3,5
+Population-distance (DG+PCS),raw,45-91,83,1878,8,7,7
+Population-distance (DG+PCS),raw,45-91,84,1870,7,2,3
+Population-distance (DG+PCS),raw,45-91,85,1863,18,12,14
+Population-distance (DG+PCS),raw,45-91,86,1845,5,4,4
+Population-distance (DG+PCS),raw,45-91,87,1840,10,6,10
+Population-distance (DG+PCS),raw,45-91,88,1830,3,2,2
+Population-distance (DG+PCS),raw,45-91,89,1827,6,3,3
+Population-distance (DG+PCS),raw,45-91,90,1821,19,11,16
+Population-distance (DG+PCS),raw,45-91,91,1802,9,4,7
+Population-distance (DG+PCS),raw,8-91,8,2140,6,4,4
+Population-distance (DG+PCS),raw,8-91,9,2134,2,2,2
+Population-distance (DG+PCS),raw,8-91,10,2132,6,4,5
+Population-distance (DG+PCS),raw,8-91,11,2126,15,10,13
+Population-distance (DG+PCS),raw,8-91,12,2111,5,1,5
+Population-distance (DG+PCS),raw,8-91,13,2106,12,8,10
+Population-distance (DG+PCS),raw,8-91,14,2094,12,7,9
+Population-distance (DG+PCS),raw,8-91,15,2082,11,7,9
+Population-distance (DG+PCS),raw,8-91,16,2071,4,3,4
+Population-distance (DG+PCS),raw,8-91,17,2067,7,5,5
+Population-distance (DG+PCS),raw,8-91,18,2060,4,3,3
+Population-distance (DG+PCS),raw,8-91,19,2056,5,4,5
+Population-distance (DG+PCS),raw,8-91,20,2051,8,4,6
+Population-distance (DG+PCS),raw,8-91,21,2043,6,4,4
+Population-distance (DG+PCS),raw,8-91,22,2037,8,3,5
+Population-distance (DG+PCS),raw,8-91,23,2029,3,1,2
+Population-distance (DG+PCS),raw,8-91,24,2026,5,3,3
+Population-distance (DG+PCS),raw,8-91,25,2021,6,2,4
+Population-distance (DG+PCS),raw,8-91,26,2015,5,1,3
+Population-distance (DG+PCS),raw,8-91,27,2010,2,0,0
+Population-distance (DG+PCS),raw,8-91,28,2008,4,3,3
+Population-distance (DG+PCS),raw,8-91,29,2004,4,2,2
+Population-distance (DG+PCS),raw,8-91,30,2000,0,0,0
+Population-distance (DG+PCS),raw,8-91,31,2000,1,1,1
+Population-distance (DG+PCS),raw,8-91,32,1999,6,4,6
+Population-distance (DG+PCS),raw,8-91,33,1993,2,1,2
+Population-distance (DG+PCS),raw,8-91,34,1991,3,2,2
+Population-distance (DG+PCS),raw,8-91,35,1988,1,0,0
+Population-distance (DG+PCS),raw,8-91,36,1987,1,0,1
+Population-distance (DG+PCS),raw,8-91,37,1986,0,0,0
+Population-distance (DG+PCS),raw,8-91,38,1986,0,0,0
+Population-distance (DG+PCS),raw,8-91,39,1986,0,0,0
+Population-distance (DG+PCS),raw,8-91,40,1986,0,0,0
+Population-distance (DG+PCS),raw,8-91,41,1986,1,1,1
+Population-distance (DG+PCS),raw,8-91,42,1985,1,0,0
+Population-distance (DG+PCS),raw,8-91,43,1984,0,0,0
+Population-distance (DG+PCS),raw,8-91,44,1984,1,1,1
+Population-distance (DG+PCS),raw,8-91,45,1983,2,0,2
+Population-distance (DG+PCS),raw,8-91,46,1981,0,0,0
+Population-distance (DG+PCS),raw,8-91,47,1981,1,1,1
+Population-distance (DG+PCS),raw,8-91,48,1980,1,0,0
+Population-distance (DG+PCS),raw,8-91,49,1979,1,1,1
+Population-distance (DG+PCS),raw,8-91,50,1978,5,0,4
+Population-distance (DG+PCS),raw,8-91,51,1973,1,1,1
+Population-distance (DG+PCS),raw,8-91,52,1972,4,3,4
+Population-distance (DG+PCS),raw,8-91,53,1968,5,2,5
+Population-distance (DG+PCS),raw,8-91,54,1963,3,0,2
+Population-distance (DG+PCS),raw,8-91,55,1960,8,4,6
+Population-distance (DG+PCS),raw,8-91,56,1952,5,0,5
+Population-distance (DG+PCS),raw,8-91,57,1947,4,1,1
+Population-distance (DG+PCS),raw,8-91,58,1943,5,3,4
+Population-distance (DG+PCS),raw,8-91,59,1938,2,2,2
+Population-distance (DG+PCS),raw,8-91,60,1936,3,0,2
+Population-distance (DG+PCS),raw,8-91,61,1933,4,3,3
+Population-distance (DG+PCS),raw,8-91,62,1929,7,1,3
+Population-distance (DG+PCS),raw,8-91,63,1922,6,4,6
+Population-distance (DG+PCS),raw,8-91,64,1916,1,0,0
+Population-distance (DG+PCS),raw,8-91,65,1915,2,1,1
+Population-distance (DG+PCS),raw,8-91,66,1913,1,0,1
+Population-distance (DG+PCS),raw,8-91,67,1912,2,1,2
+Population-distance (DG+PCS),raw,8-91,68,1910,2,1,1
+Population-distance (DG+PCS),raw,8-91,69,1908,2,1,1
+Population-distance (DG+PCS),raw,8-91,70,1906,1,0,1
+Population-distance (DG+PCS),raw,8-91,71,1905,0,0,0
+Population-distance (DG+PCS),raw,8-91,72,1905,1,1,1
+Population-distance (DG+PCS),raw,8-91,73,1904,1,1,1
+Population-distance (DG+PCS),raw,8-91,74,1903,4,2,3
+Population-distance (DG+PCS),raw,8-91,75,1899,2,2,2
+Population-distance (DG+PCS),raw,8-91,76,1897,0,0,0
+Population-distance (DG+PCS),raw,8-91,77,1897,2,2,2
+Population-distance (DG+PCS),raw,8-91,78,1895,3,1,1
+Population-distance (DG+PCS),raw,8-91,79,1892,1,0,1
+Population-distance (DG+PCS),raw,8-91,80,1891,1,1,1
+Population-distance (DG+PCS),raw,8-91,81,1890,6,5,6
+Population-distance (DG+PCS),raw,8-91,82,1884,6,3,5
+Population-distance (DG+PCS),raw,8-91,83,1878,8,7,7
+Population-distance (DG+PCS),raw,8-91,84,1870,7,2,3
+Population-distance (DG+PCS),raw,8-91,85,1863,18,12,14
+Population-distance (DG+PCS),raw,8-91,86,1845,5,4,4
+Population-distance (DG+PCS),raw,8-91,87,1840,10,6,10
+Population-distance (DG+PCS),raw,8-91,88,1830,3,2,2
+Population-distance (DG+PCS),raw,8-91,89,1827,6,3,3
+Population-distance (DG+PCS),raw,8-91,90,1821,19,11,16
+Population-distance (DG+PCS),raw,8-91,91,1802,9,4,7
+Population-distance (DG+PCS),cal,45-91,45,1983,2,0,2
+Population-distance (DG+PCS),cal,45-91,46,1981,0,0,0
+Population-distance (DG+PCS),cal,45-91,47,1981,1,1,1
+Population-distance (DG+PCS),cal,45-91,48,1980,1,0,0
+Population-distance (DG+PCS),cal,45-91,49,1979,1,1,1
+Population-distance (DG+PCS),cal,45-91,50,1978,5,0,4
+Population-distance (DG+PCS),cal,45-91,51,1973,1,1,1
+Population-distance (DG+PCS),cal,45-91,52,1972,4,3,4
+Population-distance (DG+PCS),cal,45-91,53,1968,5,2,5
+Population-distance (DG+PCS),cal,45-91,54,1963,3,0,2
+Population-distance (DG+PCS),cal,45-91,55,1960,8,4,6
+Population-distance (DG+PCS),cal,45-91,56,1952,5,0,5
+Population-distance (DG+PCS),cal,45-91,57,1947,4,1,1
+Population-distance (DG+PCS),cal,45-91,58,1943,5,3,4
+Population-distance (DG+PCS),cal,45-91,59,1938,2,2,2
+Population-distance (DG+PCS),cal,45-91,60,1936,3,0,2
+Population-distance (DG+PCS),cal,45-91,61,1933,4,3,3
+Population-distance (DG+PCS),cal,45-91,62,1929,7,1,3
+Population-distance (DG+PCS),cal,45-91,63,1922,6,4,6
+Population-distance (DG+PCS),cal,45-91,64,1916,1,0,0
+Population-distance (DG+PCS),cal,45-91,65,1915,2,1,1
+Population-distance (DG+PCS),cal,45-91,66,1913,1,0,1
+Population-distance (DG+PCS),cal,45-91,67,1912,2,1,2
+Population-distance (DG+PCS),cal,45-91,68,1910,2,1,1
+Population-distance (DG+PCS),cal,45-91,69,1908,2,1,1
+Population-distance (DG+PCS),cal,45-91,70,1906,1,0,1
+Population-distance (DG+PCS),cal,45-91,71,1905,0,0,0
+Population-distance (DG+PCS),cal,45-91,72,1905,1,1,1
+Population-distance (DG+PCS),cal,45-91,73,1904,1,1,1
+Population-distance (DG+PCS),cal,45-91,74,1903,4,2,3
+Population-distance (DG+PCS),cal,45-91,75,1899,2,2,2
+Population-distance (DG+PCS),cal,45-91,76,1897,0,0,0
+Population-distance (DG+PCS),cal,45-91,77,1897,2,2,2
+Population-distance (DG+PCS),cal,45-91,78,1895,3,1,1
+Population-distance (DG+PCS),cal,45-91,79,1892,1,0,1
+Population-distance (DG+PCS),cal,45-91,80,1891,1,1,1
+Population-distance (DG+PCS),cal,45-91,81,1890,6,5,6
+Population-distance (DG+PCS),cal,45-91,82,1884,6,3,5
+Population-distance (DG+PCS),cal,45-91,83,1878,8,7,7
+Population-distance (DG+PCS),cal,45-91,84,1870,7,2,3
+Population-distance (DG+PCS),cal,45-91,85,1863,18,12,14
+Population-distance (DG+PCS),cal,45-91,86,1845,5,4,4
+Population-distance (DG+PCS),cal,45-91,87,1840,10,6,10
+Population-distance (DG+PCS),cal,45-91,88,1830,3,2,2
+Population-distance (DG+PCS),cal,45-91,89,1827,6,3,3
+Population-distance (DG+PCS),cal,45-91,90,1821,19,11,16
+Population-distance (DG+PCS),cal,45-91,91,1802,9,4,7
+Population-distance (DG+PCS),cal,8-91,8,2140,6,4,4
+Population-distance (DG+PCS),cal,8-91,9,2134,2,2,2
+Population-distance (DG+PCS),cal,8-91,10,2132,6,4,5
+Population-distance (DG+PCS),cal,8-91,11,2126,15,10,13
+Population-distance (DG+PCS),cal,8-91,12,2111,5,1,5
+Population-distance (DG+PCS),cal,8-91,13,2106,12,8,10
+Population-distance (DG+PCS),cal,8-91,14,2094,12,7,9
+Population-distance (DG+PCS),cal,8-91,15,2082,11,7,9
+Population-distance (DG+PCS),cal,8-91,16,2071,4,3,4
+Population-distance (DG+PCS),cal,8-91,17,2067,7,5,5
+Population-distance (DG+PCS),cal,8-91,18,2060,4,3,3
+Population-distance (DG+PCS),cal,8-91,19,2056,5,4,5
+Population-distance (DG+PCS),cal,8-91,20,2051,8,4,6
+Population-distance (DG+PCS),cal,8-91,21,2043,6,3,4
+Population-distance (DG+PCS),cal,8-91,22,2037,8,2,6
+Population-distance (DG+PCS),cal,8-91,23,2029,3,1,3
+Population-distance (DG+PCS),cal,8-91,24,2026,5,3,4
+Population-distance (DG+PCS),cal,8-91,25,2021,6,2,4
+Population-distance (DG+PCS),cal,8-91,26,2015,5,1,3
+Population-distance (DG+PCS),cal,8-91,27,2010,2,0,0
+Population-distance (DG+PCS),cal,8-91,28,2008,4,3,3
+Population-distance (DG+PCS),cal,8-91,29,2004,4,1,2
+Population-distance (DG+PCS),cal,8-91,30,2000,0,0,0
+Population-distance (DG+PCS),cal,8-91,31,2000,1,1,1
+Population-distance (DG+PCS),cal,8-91,32,1999,6,4,6
+Population-distance (DG+PCS),cal,8-91,33,1993,2,1,2
+Population-distance (DG+PCS),cal,8-91,34,1991,3,2,2
+Population-distance (DG+PCS),cal,8-91,35,1988,1,0,0
+Population-distance (DG+PCS),cal,8-91,36,1987,1,0,1
+Population-distance (DG+PCS),cal,8-91,37,1986,0,0,0
+Population-distance (DG+PCS),cal,8-91,38,1986,0,0,0
+Population-distance (DG+PCS),cal,8-91,39,1986,0,0,0
+Population-distance (DG+PCS),cal,8-91,40,1986,0,0,0
+Population-distance (DG+PCS),cal,8-91,41,1986,1,1,1
+Population-distance (DG+PCS),cal,8-91,42,1985,1,0,0
+Population-distance (DG+PCS),cal,8-91,43,1984,0,0,0
+Population-distance (DG+PCS),cal,8-91,44,1984,1,1,1
+Population-distance (DG+PCS),cal,8-91,45,1983,2,0,2
+Population-distance (DG+PCS),cal,8-91,46,1981,0,0,0
+Population-distance (DG+PCS),cal,8-91,47,1981,1,1,1
+Population-distance (DG+PCS),cal,8-91,48,1980,1,0,0
+Population-distance (DG+PCS),cal,8-91,49,1979,1,1,1
+Population-distance (DG+PCS),cal,8-91,50,1978,5,0,4
+Population-distance (DG+PCS),cal,8-91,51,1973,1,1,1
+Population-distance (DG+PCS),cal,8-91,52,1972,4,3,4
+Population-distance (DG+PCS),cal,8-91,53,1968,5,2,5
+Population-distance (DG+PCS),cal,8-91,54,1963,3,0,2
+Population-distance (DG+PCS),cal,8-91,55,1960,8,4,6
+Population-distance (DG+PCS),cal,8-91,56,1952,5,0,5
+Population-distance (DG+PCS),cal,8-91,57,1947,4,1,1
+Population-distance (DG+PCS),cal,8-91,58,1943,5,3,4
+Population-distance (DG+PCS),cal,8-91,59,1938,2,2,2
+Population-distance (DG+PCS),cal,8-91,60,1936,3,0,2
+Population-distance (DG+PCS),cal,8-91,61,1933,4,3,3
+Population-distance (DG+PCS),cal,8-91,62,1929,7,1,3
+Population-distance (DG+PCS),cal,8-91,63,1922,6,4,6
+Population-distance (DG+PCS),cal,8-91,64,1916,1,0,0
+Population-distance (DG+PCS),cal,8-91,65,1915,2,1,1
+Population-distance (DG+PCS),cal,8-91,66,1913,1,0,1
+Population-distance (DG+PCS),cal,8-91,67,1912,2,1,2
+Population-distance (DG+PCS),cal,8-91,68,1910,2,1,1
+Population-distance (DG+PCS),cal,8-91,69,1908,2,1,1
+Population-distance (DG+PCS),cal,8-91,70,1906,1,0,1
+Population-distance (DG+PCS),cal,8-91,71,1905,0,0,0
+Population-distance (DG+PCS),cal,8-91,72,1905,1,1,1
+Population-distance (DG+PCS),cal,8-91,73,1904,1,1,1
+Population-distance (DG+PCS),cal,8-91,74,1903,4,2,3
+Population-distance (DG+PCS),cal,8-91,75,1899,2,2,2
+Population-distance (DG+PCS),cal,8-91,76,1897,0,0,0
+Population-distance (DG+PCS),cal,8-91,77,1897,2,2,2
+Population-distance (DG+PCS),cal,8-91,78,1895,3,1,1
+Population-distance (DG+PCS),cal,8-91,79,1892,1,0,1
+Population-distance (DG+PCS),cal,8-91,80,1891,1,1,1
+Population-distance (DG+PCS),cal,8-91,81,1890,6,5,6
+Population-distance (DG+PCS),cal,8-91,82,1884,6,3,5
+Population-distance (DG+PCS),cal,8-91,83,1878,8,7,7
+Population-distance (DG+PCS),cal,8-91,84,1870,7,2,3
+Population-distance (DG+PCS),cal,8-91,85,1863,18,12,14
+Population-distance (DG+PCS),cal,8-91,86,1845,5,4,4
+Population-distance (DG+PCS),cal,8-91,87,1840,10,6,10
+Population-distance (DG+PCS),cal,8-91,88,1830,3,2,2
+Population-distance (DG+PCS),cal,8-91,89,1827,6,3,3
+Population-distance (DG+PCS),cal,8-91,90,1821,19,11,16
+Population-distance (DG+PCS),cal,8-91,91,1802,9,4,7
+DG+PCS + six ACS/SVI,raw,45-91,45,1983,2,0,2
+DG+PCS + six ACS/SVI,raw,45-91,46,1981,0,0,0
+DG+PCS + six ACS/SVI,raw,45-91,47,1981,1,1,1
+DG+PCS + six ACS/SVI,raw,45-91,48,1980,1,0,0
+DG+PCS + six ACS/SVI,raw,45-91,49,1979,1,1,1
+DG+PCS + six ACS/SVI,raw,45-91,50,1978,5,1,5
+DG+PCS + six ACS/SVI,raw,45-91,51,1973,1,1,1
+DG+PCS + six ACS/SVI,raw,45-91,52,1972,4,4,4
+DG+PCS + six ACS/SVI,raw,45-91,53,1968,5,2,4
+DG+PCS + six ACS/SVI,raw,45-91,54,1963,3,0,2
+DG+PCS + six ACS/SVI,raw,45-91,55,1960,8,5,7
+DG+PCS + six ACS/SVI,raw,45-91,56,1952,5,1,5
+DG+PCS + six ACS/SVI,raw,45-91,57,1947,4,1,2
+DG+PCS + six ACS/SVI,raw,45-91,58,1943,5,3,4
+DG+PCS + six ACS/SVI,raw,45-91,59,1938,2,2,2
+DG+PCS + six ACS/SVI,raw,45-91,60,1936,3,1,2
+DG+PCS + six ACS/SVI,raw,45-91,61,1933,4,3,3
+DG+PCS + six ACS/SVI,raw,45-91,62,1929,7,1,3
+DG+PCS + six ACS/SVI,raw,45-91,63,1922,6,5,6
+DG+PCS + six ACS/SVI,raw,45-91,64,1916,1,0,0
+DG+PCS + six ACS/SVI,raw,45-91,65,1915,2,0,1
+DG+PCS + six ACS/SVI,raw,45-91,66,1913,1,0,1
+DG+PCS + six ACS/SVI,raw,45-91,67,1912,2,1,2
+DG+PCS + six ACS/SVI,raw,45-91,68,1910,2,1,1
+DG+PCS + six ACS/SVI,raw,45-91,69,1908,2,1,1
+DG+PCS + six ACS/SVI,raw,45-91,70,1906,1,0,1
+DG+PCS + six ACS/SVI,raw,45-91,71,1905,0,0,0
+DG+PCS + six ACS/SVI,raw,45-91,72,1905,1,1,1
+DG+PCS + six ACS/SVI,raw,45-91,73,1904,1,1,1
+DG+PCS + six ACS/SVI,raw,45-91,74,1903,4,2,2
+DG+PCS + six ACS/SVI,raw,45-91,75,1899,2,2,2
+DG+PCS + six ACS/SVI,raw,45-91,76,1897,0,0,0
+DG+PCS + six ACS/SVI,raw,45-91,77,1897,2,2,2
+DG+PCS + six ACS/SVI,raw,45-91,78,1895,3,1,2
+DG+PCS + six ACS/SVI,raw,45-91,79,1892,1,0,1
+DG+PCS + six ACS/SVI,raw,45-91,80,1891,1,1,1
+DG+PCS + six ACS/SVI,raw,45-91,81,1890,6,5,6
+DG+PCS + six ACS/SVI,raw,45-91,82,1884,6,3,5
+DG+PCS + six ACS/SVI,raw,45-91,83,1878,8,6,7
+DG+PCS + six ACS/SVI,raw,45-91,84,1870,7,2,3
+DG+PCS + six ACS/SVI,raw,45-91,85,1863,18,12,13
+DG+PCS + six ACS/SVI,raw,45-91,86,1845,5,4,4
+DG+PCS + six ACS/SVI,raw,45-91,87,1840,10,6,10
+DG+PCS + six ACS/SVI,raw,45-91,88,1830,3,2,2
+DG+PCS + six ACS/SVI,raw,45-91,89,1827,6,3,3
+DG+PCS + six ACS/SVI,raw,45-91,90,1821,19,12,15
+DG+PCS + six ACS/SVI,raw,45-91,91,1802,9,5,7
+DG+PCS + six ACS/SVI,raw,8-91,8,2140,6,4,4
+DG+PCS + six ACS/SVI,raw,8-91,9,2134,2,1,2
+DG+PCS + six ACS/SVI,raw,8-91,10,2132,6,5,5
+DG+PCS + six ACS/SVI,raw,8-91,11,2126,15,11,13
+DG+PCS + six ACS/SVI,raw,8-91,12,2111,5,2,5
+DG+PCS + six ACS/SVI,raw,8-91,13,2106,12,9,11
+DG+PCS + six ACS/SVI,raw,8-91,14,2094,12,7,9
+DG+PCS + six ACS/SVI,raw,8-91,15,2082,11,6,9
+DG+PCS + six ACS/SVI,raw,8-91,16,2071,4,3,4
+DG+PCS + six ACS/SVI,raw,8-91,17,2067,7,3,6
+DG+PCS + six ACS/SVI,raw,8-91,18,2060,4,3,3
+DG+PCS + six ACS/SVI,raw,8-91,19,2056,5,5,5
+DG+PCS + six ACS/SVI,raw,8-91,20,2051,8,4,6
+DG+PCS + six ACS/SVI,raw,8-91,21,2043,6,3,4
+DG+PCS + six ACS/SVI,raw,8-91,22,2037,8,2,6
+DG+PCS + six ACS/SVI,raw,8-91,23,2029,3,1,1
+DG+PCS + six ACS/SVI,raw,8-91,24,2026,5,3,4
+DG+PCS + six ACS/SVI,raw,8-91,25,2021,6,3,5
+DG+PCS + six ACS/SVI,raw,8-91,26,2015,5,1,3
+DG+PCS + six ACS/SVI,raw,8-91,27,2010,2,0,0
+DG+PCS + six ACS/SVI,raw,8-91,28,2008,4,3,3
+DG+PCS + six ACS/SVI,raw,8-91,29,2004,4,1,2
+DG+PCS + six ACS/SVI,raw,8-91,30,2000,0,0,0
+DG+PCS + six ACS/SVI,raw,8-91,31,2000,1,1,1
+DG+PCS + six ACS/SVI,raw,8-91,32,1999,6,4,5
+DG+PCS + six ACS/SVI,raw,8-91,33,1993,2,1,2
+DG+PCS + six ACS/SVI,raw,8-91,34,1991,3,2,2
+DG+PCS + six ACS/SVI,raw,8-91,35,1988,1,0,0
+DG+PCS + six ACS/SVI,raw,8-91,36,1987,1,0,1
+DG+PCS + six ACS/SVI,raw,8-91,37,1986,0,0,0
+DG+PCS + six ACS/SVI,raw,8-91,38,1986,0,0,0
+DG+PCS + six ACS/SVI,raw,8-91,39,1986,0,0,0
+DG+PCS + six ACS/SVI,raw,8-91,40,1986,0,0,0
+DG+PCS + six ACS/SVI,raw,8-91,41,1986,1,1,1
+DG+PCS + six ACS/SVI,raw,8-91,42,1985,1,0,0
+DG+PCS + six ACS/SVI,raw,8-91,43,1984,0,0,0
+DG+PCS + six ACS/SVI,raw,8-91,44,1984,1,1,1
+DG+PCS + six ACS/SVI,raw,8-91,45,1983,2,0,2
+DG+PCS + six ACS/SVI,raw,8-91,46,1981,0,0,0
+DG+PCS + six ACS/SVI,raw,8-91,47,1981,1,1,1
+DG+PCS + six ACS/SVI,raw,8-91,48,1980,1,0,0
+DG+PCS + six ACS/SVI,raw,8-91,49,1979,1,1,1
+DG+PCS + six ACS/SVI,raw,8-91,50,1978,5,1,5
+DG+PCS + six ACS/SVI,raw,8-91,51,1973,1,1,1
+DG+PCS + six ACS/SVI,raw,8-91,52,1972,4,4,4
+DG+PCS + six ACS/SVI,raw,8-91,53,1968,5,2,4
+DG+PCS + six ACS/SVI,raw,8-91,54,1963,3,0,2
+DG+PCS + six ACS/SVI,raw,8-91,55,1960,8,5,7
+DG+PCS + six ACS/SVI,raw,8-91,56,1952,5,1,5
+DG+PCS + six ACS/SVI,raw,8-91,57,1947,4,1,2
+DG+PCS + six ACS/SVI,raw,8-91,58,1943,5,3,4
+DG+PCS + six ACS/SVI,raw,8-91,59,1938,2,2,2
+DG+PCS + six ACS/SVI,raw,8-91,60,1936,3,1,2
+DG+PCS + six ACS/SVI,raw,8-91,61,1933,4,3,3
+DG+PCS + six ACS/SVI,raw,8-91,62,1929,7,1,3
+DG+PCS + six ACS/SVI,raw,8-91,63,1922,6,5,6
+DG+PCS + six ACS/SVI,raw,8-91,64,1916,1,0,0
+DG+PCS + six ACS/SVI,raw,8-91,65,1915,2,0,1
+DG+PCS + six ACS/SVI,raw,8-91,66,1913,1,0,1
+DG+PCS + six ACS/SVI,raw,8-91,67,1912,2,1,2
+DG+PCS + six ACS/SVI,raw,8-91,68,1910,2,1,1
+DG+PCS + six ACS/SVI,raw,8-91,69,1908,2,1,1
+DG+PCS + six ACS/SVI,raw,8-91,70,1906,1,0,1
+DG+PCS + six ACS/SVI,raw,8-91,71,1905,0,0,0
+DG+PCS + six ACS/SVI,raw,8-91,72,1905,1,1,1
+DG+PCS + six ACS/SVI,raw,8-91,73,1904,1,1,1
+DG+PCS + six ACS/SVI,raw,8-91,74,1903,4,2,2
+DG+PCS + six ACS/SVI,raw,8-91,75,1899,2,2,2
+DG+PCS + six ACS/SVI,raw,8-91,76,1897,0,0,0
+DG+PCS + six ACS/SVI,raw,8-91,77,1897,2,2,2
+DG+PCS + six ACS/SVI,raw,8-91,78,1895,3,1,2
+DG+PCS + six ACS/SVI,raw,8-91,79,1892,1,0,1
+DG+PCS + six ACS/SVI,raw,8-91,80,1891,1,1,1
+DG+PCS + six ACS/SVI,raw,8-91,81,1890,6,5,6
+DG+PCS + six ACS/SVI,raw,8-91,82,1884,6,3,5
+DG+PCS + six ACS/SVI,raw,8-91,83,1878,8,6,7
+DG+PCS + six ACS/SVI,raw,8-91,84,1870,7,2,3
+DG+PCS + six ACS/SVI,raw,8-91,85,1863,18,12,13
+DG+PCS + six ACS/SVI,raw,8-91,86,1845,5,4,4
+DG+PCS + six ACS/SVI,raw,8-91,87,1840,10,6,10
+DG+PCS + six ACS/SVI,raw,8-91,88,1830,3,2,2
+DG+PCS + six ACS/SVI,raw,8-91,89,1827,6,3,3
+DG+PCS + six ACS/SVI,raw,8-91,90,1821,19,12,15
+DG+PCS + six ACS/SVI,raw,8-91,91,1802,9,5,7
+DG+PCS + six ACS/SVI,cal,45-91,45,1983,2,0,2
+DG+PCS + six ACS/SVI,cal,45-91,46,1981,0,0,0
+DG+PCS + six ACS/SVI,cal,45-91,47,1981,1,1,1
+DG+PCS + six ACS/SVI,cal,45-91,48,1980,1,0,0
+DG+PCS + six ACS/SVI,cal,45-91,49,1979,1,1,1
+DG+PCS + six ACS/SVI,cal,45-91,50,1978,5,1,5
+DG+PCS + six ACS/SVI,cal,45-91,51,1973,1,1,1
+DG+PCS + six ACS/SVI,cal,45-91,52,1972,4,4,4
+DG+PCS + six ACS/SVI,cal,45-91,53,1968,5,2,4
+DG+PCS + six ACS/SVI,cal,45-91,54,1963,3,0,2
+DG+PCS + six ACS/SVI,cal,45-91,55,1960,8,5,7
+DG+PCS + six ACS/SVI,cal,45-91,56,1952,5,1,5
+DG+PCS + six ACS/SVI,cal,45-91,57,1947,4,1,2
+DG+PCS + six ACS/SVI,cal,45-91,58,1943,5,3,4
+DG+PCS + six ACS/SVI,cal,45-91,59,1938,2,2,2
+DG+PCS + six ACS/SVI,cal,45-91,60,1936,3,1,2
+DG+PCS + six ACS/SVI,cal,45-91,61,1933,4,3,3
+DG+PCS + six ACS/SVI,cal,45-91,62,1929,7,1,3
+DG+PCS + six ACS/SVI,cal,45-91,63,1922,6,5,6
+DG+PCS + six ACS/SVI,cal,45-91,64,1916,1,0,0
+DG+PCS + six ACS/SVI,cal,45-91,65,1915,2,0,1
+DG+PCS + six ACS/SVI,cal,45-91,66,1913,1,0,1
+DG+PCS + six ACS/SVI,cal,45-91,67,1912,2,1,2
+DG+PCS + six ACS/SVI,cal,45-91,68,1910,2,1,1
+DG+PCS + six ACS/SVI,cal,45-91,69,1908,2,1,1
+DG+PCS + six ACS/SVI,cal,45-91,70,1906,1,0,1
+DG+PCS + six ACS/SVI,cal,45-91,71,1905,0,0,0
+DG+PCS + six ACS/SVI,cal,45-91,72,1905,1,1,1
+DG+PCS + six ACS/SVI,cal,45-91,73,1904,1,1,1
+DG+PCS + six ACS/SVI,cal,45-91,74,1903,4,2,2
+DG+PCS + six ACS/SVI,cal,45-91,75,1899,2,2,2
+DG+PCS + six ACS/SVI,cal,45-91,76,1897,0,0,0
+DG+PCS + six ACS/SVI,cal,45-91,77,1897,2,2,2
+DG+PCS + six ACS/SVI,cal,45-91,78,1895,3,1,2
+DG+PCS + six ACS/SVI,cal,45-91,79,1892,1,0,1
+DG+PCS + six ACS/SVI,cal,45-91,80,1891,1,1,1
+DG+PCS + six ACS/SVI,cal,45-91,81,1890,6,5,6
+DG+PCS + six ACS/SVI,cal,45-91,82,1884,6,3,5
+DG+PCS + six ACS/SVI,cal,45-91,83,1878,8,6,7
+DG+PCS + six ACS/SVI,cal,45-91,84,1870,7,2,4
+DG+PCS + six ACS/SVI,cal,45-91,85,1863,18,12,13
+DG+PCS + six ACS/SVI,cal,45-91,86,1845,5,4,4
+DG+PCS + six ACS/SVI,cal,45-91,87,1840,10,6,10
+DG+PCS + six ACS/SVI,cal,45-91,88,1830,3,2,2
+DG+PCS + six ACS/SVI,cal,45-91,89,1827,6,3,3
+DG+PCS + six ACS/SVI,cal,45-91,90,1821,19,12,15
+DG+PCS + six ACS/SVI,cal,45-91,91,1802,9,5,7
+DG+PCS + six ACS/SVI,cal,8-91,8,2140,6,4,4
+DG+PCS + six ACS/SVI,cal,8-91,9,2134,2,1,2
+DG+PCS + six ACS/SVI,cal,8-91,10,2132,6,5,5
+DG+PCS + six ACS/SVI,cal,8-91,11,2126,15,11,13
+DG+PCS + six ACS/SVI,cal,8-91,12,2111,5,2,5
+DG+PCS + six ACS/SVI,cal,8-91,13,2106,12,9,11
+DG+PCS + six ACS/SVI,cal,8-91,14,2094,12,7,9
+DG+PCS + six ACS/SVI,cal,8-91,15,2082,11,6,9
+DG+PCS + six ACS/SVI,cal,8-91,16,2071,4,3,4
+DG+PCS + six ACS/SVI,cal,8-91,17,2067,7,3,6
+DG+PCS + six ACS/SVI,cal,8-91,18,2060,4,3,3
+DG+PCS + six ACS/SVI,cal,8-91,19,2056,5,5,5
+DG+PCS + six ACS/SVI,cal,8-91,20,2051,8,4,6
+DG+PCS + six ACS/SVI,cal,8-91,21,2043,6,3,3
+DG+PCS + six ACS/SVI,cal,8-91,22,2037,8,2,7
+DG+PCS + six ACS/SVI,cal,8-91,23,2029,3,1,2
+DG+PCS + six ACS/SVI,cal,8-91,24,2026,5,3,5
+DG+PCS + six ACS/SVI,cal,8-91,25,2021,6,3,5
+DG+PCS + six ACS/SVI,cal,8-91,26,2015,5,1,3
+DG+PCS + six ACS/SVI,cal,8-91,27,2010,2,0,0
+DG+PCS + six ACS/SVI,cal,8-91,28,2008,4,2,3
+DG+PCS + six ACS/SVI,cal,8-91,29,2004,4,1,2
+DG+PCS + six ACS/SVI,cal,8-91,30,2000,0,0,0
+DG+PCS + six ACS/SVI,cal,8-91,31,2000,1,1,1
+DG+PCS + six ACS/SVI,cal,8-91,32,1999,6,4,5
+DG+PCS + six ACS/SVI,cal,8-91,33,1993,2,1,2
+DG+PCS + six ACS/SVI,cal,8-91,34,1991,3,2,2
+DG+PCS + six ACS/SVI,cal,8-91,35,1988,1,0,0
+DG+PCS + six ACS/SVI,cal,8-91,36,1987,1,0,1
+DG+PCS + six ACS/SVI,cal,8-91,37,1986,0,0,0
+DG+PCS + six ACS/SVI,cal,8-91,38,1986,0,0,0
+DG+PCS + six ACS/SVI,cal,8-91,39,1986,0,0,0
+DG+PCS + six ACS/SVI,cal,8-91,40,1986,0,0,0
+DG+PCS + six ACS/SVI,cal,8-91,41,1986,1,1,1
+DG+PCS + six ACS/SVI,cal,8-91,42,1985,1,0,0
+DG+PCS + six ACS/SVI,cal,8-91,43,1984,0,0,0
+DG+PCS + six ACS/SVI,cal,8-91,44,1984,1,1,1
+DG+PCS + six ACS/SVI,cal,8-91,45,1983,2,0,2
+DG+PCS + six ACS/SVI,cal,8-91,46,1981,0,0,0
+DG+PCS + six ACS/SVI,cal,8-91,47,1981,1,1,1
+DG+PCS + six ACS/SVI,cal,8-91,48,1980,1,0,0
+DG+PCS + six ACS/SVI,cal,8-91,49,1979,1,1,1
+DG+PCS + six ACS/SVI,cal,8-91,50,1978,5,1,5
+DG+PCS + six ACS/SVI,cal,8-91,51,1973,1,1,1
+DG+PCS + six ACS/SVI,cal,8-91,52,1972,4,4,4
+DG+PCS + six ACS/SVI,cal,8-91,53,1968,5,2,4
+DG+PCS + six ACS/SVI,cal,8-91,54,1963,3,0,2
+DG+PCS + six ACS/SVI,cal,8-91,55,1960,8,5,7
+DG+PCS + six ACS/SVI,cal,8-91,56,1952,5,1,5
+DG+PCS + six ACS/SVI,cal,8-91,57,1947,4,1,2
+DG+PCS + six ACS/SVI,cal,8-91,58,1943,5,3,4
+DG+PCS + six ACS/SVI,cal,8-91,59,1938,2,2,2
+DG+PCS + six ACS/SVI,cal,8-91,60,1936,3,1,2
+DG+PCS + six ACS/SVI,cal,8-91,61,1933,4,3,3
+DG+PCS + six ACS/SVI,cal,8-91,62,1929,7,1,3
+DG+PCS + six ACS/SVI,cal,8-91,63,1922,6,5,6
+DG+PCS + six ACS/SVI,cal,8-91,64,1916,1,0,0
+DG+PCS + six ACS/SVI,cal,8-91,65,1915,2,0,1
+DG+PCS + six ACS/SVI,cal,8-91,66,1913,1,0,1
+DG+PCS + six ACS/SVI,cal,8-91,67,1912,2,1,2
+DG+PCS + six ACS/SVI,cal,8-91,68,1910,2,1,1
+DG+PCS + six ACS/SVI,cal,8-91,69,1908,2,1,1
+DG+PCS + six ACS/SVI,cal,8-91,70,1906,1,0,1
+DG+PCS + six ACS/SVI,cal,8-91,71,1905,0,0,0
+DG+PCS + six ACS/SVI,cal,8-91,72,1905,1,1,1
+DG+PCS + six ACS/SVI,cal,8-91,73,1904,1,1,1
+DG+PCS + six ACS/SVI,cal,8-91,74,1903,4,2,2
+DG+PCS + six ACS/SVI,cal,8-91,75,1899,2,2,2
+DG+PCS + six ACS/SVI,cal,8-91,76,1897,0,0,0
+DG+PCS + six ACS/SVI,cal,8-91,77,1897,2,2,2
+DG+PCS + six ACS/SVI,cal,8-91,78,1895,3,1,2
+DG+PCS + six ACS/SVI,cal,8-91,79,1892,1,0,1
+DG+PCS + six ACS/SVI,cal,8-91,80,1891,1,1,1
+DG+PCS + six ACS/SVI,cal,8-91,81,1890,6,5,6
+DG+PCS + six ACS/SVI,cal,8-91,82,1884,6,3,5
+DG+PCS + six ACS/SVI,cal,8-91,83,1878,8,6,7
+DG+PCS + six ACS/SVI,cal,8-91,84,1870,7,2,4
+DG+PCS + six ACS/SVI,cal,8-91,85,1863,18,12,13
+DG+PCS + six ACS/SVI,cal,8-91,86,1845,5,4,4
+DG+PCS + six ACS/SVI,cal,8-91,87,1840,10,6,10
+DG+PCS + six ACS/SVI,cal,8-91,88,1830,3,2,2
+DG+PCS + six ACS/SVI,cal,8-91,89,1827,6,3,3
+DG+PCS + six ACS/SVI,cal,8-91,90,1821,19,12,15
+DG+PCS + six ACS/SVI,cal,8-91,91,1802,9,5,7
+DG+PCS + mobility (MCS),raw,45-91,45,1983,2,0,2
+DG+PCS + mobility (MCS),raw,45-91,46,1981,0,0,0
+DG+PCS + mobility (MCS),raw,45-91,47,1981,1,1,1
+DG+PCS + mobility (MCS),raw,45-91,48,1980,1,0,0
+DG+PCS + mobility (MCS),raw,45-91,49,1979,1,1,1
+DG+PCS + mobility (MCS),raw,45-91,50,1978,5,0,4
+DG+PCS + mobility (MCS),raw,45-91,51,1973,1,1,1
+DG+PCS + mobility (MCS),raw,45-91,52,1972,4,3,4
+DG+PCS + mobility (MCS),raw,45-91,53,1968,5,2,5
+DG+PCS + mobility (MCS),raw,45-91,54,1963,3,0,2
+DG+PCS + mobility (MCS),raw,45-91,55,1960,8,4,6
+DG+PCS + mobility (MCS),raw,45-91,56,1952,5,0,5
+DG+PCS + mobility (MCS),raw,45-91,57,1947,4,1,1
+DG+PCS + mobility (MCS),raw,45-91,58,1943,5,3,4
+DG+PCS + mobility (MCS),raw,45-91,59,1938,2,2,2
+DG+PCS + mobility (MCS),raw,45-91,60,1936,3,0,2
+DG+PCS + mobility (MCS),raw,45-91,61,1933,4,3,3
+DG+PCS + mobility (MCS),raw,45-91,62,1929,7,1,3
+DG+PCS + mobility (MCS),raw,45-91,63,1922,6,4,6
+DG+PCS + mobility (MCS),raw,45-91,64,1916,1,0,0
+DG+PCS + mobility (MCS),raw,45-91,65,1915,2,1,1
+DG+PCS + mobility (MCS),raw,45-91,66,1913,1,0,1
+DG+PCS + mobility (MCS),raw,45-91,67,1912,2,1,2
+DG+PCS + mobility (MCS),raw,45-91,68,1910,2,1,1
+DG+PCS + mobility (MCS),raw,45-91,69,1908,2,1,1
+DG+PCS + mobility (MCS),raw,45-91,70,1906,1,0,1
+DG+PCS + mobility (MCS),raw,45-91,71,1905,0,0,0
+DG+PCS + mobility (MCS),raw,45-91,72,1905,1,1,1
+DG+PCS + mobility (MCS),raw,45-91,73,1904,1,1,1
+DG+PCS + mobility (MCS),raw,45-91,74,1903,4,2,3
+DG+PCS + mobility (MCS),raw,45-91,75,1899,2,2,2
+DG+PCS + mobility (MCS),raw,45-91,76,1897,0,0,0
+DG+PCS + mobility (MCS),raw,45-91,77,1897,2,2,2
+DG+PCS + mobility (MCS),raw,45-91,78,1895,3,1,1
+DG+PCS + mobility (MCS),raw,45-91,79,1892,1,0,1
+DG+PCS + mobility (MCS),raw,45-91,80,1891,1,1,1
+DG+PCS + mobility (MCS),raw,45-91,81,1890,6,5,6
+DG+PCS + mobility (MCS),raw,45-91,82,1884,6,4,5
+DG+PCS + mobility (MCS),raw,45-91,83,1878,8,6,7
+DG+PCS + mobility (MCS),raw,45-91,84,1870,7,2,3
+DG+PCS + mobility (MCS),raw,45-91,85,1863,18,12,14
+DG+PCS + mobility (MCS),raw,45-91,86,1845,5,4,4
+DG+PCS + mobility (MCS),raw,45-91,87,1840,10,7,10
+DG+PCS + mobility (MCS),raw,45-91,88,1830,3,2,2
+DG+PCS + mobility (MCS),raw,45-91,89,1827,6,3,3
+DG+PCS + mobility (MCS),raw,45-91,90,1821,19,12,17
+DG+PCS + mobility (MCS),raw,45-91,91,1802,9,4,8
+DG+PCS + mobility (MCS),raw,8-91,8,2140,6,4,4
+DG+PCS + mobility (MCS),raw,8-91,9,2134,2,2,2
+DG+PCS + mobility (MCS),raw,8-91,10,2132,6,4,5
+DG+PCS + mobility (MCS),raw,8-91,11,2126,15,11,14
+DG+PCS + mobility (MCS),raw,8-91,12,2111,5,2,5
+DG+PCS + mobility (MCS),raw,8-91,13,2106,12,8,10
+DG+PCS + mobility (MCS),raw,8-91,14,2094,12,7,9
+DG+PCS + mobility (MCS),raw,8-91,15,2082,11,7,10
+DG+PCS + mobility (MCS),raw,8-91,16,2071,4,3,3
+DG+PCS + mobility (MCS),raw,8-91,17,2067,7,3,5
+DG+PCS + mobility (MCS),raw,8-91,18,2060,4,3,3
+DG+PCS + mobility (MCS),raw,8-91,19,2056,5,4,5
+DG+PCS + mobility (MCS),raw,8-91,20,2051,8,5,6
+DG+PCS + mobility (MCS),raw,8-91,21,2043,6,3,4
+DG+PCS + mobility (MCS),raw,8-91,22,2037,8,3,5
+DG+PCS + mobility (MCS),raw,8-91,23,2029,3,1,3
+DG+PCS + mobility (MCS),raw,8-91,24,2026,5,3,4
+DG+PCS + mobility (MCS),raw,8-91,25,2021,6,3,4
+DG+PCS + mobility (MCS),raw,8-91,26,2015,5,1,3
+DG+PCS + mobility (MCS),raw,8-91,27,2010,2,0,0
+DG+PCS + mobility (MCS),raw,8-91,28,2008,4,3,3
+DG+PCS + mobility (MCS),raw,8-91,29,2004,4,2,2
+DG+PCS + mobility (MCS),raw,8-91,30,2000,0,0,0
+DG+PCS + mobility (MCS),raw,8-91,31,2000,1,0,1
+DG+PCS + mobility (MCS),raw,8-91,32,1999,6,4,6
+DG+PCS + mobility (MCS),raw,8-91,33,1993,2,1,2
+DG+PCS + mobility (MCS),raw,8-91,34,1991,3,2,2
+DG+PCS + mobility (MCS),raw,8-91,35,1988,1,0,0
+DG+PCS + mobility (MCS),raw,8-91,36,1987,1,0,1
+DG+PCS + mobility (MCS),raw,8-91,37,1986,0,0,0
+DG+PCS + mobility (MCS),raw,8-91,38,1986,0,0,0
+DG+PCS + mobility (MCS),raw,8-91,39,1986,0,0,0
+DG+PCS + mobility (MCS),raw,8-91,40,1986,0,0,0
+DG+PCS + mobility (MCS),raw,8-91,41,1986,1,1,1
+DG+PCS + mobility (MCS),raw,8-91,42,1985,1,0,0
+DG+PCS + mobility (MCS),raw,8-91,43,1984,0,0,0
+DG+PCS + mobility (MCS),raw,8-91,44,1984,1,1,1
+DG+PCS + mobility (MCS),raw,8-91,45,1983,2,0,2
+DG+PCS + mobility (MCS),raw,8-91,46,1981,0,0,0
+DG+PCS + mobility (MCS),raw,8-91,47,1981,1,1,1
+DG+PCS + mobility (MCS),raw,8-91,48,1980,1,0,0
+DG+PCS + mobility (MCS),raw,8-91,49,1979,1,1,1
+DG+PCS + mobility (MCS),raw,8-91,50,1978,5,0,4
+DG+PCS + mobility (MCS),raw,8-91,51,1973,1,1,1
+DG+PCS + mobility (MCS),raw,8-91,52,1972,4,3,4
+DG+PCS + mobility (MCS),raw,8-91,53,1968,5,2,5
+DG+PCS + mobility (MCS),raw,8-91,54,1963,3,0,2
+DG+PCS + mobility (MCS),raw,8-91,55,1960,8,4,6
+DG+PCS + mobility (MCS),raw,8-91,56,1952,5,0,5
+DG+PCS + mobility (MCS),raw,8-91,57,1947,4,1,1
+DG+PCS + mobility (MCS),raw,8-91,58,1943,5,3,4
+DG+PCS + mobility (MCS),raw,8-91,59,1938,2,2,2
+DG+PCS + mobility (MCS),raw,8-91,60,1936,3,0,2
+DG+PCS + mobility (MCS),raw,8-91,61,1933,4,3,3
+DG+PCS + mobility (MCS),raw,8-91,62,1929,7,1,3
+DG+PCS + mobility (MCS),raw,8-91,63,1922,6,4,6
+DG+PCS + mobility (MCS),raw,8-91,64,1916,1,0,0
+DG+PCS + mobility (MCS),raw,8-91,65,1915,2,1,1
+DG+PCS + mobility (MCS),raw,8-91,66,1913,1,0,1
+DG+PCS + mobility (MCS),raw,8-91,67,1912,2,1,2
+DG+PCS + mobility (MCS),raw,8-91,68,1910,2,1,1
+DG+PCS + mobility (MCS),raw,8-91,69,1908,2,1,1
+DG+PCS + mobility (MCS),raw,8-91,70,1906,1,0,1
+DG+PCS + mobility (MCS),raw,8-91,71,1905,0,0,0
+DG+PCS + mobility (MCS),raw,8-91,72,1905,1,1,1
+DG+PCS + mobility (MCS),raw,8-91,73,1904,1,1,1
+DG+PCS + mobility (MCS),raw,8-91,74,1903,4,2,3
+DG+PCS + mobility (MCS),raw,8-91,75,1899,2,2,2
+DG+PCS + mobility (MCS),raw,8-91,76,1897,0,0,0
+DG+PCS + mobility (MCS),raw,8-91,77,1897,2,2,2
+DG+PCS + mobility (MCS),raw,8-91,78,1895,3,1,1
+DG+PCS + mobility (MCS),raw,8-91,79,1892,1,0,1
+DG+PCS + mobility (MCS),raw,8-91,80,1891,1,1,1
+DG+PCS + mobility (MCS),raw,8-91,81,1890,6,5,6
+DG+PCS + mobility (MCS),raw,8-91,82,1884,6,4,5
+DG+PCS + mobility (MCS),raw,8-91,83,1878,8,6,7
+DG+PCS + mobility (MCS),raw,8-91,84,1870,7,2,3
+DG+PCS + mobility (MCS),raw,8-91,85,1863,18,12,14
+DG+PCS + mobility (MCS),raw,8-91,86,1845,5,4,4
+DG+PCS + mobility (MCS),raw,8-91,87,1840,10,7,10
+DG+PCS + mobility (MCS),raw,8-91,88,1830,3,2,2
+DG+PCS + mobility (MCS),raw,8-91,89,1827,6,3,3
+DG+PCS + mobility (MCS),raw,8-91,90,1821,19,12,17
+DG+PCS + mobility (MCS),raw,8-91,91,1802,9,4,8
+DG+PCS + mobility (MCS),cal,45-91,45,1983,2,0,2
+DG+PCS + mobility (MCS),cal,45-91,46,1981,0,0,0
+DG+PCS + mobility (MCS),cal,45-91,47,1981,1,1,1
+DG+PCS + mobility (MCS),cal,45-91,48,1980,1,0,0
+DG+PCS + mobility (MCS),cal,45-91,49,1979,1,1,1
+DG+PCS + mobility (MCS),cal,45-91,50,1978,5,0,4
+DG+PCS + mobility (MCS),cal,45-91,51,1973,1,1,1
+DG+PCS + mobility (MCS),cal,45-91,52,1972,4,3,4
+DG+PCS + mobility (MCS),cal,45-91,53,1968,5,2,5
+DG+PCS + mobility (MCS),cal,45-91,54,1963,3,0,2
+DG+PCS + mobility (MCS),cal,45-91,55,1960,8,4,6
+DG+PCS + mobility (MCS),cal,45-91,56,1952,5,0,5
+DG+PCS + mobility (MCS),cal,45-91,57,1947,4,1,1
+DG+PCS + mobility (MCS),cal,45-91,58,1943,5,3,4
+DG+PCS + mobility (MCS),cal,45-91,59,1938,2,2,2
+DG+PCS + mobility (MCS),cal,45-91,60,1936,3,0,2
+DG+PCS + mobility (MCS),cal,45-91,61,1933,4,3,3
+DG+PCS + mobility (MCS),cal,45-91,62,1929,7,1,3
+DG+PCS + mobility (MCS),cal,45-91,63,1922,6,4,6
+DG+PCS + mobility (MCS),cal,45-91,64,1916,1,0,0
+DG+PCS + mobility (MCS),cal,45-91,65,1915,2,1,1
+DG+PCS + mobility (MCS),cal,45-91,66,1913,1,0,1
+DG+PCS + mobility (MCS),cal,45-91,67,1912,2,1,2
+DG+PCS + mobility (MCS),cal,45-91,68,1910,2,1,1
+DG+PCS + mobility (MCS),cal,45-91,69,1908,2,1,1
+DG+PCS + mobility (MCS),cal,45-91,70,1906,1,0,1
+DG+PCS + mobility (MCS),cal,45-91,71,1905,0,0,0
+DG+PCS + mobility (MCS),cal,45-91,72,1905,1,1,1
+DG+PCS + mobility (MCS),cal,45-91,73,1904,1,1,1
+DG+PCS + mobility (MCS),cal,45-91,74,1903,4,2,3
+DG+PCS + mobility (MCS),cal,45-91,75,1899,2,2,2
+DG+PCS + mobility (MCS),cal,45-91,76,1897,0,0,0
+DG+PCS + mobility (MCS),cal,45-91,77,1897,2,2,2
+DG+PCS + mobility (MCS),cal,45-91,78,1895,3,1,1
+DG+PCS + mobility (MCS),cal,45-91,79,1892,1,0,1
+DG+PCS + mobility (MCS),cal,45-91,80,1891,1,1,1
+DG+PCS + mobility (MCS),cal,45-91,81,1890,6,5,6
+DG+PCS + mobility (MCS),cal,45-91,82,1884,6,4,5
+DG+PCS + mobility (MCS),cal,45-91,83,1878,8,6,7
+DG+PCS + mobility (MCS),cal,45-91,84,1870,7,2,3
+DG+PCS + mobility (MCS),cal,45-91,85,1863,18,12,14
+DG+PCS + mobility (MCS),cal,45-91,86,1845,5,4,4
+DG+PCS + mobility (MCS),cal,45-91,87,1840,10,7,10
+DG+PCS + mobility (MCS),cal,45-91,88,1830,3,2,2
+DG+PCS + mobility (MCS),cal,45-91,89,1827,6,3,3
+DG+PCS + mobility (MCS),cal,45-91,90,1821,19,12,17
+DG+PCS + mobility (MCS),cal,45-91,91,1802,9,4,8
+DG+PCS + mobility (MCS),cal,8-91,8,2140,6,4,4
+DG+PCS + mobility (MCS),cal,8-91,9,2134,2,2,2
+DG+PCS + mobility (MCS),cal,8-91,10,2132,6,4,5
+DG+PCS + mobility (MCS),cal,8-91,11,2126,15,11,14
+DG+PCS + mobility (MCS),cal,8-91,12,2111,5,2,5
+DG+PCS + mobility (MCS),cal,8-91,13,2106,12,8,10
+DG+PCS + mobility (MCS),cal,8-91,14,2094,12,7,9
+DG+PCS + mobility (MCS),cal,8-91,15,2082,11,7,10
+DG+PCS + mobility (MCS),cal,8-91,16,2071,4,3,3
+DG+PCS + mobility (MCS),cal,8-91,17,2067,7,3,5
+DG+PCS + mobility (MCS),cal,8-91,18,2060,4,3,3
+DG+PCS + mobility (MCS),cal,8-91,19,2056,5,4,5
+DG+PCS + mobility (MCS),cal,8-91,20,2051,8,4,6
+DG+PCS + mobility (MCS),cal,8-91,21,2043,6,3,4
+DG+PCS + mobility (MCS),cal,8-91,22,2037,8,2,6
+DG+PCS + mobility (MCS),cal,8-91,23,2029,3,1,3
+DG+PCS + mobility (MCS),cal,8-91,24,2026,5,3,4
+DG+PCS + mobility (MCS),cal,8-91,25,2021,6,3,4
+DG+PCS + mobility (MCS),cal,8-91,26,2015,5,1,3
+DG+PCS + mobility (MCS),cal,8-91,27,2010,2,0,0
+DG+PCS + mobility (MCS),cal,8-91,28,2008,4,3,3
+DG+PCS + mobility (MCS),cal,8-91,29,2004,4,1,2
+DG+PCS + mobility (MCS),cal,8-91,30,2000,0,0,0
+DG+PCS + mobility (MCS),cal,8-91,31,2000,1,0,1
+DG+PCS + mobility (MCS),cal,8-91,32,1999,6,4,6
+DG+PCS + mobility (MCS),cal,8-91,33,1993,2,1,2
+DG+PCS + mobility (MCS),cal,8-91,34,1991,3,2,2
+DG+PCS + mobility (MCS),cal,8-91,35,1988,1,0,0
+DG+PCS + mobility (MCS),cal,8-91,36,1987,1,0,1
+DG+PCS + mobility (MCS),cal,8-91,37,1986,0,0,0
+DG+PCS + mobility (MCS),cal,8-91,38,1986,0,0,0
+DG+PCS + mobility (MCS),cal,8-91,39,1986,0,0,0
+DG+PCS + mobility (MCS),cal,8-91,40,1986,0,0,0
+DG+PCS + mobility (MCS),cal,8-91,41,1986,1,1,1
+DG+PCS + mobility (MCS),cal,8-91,42,1985,1,0,0
+DG+PCS + mobility (MCS),cal,8-91,43,1984,0,0,0
+DG+PCS + mobility (MCS),cal,8-91,44,1984,1,1,1
+DG+PCS + mobility (MCS),cal,8-91,45,1983,2,0,2
+DG+PCS + mobility (MCS),cal,8-91,46,1981,0,0,0
+DG+PCS + mobility (MCS),cal,8-91,47,1981,1,1,1
+DG+PCS + mobility (MCS),cal,8-91,48,1980,1,0,0
+DG+PCS + mobility (MCS),cal,8-91,49,1979,1,1,1
+DG+PCS + mobility (MCS),cal,8-91,50,1978,5,0,4
+DG+PCS + mobility (MCS),cal,8-91,51,1973,1,1,1
+DG+PCS + mobility (MCS),cal,8-91,52,1972,4,3,4
+DG+PCS + mobility (MCS),cal,8-91,53,1968,5,2,5
+DG+PCS + mobility (MCS),cal,8-91,54,1963,3,0,2
+DG+PCS + mobility (MCS),cal,8-91,55,1960,8,4,6
+DG+PCS + mobility (MCS),cal,8-91,56,1952,5,0,5
+DG+PCS + mobility (MCS),cal,8-91,57,1947,4,1,1
+DG+PCS + mobility (MCS),cal,8-91,58,1943,5,3,4
+DG+PCS + mobility (MCS),cal,8-91,59,1938,2,2,2
+DG+PCS + mobility (MCS),cal,8-91,60,1936,3,0,2
+DG+PCS + mobility (MCS),cal,8-91,61,1933,4,3,3
+DG+PCS + mobility (MCS),cal,8-91,62,1929,7,1,3
+DG+PCS + mobility (MCS),cal,8-91,63,1922,6,4,6
+DG+PCS + mobility (MCS),cal,8-91,64,1916,1,0,0
+DG+PCS + mobility (MCS),cal,8-91,65,1915,2,1,1
+DG+PCS + mobility (MCS),cal,8-91,66,1913,1,0,1
+DG+PCS + mobility (MCS),cal,8-91,67,1912,2,1,2
+DG+PCS + mobility (MCS),cal,8-91,68,1910,2,1,1
+DG+PCS + mobility (MCS),cal,8-91,69,1908,2,1,1
+DG+PCS + mobility (MCS),cal,8-91,70,1906,1,0,1
+DG+PCS + mobility (MCS),cal,8-91,71,1905,0,0,0
+DG+PCS + mobility (MCS),cal,8-91,72,1905,1,1,1
+DG+PCS + mobility (MCS),cal,8-91,73,1904,1,1,1
+DG+PCS + mobility (MCS),cal,8-91,74,1903,4,2,3
+DG+PCS + mobility (MCS),cal,8-91,75,1899,2,2,2
+DG+PCS + mobility (MCS),cal,8-91,76,1897,0,0,0
+DG+PCS + mobility (MCS),cal,8-91,77,1897,2,2,2
+DG+PCS + mobility (MCS),cal,8-91,78,1895,3,1,1
+DG+PCS + mobility (MCS),cal,8-91,79,1892,1,0,1
+DG+PCS + mobility (MCS),cal,8-91,80,1891,1,1,1
+DG+PCS + mobility (MCS),cal,8-91,81,1890,6,5,6
+DG+PCS + mobility (MCS),cal,8-91,82,1884,6,4,5
+DG+PCS + mobility (MCS),cal,8-91,83,1878,8,6,7
+DG+PCS + mobility (MCS),cal,8-91,84,1870,7,2,3
+DG+PCS + mobility (MCS),cal,8-91,85,1863,18,12,14
+DG+PCS + mobility (MCS),cal,8-91,86,1845,5,4,4
+DG+PCS + mobility (MCS),cal,8-91,87,1840,10,7,10
+DG+PCS + mobility (MCS),cal,8-91,88,1830,3,2,2
+DG+PCS + mobility (MCS),cal,8-91,89,1827,6,3,3
+DG+PCS + mobility (MCS),cal,8-91,90,1821,19,12,17
+DG+PCS + mobility (MCS),cal,8-91,91,1802,9,4,8
+DG+PCS + six ACS/SVI + MCS,raw,45-91,45,1983,2,0,2
+DG+PCS + six ACS/SVI + MCS,raw,45-91,46,1981,0,0,0
+DG+PCS + six ACS/SVI + MCS,raw,45-91,47,1981,1,1,1
+DG+PCS + six ACS/SVI + MCS,raw,45-91,48,1980,1,0,0
+DG+PCS + six ACS/SVI + MCS,raw,45-91,49,1979,1,1,1
+DG+PCS + six ACS/SVI + MCS,raw,45-91,50,1978,5,1,5
+DG+PCS + six ACS/SVI + MCS,raw,45-91,51,1973,1,1,1
+DG+PCS + six ACS/SVI + MCS,raw,45-91,52,1972,4,4,4
+DG+PCS + six ACS/SVI + MCS,raw,45-91,53,1968,5,2,4
+DG+PCS + six ACS/SVI + MCS,raw,45-91,54,1963,3,0,2
+DG+PCS + six ACS/SVI + MCS,raw,45-91,55,1960,8,5,7
+DG+PCS + six ACS/SVI + MCS,raw,45-91,56,1952,5,1,5
+DG+PCS + six ACS/SVI + MCS,raw,45-91,57,1947,4,1,2
+DG+PCS + six ACS/SVI + MCS,raw,45-91,58,1943,5,3,4
+DG+PCS + six ACS/SVI + MCS,raw,45-91,59,1938,2,2,2
+DG+PCS + six ACS/SVI + MCS,raw,45-91,60,1936,3,1,2
+DG+PCS + six ACS/SVI + MCS,raw,45-91,61,1933,4,3,3
+DG+PCS + six ACS/SVI + MCS,raw,45-91,62,1929,7,1,3
+DG+PCS + six ACS/SVI + MCS,raw,45-91,63,1922,6,5,6
+DG+PCS + six ACS/SVI + MCS,raw,45-91,64,1916,1,0,0
+DG+PCS + six ACS/SVI + MCS,raw,45-91,65,1915,2,0,1
+DG+PCS + six ACS/SVI + MCS,raw,45-91,66,1913,1,0,1
+DG+PCS + six ACS/SVI + MCS,raw,45-91,67,1912,2,1,2
+DG+PCS + six ACS/SVI + MCS,raw,45-91,68,1910,2,1,1
+DG+PCS + six ACS/SVI + MCS,raw,45-91,69,1908,2,1,1
+DG+PCS + six ACS/SVI + MCS,raw,45-91,70,1906,1,0,1
+DG+PCS + six ACS/SVI + MCS,raw,45-91,71,1905,0,0,0
+DG+PCS + six ACS/SVI + MCS,raw,45-91,72,1905,1,1,1
+DG+PCS + six ACS/SVI + MCS,raw,45-91,73,1904,1,1,1
+DG+PCS + six ACS/SVI + MCS,raw,45-91,74,1903,4,2,2
+DG+PCS + six ACS/SVI + MCS,raw,45-91,75,1899,2,2,2
+DG+PCS + six ACS/SVI + MCS,raw,45-91,76,1897,0,0,0
+DG+PCS + six ACS/SVI + MCS,raw,45-91,77,1897,2,2,2
+DG+PCS + six ACS/SVI + MCS,raw,45-91,78,1895,3,1,2
+DG+PCS + six ACS/SVI + MCS,raw,45-91,79,1892,1,0,1
+DG+PCS + six ACS/SVI + MCS,raw,45-91,80,1891,1,1,1
+DG+PCS + six ACS/SVI + MCS,raw,45-91,81,1890,6,5,6
+DG+PCS + six ACS/SVI + MCS,raw,45-91,82,1884,6,3,5
+DG+PCS + six ACS/SVI + MCS,raw,45-91,83,1878,8,6,7
+DG+PCS + six ACS/SVI + MCS,raw,45-91,84,1870,7,2,3
+DG+PCS + six ACS/SVI + MCS,raw,45-91,85,1863,18,12,13
+DG+PCS + six ACS/SVI + MCS,raw,45-91,86,1845,5,4,4
+DG+PCS + six ACS/SVI + MCS,raw,45-91,87,1840,10,6,10
+DG+PCS + six ACS/SVI + MCS,raw,45-91,88,1830,3,2,2
+DG+PCS + six ACS/SVI + MCS,raw,45-91,89,1827,6,3,3
+DG+PCS + six ACS/SVI + MCS,raw,45-91,90,1821,19,12,16
+DG+PCS + six ACS/SVI + MCS,raw,45-91,91,1802,9,5,7
+DG+PCS + six ACS/SVI + MCS,raw,8-91,8,2140,6,4,4
+DG+PCS + six ACS/SVI + MCS,raw,8-91,9,2134,2,1,2
+DG+PCS + six ACS/SVI + MCS,raw,8-91,10,2132,6,4,5
+DG+PCS + six ACS/SVI + MCS,raw,8-91,11,2126,15,11,14
+DG+PCS + six ACS/SVI + MCS,raw,8-91,12,2111,5,3,5
+DG+PCS + six ACS/SVI + MCS,raw,8-91,13,2106,12,8,10
+DG+PCS + six ACS/SVI + MCS,raw,8-91,14,2094,12,7,10
+DG+PCS + six ACS/SVI + MCS,raw,8-91,15,2082,11,6,10
+DG+PCS + six ACS/SVI + MCS,raw,8-91,16,2071,4,3,4
+DG+PCS + six ACS/SVI + MCS,raw,8-91,17,2067,7,3,5
+DG+PCS + six ACS/SVI + MCS,raw,8-91,18,2060,4,3,3
+DG+PCS + six ACS/SVI + MCS,raw,8-91,19,2056,5,4,5
+DG+PCS + six ACS/SVI + MCS,raw,8-91,20,2051,8,4,6
+DG+PCS + six ACS/SVI + MCS,raw,8-91,21,2043,6,3,4
+DG+PCS + six ACS/SVI + MCS,raw,8-91,22,2037,8,2,6
+DG+PCS + six ACS/SVI + MCS,raw,8-91,23,2029,3,1,1
+DG+PCS + six ACS/SVI + MCS,raw,8-91,24,2026,5,3,4
+DG+PCS + six ACS/SVI + MCS,raw,8-91,25,2021,6,2,5
+DG+PCS + six ACS/SVI + MCS,raw,8-91,26,2015,5,1,3
+DG+PCS + six ACS/SVI + MCS,raw,8-91,27,2010,2,0,0
+DG+PCS + six ACS/SVI + MCS,raw,8-91,28,2008,4,3,3
+DG+PCS + six ACS/SVI + MCS,raw,8-91,29,2004,4,1,2
+DG+PCS + six ACS/SVI + MCS,raw,8-91,30,2000,0,0,0
+DG+PCS + six ACS/SVI + MCS,raw,8-91,31,2000,1,1,1
+DG+PCS + six ACS/SVI + MCS,raw,8-91,32,1999,6,4,5
+DG+PCS + six ACS/SVI + MCS,raw,8-91,33,1993,2,1,2
+DG+PCS + six ACS/SVI + MCS,raw,8-91,34,1991,3,2,2
+DG+PCS + six ACS/SVI + MCS,raw,8-91,35,1988,1,0,0
+DG+PCS + six ACS/SVI + MCS,raw,8-91,36,1987,1,0,1
+DG+PCS + six ACS/SVI + MCS,raw,8-91,37,1986,0,0,0
+DG+PCS + six ACS/SVI + MCS,raw,8-91,38,1986,0,0,0
+DG+PCS + six ACS/SVI + MCS,raw,8-91,39,1986,0,0,0
+DG+PCS + six ACS/SVI + MCS,raw,8-91,40,1986,0,0,0
+DG+PCS + six ACS/SVI + MCS,raw,8-91,41,1986,1,1,1
+DG+PCS + six ACS/SVI + MCS,raw,8-91,42,1985,1,0,0
+DG+PCS + six ACS/SVI + MCS,raw,8-91,43,1984,0,0,0
+DG+PCS + six ACS/SVI + MCS,raw,8-91,44,1984,1,1,1
+DG+PCS + six ACS/SVI + MCS,raw,8-91,45,1983,2,0,2
+DG+PCS + six ACS/SVI + MCS,raw,8-91,46,1981,0,0,0
+DG+PCS + six ACS/SVI + MCS,raw,8-91,47,1981,1,1,1
+DG+PCS + six ACS/SVI + MCS,raw,8-91,48,1980,1,0,0
+DG+PCS + six ACS/SVI + MCS,raw,8-91,49,1979,1,1,1
+DG+PCS + six ACS/SVI + MCS,raw,8-91,50,1978,5,1,5
+DG+PCS + six ACS/SVI + MCS,raw,8-91,51,1973,1,1,1
+DG+PCS + six ACS/SVI + MCS,raw,8-91,52,1972,4,4,4
+DG+PCS + six ACS/SVI + MCS,raw,8-91,53,1968,5,2,4
+DG+PCS + six ACS/SVI + MCS,raw,8-91,54,1963,3,0,2
+DG+PCS + six ACS/SVI + MCS,raw,8-91,55,1960,8,5,7
+DG+PCS + six ACS/SVI + MCS,raw,8-91,56,1952,5,1,5
+DG+PCS + six ACS/SVI + MCS,raw,8-91,57,1947,4,1,2
+DG+PCS + six ACS/SVI + MCS,raw,8-91,58,1943,5,3,4
+DG+PCS + six ACS/SVI + MCS,raw,8-91,59,1938,2,2,2
+DG+PCS + six ACS/SVI + MCS,raw,8-91,60,1936,3,1,2
+DG+PCS + six ACS/SVI + MCS,raw,8-91,61,1933,4,3,3
+DG+PCS + six ACS/SVI + MCS,raw,8-91,62,1929,7,1,3
+DG+PCS + six ACS/SVI + MCS,raw,8-91,63,1922,6,5,6
+DG+PCS + six ACS/SVI + MCS,raw,8-91,64,1916,1,0,0
+DG+PCS + six ACS/SVI + MCS,raw,8-91,65,1915,2,0,1
+DG+PCS + six ACS/SVI + MCS,raw,8-91,66,1913,1,0,1
+DG+PCS + six ACS/SVI + MCS,raw,8-91,67,1912,2,1,2
+DG+PCS + six ACS/SVI + MCS,raw,8-91,68,1910,2,1,1
+DG+PCS + six ACS/SVI + MCS,raw,8-91,69,1908,2,1,1
+DG+PCS + six ACS/SVI + MCS,raw,8-91,70,1906,1,0,1
+DG+PCS + six ACS/SVI + MCS,raw,8-91,71,1905,0,0,0
+DG+PCS + six ACS/SVI + MCS,raw,8-91,72,1905,1,1,1
+DG+PCS + six ACS/SVI + MCS,raw,8-91,73,1904,1,1,1
+DG+PCS + six ACS/SVI + MCS,raw,8-91,74,1903,4,2,2
+DG+PCS + six ACS/SVI + MCS,raw,8-91,75,1899,2,2,2
+DG+PCS + six ACS/SVI + MCS,raw,8-91,76,1897,0,0,0
+DG+PCS + six ACS/SVI + MCS,raw,8-91,77,1897,2,2,2
+DG+PCS + six ACS/SVI + MCS,raw,8-91,78,1895,3,1,2
+DG+PCS + six ACS/SVI + MCS,raw,8-91,79,1892,1,0,1
+DG+PCS + six ACS/SVI + MCS,raw,8-91,80,1891,1,1,1
+DG+PCS + six ACS/SVI + MCS,raw,8-91,81,1890,6,5,6
+DG+PCS + six ACS/SVI + MCS,raw,8-91,82,1884,6,3,5
+DG+PCS + six ACS/SVI + MCS,raw,8-91,83,1878,8,6,7
+DG+PCS + six ACS/SVI + MCS,raw,8-91,84,1870,7,2,3
+DG+PCS + six ACS/SVI + MCS,raw,8-91,85,1863,18,12,13
+DG+PCS + six ACS/SVI + MCS,raw,8-91,86,1845,5,4,4
+DG+PCS + six ACS/SVI + MCS,raw,8-91,87,1840,10,6,10
+DG+PCS + six ACS/SVI + MCS,raw,8-91,88,1830,3,2,2
+DG+PCS + six ACS/SVI + MCS,raw,8-91,89,1827,6,3,3
+DG+PCS + six ACS/SVI + MCS,raw,8-91,90,1821,19,12,16
+DG+PCS + six ACS/SVI + MCS,raw,8-91,91,1802,9,5,7
+DG+PCS + six ACS/SVI + MCS,cal,45-91,45,1983,2,0,2
+DG+PCS + six ACS/SVI + MCS,cal,45-91,46,1981,0,0,0
+DG+PCS + six ACS/SVI + MCS,cal,45-91,47,1981,1,1,1
+DG+PCS + six ACS/SVI + MCS,cal,45-91,48,1980,1,0,0
+DG+PCS + six ACS/SVI + MCS,cal,45-91,49,1979,1,1,1
+DG+PCS + six ACS/SVI + MCS,cal,45-91,50,1978,5,1,5
+DG+PCS + six ACS/SVI + MCS,cal,45-91,51,1973,1,1,1
+DG+PCS + six ACS/SVI + MCS,cal,45-91,52,1972,4,4,4
+DG+PCS + six ACS/SVI + MCS,cal,45-91,53,1968,5,2,4
+DG+PCS + six ACS/SVI + MCS,cal,45-91,54,1963,3,0,2
+DG+PCS + six ACS/SVI + MCS,cal,45-91,55,1960,8,5,7
+DG+PCS + six ACS/SVI + MCS,cal,45-91,56,1952,5,1,5
+DG+PCS + six ACS/SVI + MCS,cal,45-91,57,1947,4,1,2
+DG+PCS + six ACS/SVI + MCS,cal,45-91,58,1943,5,3,4
+DG+PCS + six ACS/SVI + MCS,cal,45-91,59,1938,2,2,2
+DG+PCS + six ACS/SVI + MCS,cal,45-91,60,1936,3,1,2
+DG+PCS + six ACS/SVI + MCS,cal,45-91,61,1933,4,3,3
+DG+PCS + six ACS/SVI + MCS,cal,45-91,62,1929,7,1,3
+DG+PCS + six ACS/SVI + MCS,cal,45-91,63,1922,6,5,6
+DG+PCS + six ACS/SVI + MCS,cal,45-91,64,1916,1,0,0
+DG+PCS + six ACS/SVI + MCS,cal,45-91,65,1915,2,0,1
+DG+PCS + six ACS/SVI + MCS,cal,45-91,66,1913,1,0,1
+DG+PCS + six ACS/SVI + MCS,cal,45-91,67,1912,2,1,2
+DG+PCS + six ACS/SVI + MCS,cal,45-91,68,1910,2,1,1
+DG+PCS + six ACS/SVI + MCS,cal,45-91,69,1908,2,1,1
+DG+PCS + six ACS/SVI + MCS,cal,45-91,70,1906,1,0,1
+DG+PCS + six ACS/SVI + MCS,cal,45-91,71,1905,0,0,0
+DG+PCS + six ACS/SVI + MCS,cal,45-91,72,1905,1,1,1
+DG+PCS + six ACS/SVI + MCS,cal,45-91,73,1904,1,1,1
+DG+PCS + six ACS/SVI + MCS,cal,45-91,74,1903,4,2,2
+DG+PCS + six ACS/SVI + MCS,cal,45-91,75,1899,2,2,2
+DG+PCS + six ACS/SVI + MCS,cal,45-91,76,1897,0,0,0
+DG+PCS + six ACS/SVI + MCS,cal,45-91,77,1897,2,2,2
+DG+PCS + six ACS/SVI + MCS,cal,45-91,78,1895,3,1,2
+DG+PCS + six ACS/SVI + MCS,cal,45-91,79,1892,1,0,1
+DG+PCS + six ACS/SVI + MCS,cal,45-91,80,1891,1,1,1
+DG+PCS + six ACS/SVI + MCS,cal,45-91,81,1890,6,5,6
+DG+PCS + six ACS/SVI + MCS,cal,45-91,82,1884,6,3,5
+DG+PCS + six ACS/SVI + MCS,cal,45-91,83,1878,8,6,7
+DG+PCS + six ACS/SVI + MCS,cal,45-91,84,1870,7,2,3
+DG+PCS + six ACS/SVI + MCS,cal,45-91,85,1863,18,12,13
+DG+PCS + six ACS/SVI + MCS,cal,45-91,86,1845,5,4,4
+DG+PCS + six ACS/SVI + MCS,cal,45-91,87,1840,10,6,10
+DG+PCS + six ACS/SVI + MCS,cal,45-91,88,1830,3,2,2
+DG+PCS + six ACS/SVI + MCS,cal,45-91,89,1827,6,3,3
+DG+PCS + six ACS/SVI + MCS,cal,45-91,90,1821,19,12,16
+DG+PCS + six ACS/SVI + MCS,cal,45-91,91,1802,9,5,7
+DG+PCS + six ACS/SVI + MCS,cal,8-91,8,2140,6,4,4
+DG+PCS + six ACS/SVI + MCS,cal,8-91,9,2134,2,1,2
+DG+PCS + six ACS/SVI + MCS,cal,8-91,10,2132,6,4,5
+DG+PCS + six ACS/SVI + MCS,cal,8-91,11,2126,15,11,14
+DG+PCS + six ACS/SVI + MCS,cal,8-91,12,2111,5,3,5
+DG+PCS + six ACS/SVI + MCS,cal,8-91,13,2106,12,8,10
+DG+PCS + six ACS/SVI + MCS,cal,8-91,14,2094,12,7,10
+DG+PCS + six ACS/SVI + MCS,cal,8-91,15,2082,11,6,10
+DG+PCS + six ACS/SVI + MCS,cal,8-91,16,2071,4,3,4
+DG+PCS + six ACS/SVI + MCS,cal,8-91,17,2067,7,3,5
+DG+PCS + six ACS/SVI + MCS,cal,8-91,18,2060,4,3,3
+DG+PCS + six ACS/SVI + MCS,cal,8-91,19,2056,5,4,5
+DG+PCS + six ACS/SVI + MCS,cal,8-91,20,2051,8,4,6
+DG+PCS + six ACS/SVI + MCS,cal,8-91,21,2043,6,3,3
+DG+PCS + six ACS/SVI + MCS,cal,8-91,22,2037,8,2,6
+DG+PCS + six ACS/SVI + MCS,cal,8-91,23,2029,3,1,2
+DG+PCS + six ACS/SVI + MCS,cal,8-91,24,2026,5,3,5
+DG+PCS + six ACS/SVI + MCS,cal,8-91,25,2021,6,3,5
+DG+PCS + six ACS/SVI + MCS,cal,8-91,26,2015,5,1,3
+DG+PCS + six ACS/SVI + MCS,cal,8-91,27,2010,2,0,0
+DG+PCS + six ACS/SVI + MCS,cal,8-91,28,2008,4,2,3
+DG+PCS + six ACS/SVI + MCS,cal,8-91,29,2004,4,1,2
+DG+PCS + six ACS/SVI + MCS,cal,8-91,30,2000,0,0,0
+DG+PCS + six ACS/SVI + MCS,cal,8-91,31,2000,1,1,1
+DG+PCS + six ACS/SVI + MCS,cal,8-91,32,1999,6,4,5
+DG+PCS + six ACS/SVI + MCS,cal,8-91,33,1993,2,1,2
+DG+PCS + six ACS/SVI + MCS,cal,8-91,34,1991,3,2,2
+DG+PCS + six ACS/SVI + MCS,cal,8-91,35,1988,1,0,0
+DG+PCS + six ACS/SVI + MCS,cal,8-91,36,1987,1,0,1
+DG+PCS + six ACS/SVI + MCS,cal,8-91,37,1986,0,0,0
+DG+PCS + six ACS/SVI + MCS,cal,8-91,38,1986,0,0,0
+DG+PCS + six ACS/SVI + MCS,cal,8-91,39,1986,0,0,0
+DG+PCS + six ACS/SVI + MCS,cal,8-91,40,1986,0,0,0
+DG+PCS + six ACS/SVI + MCS,cal,8-91,41,1986,1,1,1
+DG+PCS + six ACS/SVI + MCS,cal,8-91,42,1985,1,0,0
+DG+PCS + six ACS/SVI + MCS,cal,8-91,43,1984,0,0,0
+DG+PCS + six ACS/SVI + MCS,cal,8-91,44,1984,1,1,1
+DG+PCS + six ACS/SVI + MCS,cal,8-91,45,1983,2,0,2
+DG+PCS + six ACS/SVI + MCS,cal,8-91,46,1981,0,0,0
+DG+PCS + six ACS/SVI + MCS,cal,8-91,47,1981,1,1,1
+DG+PCS + six ACS/SVI + MCS,cal,8-91,48,1980,1,0,0
+DG+PCS + six ACS/SVI + MCS,cal,8-91,49,1979,1,1,1
+DG+PCS + six ACS/SVI + MCS,cal,8-91,50,1978,5,1,5
+DG+PCS + six ACS/SVI + MCS,cal,8-91,51,1973,1,1,1
+DG+PCS + six ACS/SVI + MCS,cal,8-91,52,1972,4,4,4
+DG+PCS + six ACS/SVI + MCS,cal,8-91,53,1968,5,2,4
+DG+PCS + six ACS/SVI + MCS,cal,8-91,54,1963,3,0,2
+DG+PCS + six ACS/SVI + MCS,cal,8-91,55,1960,8,5,7
+DG+PCS + six ACS/SVI + MCS,cal,8-91,56,1952,5,1,5
+DG+PCS + six ACS/SVI + MCS,cal,8-91,57,1947,4,1,2
+DG+PCS + six ACS/SVI + MCS,cal,8-91,58,1943,5,3,4
+DG+PCS + six ACS/SVI + MCS,cal,8-91,59,1938,2,2,2
+DG+PCS + six ACS/SVI + MCS,cal,8-91,60,1936,3,1,2
+DG+PCS + six ACS/SVI + MCS,cal,8-91,61,1933,4,3,3
+DG+PCS + six ACS/SVI + MCS,cal,8-91,62,1929,7,1,3
+DG+PCS + six ACS/SVI + MCS,cal,8-91,63,1922,6,5,6
+DG+PCS + six ACS/SVI + MCS,cal,8-91,64,1916,1,0,0
+DG+PCS + six ACS/SVI + MCS,cal,8-91,65,1915,2,0,1
+DG+PCS + six ACS/SVI + MCS,cal,8-91,66,1913,1,0,1
+DG+PCS + six ACS/SVI + MCS,cal,8-91,67,1912,2,1,2
+DG+PCS + six ACS/SVI + MCS,cal,8-91,68,1910,2,1,1
+DG+PCS + six ACS/SVI + MCS,cal,8-91,69,1908,2,1,1
+DG+PCS + six ACS/SVI + MCS,cal,8-91,70,1906,1,0,1
+DG+PCS + six ACS/SVI + MCS,cal,8-91,71,1905,0,0,0
+DG+PCS + six ACS/SVI + MCS,cal,8-91,72,1905,1,1,1
+DG+PCS + six ACS/SVI + MCS,cal,8-91,73,1904,1,1,1
+DG+PCS + six ACS/SVI + MCS,cal,8-91,74,1903,4,2,2
+DG+PCS + six ACS/SVI + MCS,cal,8-91,75,1899,2,2,2
+DG+PCS + six ACS/SVI + MCS,cal,8-91,76,1897,0,0,0
+DG+PCS + six ACS/SVI + MCS,cal,8-91,77,1897,2,2,2
+DG+PCS + six ACS/SVI + MCS,cal,8-91,78,1895,3,1,2
+DG+PCS + six ACS/SVI + MCS,cal,8-91,79,1892,1,0,1
+DG+PCS + six ACS/SVI + MCS,cal,8-91,80,1891,1,1,1
+DG+PCS + six ACS/SVI + MCS,cal,8-91,81,1890,6,5,6
+DG+PCS + six ACS/SVI + MCS,cal,8-91,82,1884,6,3,5
+DG+PCS + six ACS/SVI + MCS,cal,8-91,83,1878,8,6,7
+DG+PCS + six ACS/SVI + MCS,cal,8-91,84,1870,7,2,3
+DG+PCS + six ACS/SVI + MCS,cal,8-91,85,1863,18,12,13
+DG+PCS + six ACS/SVI + MCS,cal,8-91,86,1845,5,4,4
+DG+PCS + six ACS/SVI + MCS,cal,8-91,87,1840,10,6,10
+DG+PCS + six ACS/SVI + MCS,cal,8-91,88,1830,3,2,2
+DG+PCS + six ACS/SVI + MCS,cal,8-91,89,1827,6,3,3
+DG+PCS + six ACS/SVI + MCS,cal,8-91,90,1821,19,12,16
+DG+PCS + six ACS/SVI + MCS,cal,8-91,91,1802,9,5,7

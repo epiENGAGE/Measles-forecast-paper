@@ -1,0 +1,3 @@
+panel,week,forecast_type,at_risk,top_10_counties,first_case_events,first_case_hits,first_case_misses,capture_pct
+A,11,Retrospective rolling forecast,2126,213,15,11,4,73.333
+B,90,Archived-surveillance snapshot forecast,1827,183,19,12,7,63.158
